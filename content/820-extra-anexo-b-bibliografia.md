@@ -199,3 +199,7 @@
 193. Breivik H, et al. Survey of chronic pain in Europe: prevalence, impact on daily life, and treatment. *Eur J Pain* 2006;10:287-333.
 194. Pinto JM, et al. Olfactory dysfunction predicts 5-year mortality in older adults. *PLoS One* 2014;9:e107541.
 195. Gerkin RC, Castro JB. The number of olfactory stimuli that humans can discriminate is still unknown. *eLife* 2015;4:e08127.
+196. Lorach H, et al. Walking naturally after spinal cord injury using a brain-spine interface. *Nature* 2023;618:126-133.
+197. Barrett LF, Adolphs R, Marsella S, Martinez AM, Pollak SD. Emotional expressions reconsidered: challenges to inferring emotion from human facial movements. *Psychol Sci Public Interest* 2019;20:1-68.
+198. Organización Mundial de la Salud. Global status report on alcohol and health and treatment of substance use disorders. Ginebra: OMS, 2024.
+199. Organización Mundial de la Salud. Burn-out an «occupational phenomenon»: International Classification of Diseases. Ginebra: OMS, 2019.

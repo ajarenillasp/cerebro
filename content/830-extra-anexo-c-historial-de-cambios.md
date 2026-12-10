@@ -2,6 +2,10 @@
 
 # Anexo C. Historial de cambios {.unnumbered}
 
+## 10 de diciembre de 2026, Parte III revisada {.unnumbered}
+
+- Revisión y ampliación de la Parte III (Mover y sentir): el «puente digital» entre el cerebro y la médula que permitió caminar a un hombre con tetraplejía (2023); la revisión de 2019 sobre si las emociones se leen en la cara; las cifras de la OMS sobre muertes y trastornos por alcohol (2024); y la definición del desgaste profesional en la CIE-11.
+
 ## 10 de diciembre de 2026, Parte II revisada {.unnumbered}
 
 - Revisión y ampliación de la Parte II (Percibir el mundo): la epidemia de miopía y el papel del tiempo al aire libre; la terapia génica y la optogenética para devolver la vista; las cifras mundiales de pérdida auditiva (OMS, 2021) y de acúfenos; los resultados completos del ensayo ACHIEVE sobre audífonos y deterioro cognitivo, cuyo resultado principal fue negativo; la frecuencia del dolor crónico en Europa y su reconocimiento como enfermedad; y la relación entre pérdida de olfato y mortalidad.

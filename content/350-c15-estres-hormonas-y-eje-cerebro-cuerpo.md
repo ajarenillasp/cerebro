@@ -43,6 +43,10 @@ El cerebro es a la vez director y destinatario del sistema hormonal:
 
 El cerebro y el sistema inmunitario se comunican en ambos sentidos. Durante una infección, las moléculas inflamatorias llegan al cerebro y producen el **comportamiento de enfermedad**: cansancio, sueño, falta de apetito, aislamiento y peor ánimo. Es una respuesta adaptativa que ahorra energía para combatir la infección. Cuando la inflamación se cronifica, por obesidad, estrés crónico o enfermedades autoinmunes, algunas personas presentan síntomas parecidos a la depresión. La relación entre inflamación y depresión es una línea de investigación activa, pero no sirve todavía para elegir tratamientos en la práctica. Evidencia: **C**.
 
+## El desgaste profesional
+
+En 2019, la OMS incluyó el **desgaste profesional** («burnout») en la CIE-11, no como una enfermedad, sino como un **fenómeno laboral** que lleva a las personas a consultar. Lo define como un síndrome causado por el estrés crónico en el trabajo que no se ha gestionado con éxito, con tres dimensiones: agotamiento o falta de energía; distanciamiento mental del trabajo, con sentimientos negativos o cínicos hacia él; y menor eficacia profesional. Se refiere solo al ámbito laboral. Sus síntomas se solapan con los de la depresión, que hay que descartar porque tiene tratamientos eficaces. Las intervenciones que actúan sobre la organización del trabajo (carga, control sobre las tareas, apoyo, reconocimiento) son tan importantes como las individuales.
+
 ## Recuperarse del estrés
 
 Lo que tiene mejor evidencia para reducir el impacto del estrés crónico:

@@ -15,6 +15,10 @@ Los investigadores distinguen varias piezas que solemos mezclar:
 
 Hay un debate abierto entre quienes defienden un pequeño conjunto de **emociones básicas** universales, cada una con su circuito (la tradición de Paul Ekman), y quienes sostienen que las emociones se **construyen** combinando sensaciones del cuerpo, contexto y conceptos aprendidos (Lisa Feldman Barrett). Los estudios recientes muestran que las expresiones faciales son menos universales y menos fiables de lo que se creía para saber lo que siente alguien.
 
+::: {custom-style="Recuadro Ciencia"}
+**¿Se lee la emoción en la cara?** Desde los trabajos de Paul Ekman en los años sesenta y setenta se ha difundido la idea de que seis emociones básicas (alegría, tristeza, miedo, ira, asco y sorpresa) se expresan con gestos faciales universales que cualquiera reconoce. En 2019, una revisión exhaustiva encargada por la Asociación para la Ciencia Psicológica (Barrett y cols.) concluyó que la relación es mucho menos fiable: las personas fruncen el ceño cuando están enfadadas más a menudo de lo que dictaría el azar, pero no siempre, y también lo hacen por concentración o por el sol; y el mismo gesto se interpreta de forma distinta según el contexto y la cultura. Cuando se pide emparejar caras con una lista de emociones, se acierta bastante; cuando hay que nombrar la emoción sin opciones, mucho menos. Las expresiones faciales comunican, pero no son una ventana directa a lo que se siente. Esto tiene consecuencias prácticas: los programas informáticos que dicen «detectar emociones» en la cara detectan movimientos, no emociones.
+:::
+
 ## La amígdala: más que el «centro del miedo»
 
 La amígdala, en la cara interna del lóbulo temporal, detecta rápidamente lo que puede ser importante para la supervivencia: un rostro amenazante, un ruido inesperado, una serpiente. Recibe información por una vía rápida desde el tálamo y por otra más lenta y detallada desde la corteza. Activa la respuesta de alarma a través del hipotálamo y del tronco del encéfalo, y refuerza los recuerdos con carga emocional junto con el hipocampo.

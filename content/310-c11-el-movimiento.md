@@ -46,6 +46,10 @@ Al principio, una destreza nueva exige atención, la corteza prefrontal trabaja 
 - **El sueño** tras la práctica mejora la destreza aprendida.
 - **La práctica mental**, imaginar el movimiento, activa circuitos motores y aporta algo de mejora, aunque menos que la práctica real.
 
+## Volver a caminar tras una lesión medular
+
+Una lesión de la médula espinal interrumpe la comunicación entre el cerebro y los circuitos medulares que generan la marcha, aunque esos circuitos sigan intactos por debajo de la lesión. El equipo de Grégoire Courtine y Jocelyne Bloch, en Suiza, ha demostrado que se pueden reactivar. Primero, con estimulación eléctrica de la médula en patrones que imitan los de la marcha, varias personas con parálisis volvieron a ponerse de pie y dar pasos con apoyo. En 2023 fueron más allá (Lorach y cols., *Nature*): implantaron a un hombre con tetraplejía desde hacía años un sistema que **lee la intención de moverse en la corteza motora** y la traduce, en tiempo real y de forma inalámbrica, en estimulación de la médula: un «puente digital». Pudo estar de pie, caminar e incluso subir escaleras controlando el movimiento con el pensamiento. Tras la rehabilitación con el sistema, recuperó parte de la capacidad de caminar con muletas **incluso con el dispositivo apagado**, lo que sugiere que la estimulación favoreció la reparación de conexiones. Son resultados en muy pocas personas, pero abren una vía real.
+
 ## Neuronas espejo: lo que se sabe y lo que se exageró
 
 En los años noventa, el grupo de Giacomo Rizzolatti en Parma descubrió en monos neuronas premotoras que se activaban tanto al hacer una acción como al ver a otro hacerla. Se convirtieron en la explicación popular de la empatía, la imitación, el lenguaje y el autismo. La neurociencia actual es más prudente: existen sistemas que relacionan observación y acción, pero no hay pruebas de que expliquen por sí solos la empatía o el lenguaje, y la hipótesis de un «espejo roto» en el autismo no se ha confirmado. Evidencia sobre su papel en la empatía: **C-D**.

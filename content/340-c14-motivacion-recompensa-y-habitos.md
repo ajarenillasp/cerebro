@@ -39,7 +39,7 @@ Al principio, una acción se elige por su objetivo: voy a la cocina porque quier
 
 ## La adicción
 
-La adicción es un trastorno en el que el consumo de una sustancia o una conducta continúa a pesar de sus consecuencias negativas. Afecta a los circuitos de recompensa, hábito y control:
+La adicción es un trastorno en el que el consumo de una sustancia o una conducta continúa a pesar de sus consecuencias negativas. Su alcance es enorme: según la OMS (2024), el alcohol causó en 2019 unos **2,6 millones de muertes** en el mundo, el 4,7 % del total, y otros 0,6 millones se debieron a otras drogas; unos 400 millones de personas tienen un trastorno por consumo de alcohol, y 209 millones, dependencia. Afecta a los circuitos de recompensa, hábito y control:
 
 - Las drogas aumentan la dopamina en el estriado con más fuerza que las recompensas naturales.
 - Con la repetición, el consumo se vuelve un hábito disparado por señales (lugares, personas, emociones), el disfrute disminuye por tolerancia, y el control de la corteza prefrontal se debilita.
