@@ -96,3 +96,55 @@
 69. Dekker S, et al. Neuromyths in education: prevalence and predictors of misconceptions among teachers. *Front Psychol* 2012;3:429.
 70. Card NS, et al. An accurate and rapidly calibrating speech neuroprosthesis. *N Engl J Med* 2024;391:609-618.
 71. Willett FR, et al. A high-performance speech neuroprosthesis. *Nature* 2023;620:1031-1036.
+72. Dunlosky J, et al. Improving students' learning with effective learning techniques. *Psychol Sci Public Interest* 2013;14:4-58.
+73. Rowland CA. The effect of testing versus restudy on retention: a meta-analytic review of the testing effect. *Psychol Bull* 2014;140:1432-1463.
+74. Adesope OO, Trevisan DA, Sundararajan N. Rethinking the use of tests: a meta-analysis of practice testing. *Rev Educ Res* 2017;87:659-701.
+75. Cepeda NJ, et al. Spacing effects in learning: a temporal ridgeline of optimal retention. *Psychol Sci* 2008;19:1095-1102.
+76. Smith AM, Floerke VA, Thomas AK. Retrieval practice protects memory against acute stress. *Science* 2016;354:1046-1048.
+77. Rohrer D, Taylor K. The shuffling of mathematics problems improves learning. *Instr Sci* 2007;35:481-498.
+78. Dresler M, et al. Mnemonic training reshapes brain networks to support superior memory. *Neuron* 2017;93:1227-1235.
+79. Rayner K, et al. So much to read, so little time: how do we read, and can speed reading help? *Psychol Sci Public Interest* 2016;17:4-34.
+80. Ramirez G, Beilock SL. Writing about testing worries boosts exam performance in the classroom. *Science* 2011;331:211-213.
+81. Gollwitzer PM, Sheeran P. Implementation intentions and goal achievement: a meta-analysis. *Adv Exp Soc Psychol* 2006;38:69-119.
+82. Ministerio de Educación, Formación Profesional y Deportes. Estadística del alumnado con necesidad específica de apoyo educativo. Curso 2024-2025. Madrid, 2025.
+83. Williams CM, et al. High intelligence is not associated with a greater propensity for mental health disorders. *Eur Psychiatry* 2023;66:e3.
+84. Lavrijsen J, Verschueren K. High cognitive ability and mental health: findings from a large community sample of adolescents. *J Intell* 2023;11:38.
+85. Shaw P, et al. Intellectual ability and cortical development in children and adolescents. *Nature* 2006;440:676-679.
+86. Steenbergen-Hu S, Makel MC, Olszewski-Kubilius P. What one hundred years of research says about the effects of ability grouping and acceleration on K-12 students' academic achievement. *Rev Educ Res* 2016;86:849-899.
+87. Rao RPN, Ballard DH. Predictive coding in the visual cortex. *Nat Neurosci* 1999;2:79-87.
+88. Blakemore SJ, Wolpert DM, Frith CD. Central cancellation of self-produced tickle sensation. *Nat Neurosci* 1998;1:635-640.
+89. Schultz W, Dayan P, Montague PR. A neural substrate of prediction and reward. *Science* 1997;275:1593-1599.
+90. Faraone SV, et al. The World Federation of ADHD International Consensus Statement: 208 evidence-based conclusions about the disorder. *Neurosci Biobehav Rev* 2021;128:789-818.
+91. Shaw P, et al. Attention-deficit/hyperactivity disorder is characterized by a delay in cortical maturation. *PNAS* 2007;104:19649-19654.
+92. Dehaene S. *Reading in the brain*. Nueva York: Viking, 2009.
+93. Stanovich KE, West RF, Toplak ME. *The rationality quotient*. Cambridge (MA): MIT Press, 2016.
+94. Rozenblit L, Keil F. The misunderstood limits of folk science: an illusion of explanatory depth. *Cogn Sci* 2002;26:521-562.
+95. Fernbach PM, et al. Political extremism is supported by an illusion of understanding. *Psychol Sci* 2013;24:939-946.
+96. Grossmann I, Kross E. Exploring Solomon's paradox: self-distancing eliminates the self-other asymmetry in wise reasoning. *Psychol Sci* 2014;25:1571-1580.
+97. Wineburg S, McGrew S. Lateral reading and the nature of expertise. *Teach Coll Rec* 2019;121:1-40.
+98. Tetlock PE, Gardner D. *Superforecasting: the art and science of prediction*. Nueva York: Crown, 2015.
+99. Abrami PC, et al. Strategies for teaching students to think critically: a meta-analysis. *Rev Educ Res* 2015;85:275-314.
+100. Macnamara BN, Hambrick DZ, Oswald FL. Deliberate practice and performance in music, games, sports, education, and professions: a meta-analysis. *Psychol Sci* 2014;25:1608-1618.
+101. Simons DJ, et al. Do "brain-training" programs work? *Psychol Sci Public Interest* 2016;17:103-186.
+102. Federal Trade Commission. Lumosity to pay $2 million to settle FTC deceptive advertising charges for its "brain training" program. 5 de enero de 2016.
+103. Investigadores del estudio ACTIVE. Impact of cognitive training on claims-based diagnosed dementia over 20 years: evidence from the ACTIVE study. *Alzheimers Dement (N Y)* 2026;12:e70197.
+104. Sala G, Gobet F. Cognitive and academic benefits of music training with children: a multilevel meta-analysis. *Mem Cognit* 2020;48:1429-1441.
+105. Szigeti B, et al. Self-blinding citizen science to explore psychedelic microdosing. *eLife* 2021;10:e62878.
+106. Yeager DS, et al. A national experiment reveals where a growth mindset improves achievement. *Nature* 2019;573:364-369.
+107. Bratsberg B, Rogeberg O. Flynn effect and its reversal are both environmentally caused. *PNAS* 2018;115:6674-6678.
+108. Killingsworth MA, Gilbert DT. A wandering mind is an unhappy mind. *Science* 2010;330:932.
+109. Radvansky GA, Krawietz SA, Tamplin AK. Walking through doorways causes forgetting. *Q J Exp Psychol* 2011;64:1632-1645.
+110. Wohl MJA, Pychyl TA, Bennett SH. I forgive myself, now I can study: how self-forgiveness for procrastinating can reduce future procrastination. *Pers Individ Dif* 2010;48:803-808.
+111. Radomsky AS, et al. Part 1. You can run but you can't hide: intrusive thoughts on six continents. *J Obsessive Compuls Relat Disord* 2014;3:269-279.
+112. Hagger MS, et al. A multilab preregistered replication of the ego-depletion effect. *Perspect Psychol Sci* 2016;11:546-573.
+113. Herculano-Houzel S. The human brain in numbers: a linearly scaled-up primate brain. *Front Hum Neurosci* 2009;3:31.
+114. Shapson-Coe A, et al. A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution. *Science* 2024;384:eadk4858.
+115. Dorkenwald S, et al. Neuronal wiring diagram of an adult brain. *Nature* 2024;634:124-138.
+116. Dance CJ, Ipser A, Simner J. The prevalence of aphantasia (imagery weakness) in the general population. *Conscious Cogn* 2022;97:103243.
+117. Quian Quiroga R, et al. Invariant visual representation by single neurons in the human brain. *Nature* 2005;435:1102-1107.
+118. Feuillet L, Dufour H, Pelletier J. Brain of a white-collar worker. *Lancet* 2007;370:262.
+119. Cogitate Consortium, et al. Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature* 2025;642:133-142.
+120. Liu X, et al. Optogenetic stimulation of a hippocampal engram activates fear memory recall. *Nature* 2012;484:381-385.
+121. Xie L, et al. Sleep drives metabolite clearance from the adult brain. *Science* 2013;342:373-377.
+122. Miao A, et al. Brain clearance is reduced during sleep and anesthesia. *Nat Neurosci* 2024;27:1046-1050.
+123. van den Heuvel MP, Sporns O. Rich-club organization of the human connectome. *J Neurosci* 2011;31:15775-15786.

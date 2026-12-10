@@ -50,14 +50,14 @@ La adolescencia no es una infancia larga ni una edad adulta inmadura, sino una e
 - Se poda la sustancia gris y aumenta la sustancia blanca: el cerebro se vuelve más eficiente.
 - El sistema de recompensa es muy sensible y madura antes que el control prefrontal: más búsqueda de novedad y de riesgo, sobre todo delante de los amigos.
 - Gran sensibilidad a la aceptación y al rechazo social.
-- El reloj interno se retrasa: los adolescentes tienen sueño más tarde y les cuesta madrugar (capítulo 25).
+- El reloj interno se retrasa: los adolescentes tienen sueño más tarde y les cuesta madrugar (capítulo 28).
 - Es la edad en la que empiezan la mayoría de los trastornos mentales: la mitad comienza antes de los 14 años y tres cuartas partes antes de los 25.
 
 Es también una etapa de enorme capacidad de aprendizaje, creatividad y adaptación. El cerebro adolescente es especialmente vulnerable al **alcohol** y al **cannabis**, cuyo consumo frecuente se asocia a peores resultados cognitivos y, en el caso del cannabis de alta potencia, a mayor riesgo de psicosis en personas predispuestas. Evidencia: **B**.
 
 ## Trastornos del neurodesarrollo
 
-Aparecen en la infancia y afectan a la forma en que el cerebro se desarrolla: discapacidad intelectual, autismo (capítulo 22), TDAH (capítulo 16), trastornos específicos del aprendizaje como la dislexia (capítulo 18), trastornos del lenguaje y de la coordinación. Tienen una base genética importante, a menudo se presentan juntos y se benefician de una detección y una intervención tempranas.
+Aparecen en la infancia y afectan a la forma en que el cerebro se desarrolla: discapacidad intelectual, autismo (capítulo 23), TDAH (capítulo 16), trastornos específicos del aprendizaje como la dislexia, trastornos del lenguaje y de la coordinación. El capítulo 38 los explica en detalle. Tienen una base genética importante, a menudo se presentan juntos y se benefician de una detección y una intervención tempranas.
 
 ::: {custom-style="Recuadro Clave"}
 **Puente con la migraña.** La migraña aparece a menudo en la infancia o la adolescencia, a veces precedida de síndromes como los vómitos cíclicos o la migraña abdominal. En los adolescentes, el sueño irregular, saltarse el desayuno, las pantallas hasta tarde y el estrés escolar son desencadenantes frecuentes.

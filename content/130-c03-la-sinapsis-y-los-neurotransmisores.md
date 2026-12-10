@@ -14,6 +14,10 @@ Las neuronas no se tocan: entre el final de un axón y la neurona siguiente qued
 
 Todo ocurre en menos de un milisegundo. Existen también **sinapsis eléctricas**, en las que las células están unidas por canales directos; son más rápidas pero menos flexibles, y abundan en circuitos que necesitan sincronizarse.
 
+::: {custom-style="Recuadro Ciencia"}
+**En profundidad: una sinapsis por dentro.** La hendidura sináptica mide entre 20 y 40 nanómetros, unas dos mil veces menos que el grosor de un cabello. El neurotransmisor viaja empaquetado en **vesículas** que contienen miles de moléculas cada una: Bernard Katz demostró que se libera en «paquetes» de tamaño fijo, los cuantos, y recibió el Nobel en 1970. Cuando llega el potencial de acción, se abren canales de calcio; el calcio que entra activa un sensor (la sinaptotagmina) y un conjunto de proteínas, las **SNARE**, que funcionan como una cremallera y fusionan la vesícula con la membrana. Todo ocurre en menos de un milisegundo. La liberación es **probabilística**: en muchas sinapsis de la corteza, un impulso solo libera neurotransmisor en una fracción de las ocasiones, y esa probabilidad cambia con el aprendizaje. La toxina botulínica actúa cortando las proteínas SNARE: por eso bloquea la liberación de acetilcolina en el músculo y lo paraliza, un efecto que se aprovecha en medicina en dosis mínimas, también para prevenir la migraña crónica.
+:::
+
 ## Dos tipos de receptores
 
 - **Ionotrópicos:** son canales que se abren al unirse el neurotransmisor. Efecto rápido, en milisegundos.

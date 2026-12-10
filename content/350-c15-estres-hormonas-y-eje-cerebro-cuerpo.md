@@ -36,7 +36,7 @@ El cerebro es a la vez director y destinatario del sistema hormonal:
 - **Los estrógenos y la progesterona** influyen en el ánimo, la memoria y el dolor. Sus caídas bruscas, antes de la regla, tras el parto o en la perimenopausia, se asocian a cambios de ánimo y a ataques de migraña.
 - **La testosterona** influye en la libido y, con matices, en la conducta competitiva.
 - **La oxitocina** participa en el parto, la lactancia y los vínculos. No es la «hormona del amor» ni de la confianza: sus efectos dependen mucho del contexto, y los estudios con oxitocina por vía nasal han sido difíciles de replicar.
-- **La melatonina** se produce en la glándula pineal al anochecer y señala al cuerpo que es de noche (capítulo 25).
+- **La melatonina** se produce en la glándula pineal al anochecer y señala al cuerpo que es de noche (capítulo 28).
 - **La leptina y la grelina** informan al hipotálamo de las reservas de grasa y del hambre.
 
 ## Cerebro e inmunidad

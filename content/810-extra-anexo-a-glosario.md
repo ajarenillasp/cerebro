@@ -6,9 +6,13 @@
 
 **Adenosina.** Sustancia que se acumula durante la vigilia y favorece el sueño; la cafeína bloquea sus receptores.
 
+**Afantasía.** Ausencia o gran debilidad de la imaginación visual: al intentar imaginar algo, no se ven imágenes mentales.
+
 **Afasia.** Pérdida o alteración del lenguaje por una lesión cerebral.
 
 **Alodinia.** Dolor provocado por un estímulo que normalmente no duele, como el roce del pelo o de la ropa.
+
+**Altas capacidades intelectuales.** Capacidad intelectual muy superior a la media, en todas las áreas (superdotación) o en algunas (talento).
 
 **Amígdala.** Núcleo del lóbulo temporal que detecta lo relevante para la supervivencia y da tono emocional a los recuerdos.
 
@@ -21,6 +25,8 @@
 **Cefalea primaria y secundaria.** Primaria: el dolor es la enfermedad (migraña, cefalea tensional). Secundaria: el dolor es síntoma de otra causa.
 
 **Cerebelo.** Estructura situada detrás del tronco del encéfalo; coordina el movimiento y el equilibrio y participa en funciones cognitivas.
+
+**Codificación predictiva.** Teoría según la cual el cerebro genera predicciones sobre lo que va a percibir y procesa sobre todo los errores de esas predicciones.
 
 **Conectoma.** Mapa completo de las conexiones de un sistema nervioso, entre regiones o entre neuronas.
 
@@ -35,6 +41,16 @@
 **Dendritas.** Prolongaciones ramificadas de la neurona que reciben señales de otras células.
 
 **Depresión cortical propagada.** Onda lenta de despolarización seguida de silencio eléctrico que recorre la corteza; es la base del aura de la migraña.
+
+**Discalculia.** Dificultad persistente para aprender los conceptos numéricos básicos y el cálculo.
+
+**Dislexia.** Dificultad persistente para leer y escribir palabras con precisión y fluidez, de origen sobre todo fonológico.
+
+**Doble excepcionalidad.** Coexistencia de altas capacidades con un trastorno del aprendizaje o del neurodesarrollo.
+
+**Engrama.** Huella física de un recuerdo en el cerebro: el conjunto de neuronas y conexiones que lo sostienen.
+
+**Error de predicción.** Diferencia entre lo que el cerebro esperaba y lo que ocurre; sirve para aprender y corregir las predicciones.
 
 **Fóvea.** Zona central de la retina, rica en conos, responsable de la visión nítida.
 
@@ -54,6 +70,8 @@
 
 **Memoria de trabajo.** Capacidad de mantener y manipular unos pocos elementos durante segundos.
 
+**Metacognición.** Capacidad de observar y evaluar los propios procesos mentales: saber qué se sabe y qué no.
+
 **Mielina.** Envoltura grasa de muchos axones que aumenta la velocidad de la señal.
 
 **Nervio vago.** Principal nervio parasimpático; la mayoría de sus fibras llevan información de los órganos al cerebro.
@@ -70,6 +88,12 @@
 
 **Potencial de acción.** Señal eléctrica breve de «todo o nada» que recorre el axón.
 
+**Práctica de recuperación.** Estudiar intentando recordar sin mirar (ponerse a prueba); es una de las técnicas de estudio más eficaces.
+
+**Práctica deliberada.** Entrenamiento centrado en los puntos débiles, con metas concretas y retroalimentación, en el límite de la propia capacidad.
+
+**Práctica espaciada.** Repartir el estudio de un mismo contenido en varias sesiones separadas en el tiempo.
+
 **Propiocepción.** Sentido de la posición y el movimiento del propio cuerpo.
 
 **Red neuronal por defecto.** Conjunto de regiones que se activan cuando no atendemos a una tarea externa: al recordar, imaginar o divagar.
@@ -77,6 +101,8 @@
 **Sensibilización central.** Aumento de la respuesta de las neuronas del sistema nervioso central, que amplifica el dolor.
 
 **Sinapsis.** Punto de comunicación entre dos neuronas o entre una neurona y otra célula.
+
+**Sinestesia.** Unión involuntaria y estable de sentidos o conceptos: por ejemplo, ver colores al leer letras.
 
 **Sistema nervioso autónomo (vegetativo).** Regula de forma automática el corazón, la respiración, la digestión y otras funciones; tiene divisiones simpática, parasimpática y entérica.
 
@@ -86,9 +112,12 @@
 
 **Tálamo.** Estructura profunda que actúa como relevo y filtro de la información sensorial camino de la corteza.
 
+**TDAH.** Trastorno por déficit de atención e hiperactividad: patrón persistente de inatención, hiperactividad o impulsividad desde la infancia.
+
 **Teoría de la mente.** Capacidad de atribuir a otros creencias e intenciones distintas de las propias.
 
 **Tonotopía, retinotopía.** Organización de una región cerebral como un mapa ordenado de frecuencias (oído) o del campo visual (vista).
 
-**Tronco del encéfalo.** Une el cerebro y la médula; controla funciones vitales y de él salen la mayoría de los nervios craneales.
+**Transferencia.** Aplicación de lo aprendido en una tarea a otras distintas; es cercana si son parecidas y lejana si son diferentes.
 
+**Tronco del encéfalo.** Une el cerebro y la médula; controla funciones vitales y de él salen la mayoría de los nervios craneales.

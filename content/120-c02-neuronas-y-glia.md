@@ -25,6 +25,11 @@ En reposo, el interior de la neurona tiene una carga negativa de unos **−70 mi
 - **Velocidad:** entre medio metro por segundo en las fibras finas sin mielina, como algunas del dolor, y más de 100 metros por segundo en las gruesas y mielinizadas.
 - **Frecuencia:** de unos pocos a cientos de impulsos por segundo. La intensidad de un estímulo se codifica, sobre todo, en la frecuencia.
 
+::: {custom-style="Recuadro Ciencia"}
+**En profundidad: cómo se genera el impulso.** Fuera de la neurona hay unas diez veces más sodio que dentro, y dentro, unas treinta veces más potasio que fuera. Esa diferencia la mantiene la **bomba de sodio y potasio**, una proteína que gasta una molécula de ATP para sacar tres iones de sodio y meter dos de potasio. Cuando la membrana se despolariza hasta unos −55 milivoltios, se abren canales de sodio sensibles al voltaje; el sodio entra en tromba y el interior llega a unos +30 o +40 milivoltios en menos de un milisegundo. Enseguida esos canales se cierran y se abren otros de potasio que devuelven la carga negativa. Durante un breve **periodo refractario**, el tramo recién activado no puede volver a dispararse: por eso el impulso avanza en un solo sentido y no hay más de unos cientos por segundo. Alan Hodgkin y Andrew Huxley describieron este mecanismo en 1952 con el axón gigante del calamar y lo expresaron en unas ecuaciones que todavía se usan; recibieron el Nobel en 1963. Restaurar los gradientes de iones después de cada señal es lo que más energía consume en el cerebro.
+:::
+
+
 ::: {custom-style="Recuadro Clave"}
 **Puente con la migraña.** La **depresión cortical propagada**, la base del aura, es una onda lenta (de 2 a 6 milímetros por minuto) en la que las neuronas se despolarizan masivamente y después quedan en silencio unos minutos. No es un potencial de acción, sino una alteración en bloque de las cargas de neuronas y glía que avanza por la corteza.
 :::

@@ -29,6 +29,11 @@ La luz atraviesa la córnea, la pupila y el cristalino, que la enfocan sobre la 
 
 Antes de enviar nada, la retina compara: sus células detectan **contrastes** entre el centro y el entorno de pequeñas zonas, cambios en el tiempo y diferencias de color. Unos 100 millones de fotorreceptores se resumen en solo **1-1,5 millones de fibras** del nervio óptico. El ojo no envía píxeles, sino un resumen de bordes, contrastes y cambios.
 
+::: {custom-style="Recuadro Ciencia"}
+**En profundidad: una retina al revés.** En los vertebrados, la luz atraviesa varias capas de neuronas y vasos antes de llegar a los fotorreceptores, que están al fondo, mirando hacia atrás. En la fóvea esas capas se apartan para que la luz llegue limpia, y donde salen las fibras queda el punto ciego. Hay unos 120 millones de bastones y unos 6 millones de conos. Un bastón responde a un **solo fotón**, y en condiciones de oscuridad total una persona puede detectar un destello de muy pocos fotones. Las células ganglionares, que forman el nervio óptico, son de unos veinte tipos distintos: cada tipo cubre todo el campo visual y envía al cerebro una «película» diferente del mundo (bordes claros, bordes oscuros, movimiento en una dirección, color, cantidad de luz). El cerebro recibe así una veintena de versiones simultáneas de la escena, que combina para construir lo que vemos.
+:::
+
+
 Un pequeño grupo de células de la retina contiene un pigmento propio, la **melanopsina**, y no sirve para ver formas: mide la cantidad de luz ambiental y la envía al hipotálamo para ajustar el reloj interno y al tronco para cerrar la pupila.
 
 ## El camino hacia la corteza

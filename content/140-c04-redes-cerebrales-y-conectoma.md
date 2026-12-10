@@ -50,6 +50,11 @@ Otras redes atienden a la vista, al oído, al movimiento y a la atención. La sa
 
 El cerebro está organizado como una red de **«mundo pequeño»**: la mayoría de las conexiones son locales, entre neuronas vecinas, lo que ahorra cable y energía; unas pocas conexiones largas unen regiones lejanas, de modo que cualquier zona está a pocos pasos de cualquier otra. Algunas regiones muy conectadas, los **nodos centrales** (*hubs*), funcionan como aeropuertos que distribuyen el tráfico. Son eficientes pero vulnerables: gastan mucha energía y son de las primeras afectadas en algunas enfermedades neurodegenerativas.
 
+::: {custom-style="Recuadro Ciencia"}
+**En profundidad: el club de los ricos.** Al analizar el conectoma con la teoría de grafos, Martijn van den Heuvel y Olaf Sporns observaron en 2011 que los nodos centrales del cerebro no solo tienen muchas conexiones: además están **densamente conectados entre sí**, formando un «club de los ricos». Lo integran regiones como el precúneo, partes de la corteza frontal y parietal superior, el hipocampo, el tálamo y el putamen. Por ese núcleo pasa una gran parte de las rutas más cortas entre regiones, lo que permite integrar información de todo el cerebro. Tiene un precio: son las conexiones más largas y caras de mantener. Las placas de amiloide del alzhéimer se acumulan precisamente en los nodos de la red por defecto, quizá por su actividad constante durante toda la vida.
+:::
+
+
 ## Ritmos: cómo se sincronizan las redes
 
 Las neuronas de una red tienden a activarse de forma rítmica y sincronizada. Esas oscilaciones se registran en el electroencefalograma como **ondas** de distinta frecuencia:

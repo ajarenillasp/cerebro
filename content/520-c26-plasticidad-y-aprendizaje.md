@@ -16,6 +16,10 @@ La **plasticidad** es la capacidad del sistema nervioso de cambiar con la experi
 
 **Ejemplos clásicos.** Los taxistas de Londres que aprendían el laberinto de calles para el examen «The Knowledge» mostraron un aumento del volumen de la parte posterior del hipocampo (Maguire y cols., 2000 y 2011). Aprender malabares aumentó en semanas la sustancia gris de zonas visuales del movimiento, y la disminuyó al dejar de practicar (Draganski, 2004). En personas ciegas de nacimiento, la corteza visual se usa para leer braille y procesar sonidos.
 
+::: {custom-style="Recuadro Ciencia"}
+**En profundidad: cómo se refuerza una sinapsis.** En 1949, Donald Hebb propuso que cuando una neurona contribuye repetidamente a activar otra, la conexión entre ambas se fortalece: «las neuronas que se activan juntas se conectan». En 1973, Timothy Bliss y Terje Lømo lo comprobaron en el hipocampo del conejo: una ráfaga de estímulos aumentaba durante horas la respuesta de la sinapsis. Es la **potenciación a largo plazo**. Su pieza clave es el receptor **NMDA** del glutamato, que funciona como un detector de coincidencias: solo deja pasar calcio si llega glutamato **y**, a la vez, la neurona receptora ya está activada, porque solo entonces sale el ion de magnesio que tapona el canal. El calcio activa enzimas (como la CaMKII) que añaden más receptores AMPA a la sinapsis, que así responde con más fuerza. Si el refuerzo se repite, se fabrican proteínas nuevas y la espina dendrítica crece: el cambio pasa de durar horas a durar semanas o toda la vida.
+:::
+
 ## Recuperarse de una lesión
 
 Tras un ictus o un traumatismo, la recuperación más rápida ocurre en las primeras semanas y meses, cuando el cerebro está más plástico. Las zonas sanas cercanas y algunas del hemisferio opuesto asumen funciones. La **rehabilitación** intensiva, repetitiva y orientada a tareas reales (fisioterapia, terapia ocupacional, logopedia) aprovecha esa plasticidad. Evidencia: **A**.
@@ -26,7 +30,7 @@ Tras un ictus o un traumatismo, la recuperación más rápida ocurre en las prim
 ## Cómo aprende mejor el cerebro
 
 ::: {custom-style="Recuadro Practico"}
-**Técnicas con evidencia sólida** (capítulo 17 para la memoria):
+**Técnicas con evidencia sólida** (el capítulo 27 las explica en detalle y propone un plan de estudio):
 
 - **Práctica de recuperación:** ponerse a prueba en lugar de releer.
 - **Práctica espaciada:** repartir el estudio en el tiempo.

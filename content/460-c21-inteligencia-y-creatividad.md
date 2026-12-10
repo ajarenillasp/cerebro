@@ -9,7 +9,7 @@ Pocas palabras se usan tanto y se entienden tan poco como «inteligencia». La p
 En los tests de inteligencia, las personas que puntúan bien en un tipo de tarea (vocabulario, razonamiento con figuras, cálculo, memoria) tienden a puntuar bien en las demás. Charles Spearman llamó a ese factor común **g**, la inteligencia general. Por debajo hay capacidades más específicas:
 
 - **Inteligencia fluida:** razonar ante problemas nuevos. Alcanza su máximo en la juventud y declina lentamente.
-- **Inteligencia cristalizada:** conocimientos y vocabulario acumulados. Sigue creciendo hasta edades avanzadas (capítulo 26).
+- **Inteligencia cristalizada:** conocimientos y vocabulario acumulados. Sigue creciendo hasta edades avanzadas (capítulo 29).
 - Velocidad de procesamiento, memoria de trabajo, capacidad visoespacial.
 
 El cociente intelectual (CI) es una puntuación relativa: 100 es la media de la población de referencia y dos tercios de las personas están entre 85 y 115.
@@ -27,11 +27,18 @@ El cociente intelectual (CI) es una puntuación relativa: 100 es la media de la 
 **Inteligencias múltiples y «tipos de inteligencia».** La teoría de Howard Gardner (1983) propone ocho o nueve inteligencias independientes (musical, corporal, interpersonal…). Ha sido muy útil para valorar talentos diversos en la escuela, pero no ha recibido apoyo empírico como descripción de capacidades separadas: muchas correlacionan entre sí, y otras son más bien talentos o rasgos de personalidad. Tampoco existe evidencia de que adaptar la enseñanza a la «inteligencia dominante» de cada alumno mejore el aprendizaje.
 :::
 
+::: {custom-style="Recuadro Ciencia"}
+**En profundidad: por qué la heredabilidad aumenta con la edad.** Parece paradójico que la influencia de los genes en la inteligencia crezca a medida que acumulamos experiencias. Una explicación es que, con la edad, las personas **eligen y crean** ambientes acordes con sus inclinaciones: quien disfruta leyendo lee más y aprende más, y esa diferencia, que empieza siendo pequeña, se amplifica. En la infancia, en cambio, el ambiente lo deciden sobre todo la familia y la escuela. Los estudios de ADN que suman miles de variantes genéticas (puntuaciones poligénicas) explican hoy en torno al 10 % de las diferencias en los años de estudio entre personas, mucho menos de lo que indican los estudios de gemelos. La distancia entre ambas cifras, llamada «heredabilidad perdida», es uno de los grandes temas de investigación de la genética.
+:::
+
 ## El cerebro inteligente
 
 No hay una zona de la inteligencia. Los estudios de neuroimagen asocian el razonamiento a una red **frontoparietal** (la teoría P-FIT de Jung y Haier) y a la eficiencia de la comunicación entre regiones, más que al tamaño. La correlación entre el volumen cerebral y el CI existe, pero es pequeña (en torno a 0,2-0,3). El cerebro de Einstein, estudiado durante décadas, mostró algunas particularidades anatómicas, pero con un solo caso no se pueden sacar conclusiones.
 
 ## La creatividad
+
+Las personas con capacidades intelectuales muy altas, y qué necesitan, se tratan en el capítulo 22.
+
 
 La creatividad es producir algo **nuevo y útil** (o valioso) en un contexto. Se puede estudiar con tareas como pensar usos inusuales para un objeto o asociar ideas lejanas.
 

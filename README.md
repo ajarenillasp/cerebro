@@ -8,7 +8,7 @@ Versión web de la guía «El cerebro: cómo percibimos, pensamos y sentimos» (
 
 ## Qué incluye
 
-- **38 capítulos** en siete partes, epílogo y anexos.
+- **46 capítulos** en siete partes, epílogo y anexos.
 - **Buscador** (`/buscar?q=...`) insensible a acentos.
 - **Asistente** (`/asistente`): responde solo con fragmentos del libro, cita el capítulo y avisa ante señales de alarma. Usa una API compatible con OpenAI (la misma configuración que SMASP Call).
 - **Versión completa** para imprimir o guardar en PDF (`/completo`) y **descarga en Word** (`descargas/`).

@@ -45,9 +45,13 @@ Conviene distinguir dos sentidos:
 
 - **Espacio de trabajo global** (Bernard Baars, Stanislas Dehaene): la consciencia aparece cuando la información se «difunde» a muchas regiones a la vez, con la participación de la corteza prefrontal.
 - **Información integrada** (Giulio Tononi): la consciencia depende de cuánto integra un sistema la información; propone una medida matemática, φ.
-- **Procesamiento predictivo y otras.** Teorías de orden superior, de bucles recurrentes y basadas en la percepción del propio cuerpo.
+- **Procesamiento predictivo y otras** (capítulo 24). Teorías de orden superior, de bucles recurrentes y basadas en la percepción del propio cuerpo.
 
-En 2023 se publicaron los primeros resultados de un experimento «adversarial», en el que los defensores de dos teorías acordaron de antemano qué resultados darían o quitarían la razón a cada una. Ninguna salió del todo confirmada, y el debate, incluso sobre si la teoría de la información integrada es científica, se volvió muy intenso. No existe todavía una teoría aceptada de la consciencia.
+Ninguna teoría ha logrado imponerse, y todavía no existe una explicación aceptada de la consciencia.
+
+::: {custom-style="Recuadro Ciencia"}
+**En profundidad: el duelo de las teorías.** Entre 2019 y 2025, el consorcio Cogitate organizó una «colaboración adversarial»: los defensores de la teoría del espacio de trabajo global y de la teoría de la información integrada acordaron de antemano qué resultados darían o quitarían la razón a cada una. Unos 250 voluntarios vieron imágenes mientras se registraba su actividad cerebral con resonancia, magnetoencefalografía y electrodos intracraneales. Los resultados, publicados en *Nature* en 2025 tras unos primeros datos presentados en 2023, fueron un empate incómodo. La corteza posterior mantenía información sobre lo que se veía, como predice la información integrada, pero no apareció la sincronización sostenida que esa teoría esperaba. El espacio de trabajo predecía una «ignición» de la corteza prefrontal también al desaparecer el estímulo, y no se encontró. El experimento no dio la razón a ninguna, pero mostró una forma nueva y más honesta de poner a prueba las grandes teorías, y el debate, incluso sobre si la información integrada es una teoría científica, se volvió muy intenso.
+:::
 
 ::: {custom-style="Recuadro Ciencia"}
 **Detectar consciencia en el coma.** En 2006, el equipo de Adrian Owen pidió a una paciente en estado vegetativo, mientras estaba en una resonancia, que imaginara jugar al tenis o recorrer su casa. Su cerebro activó las mismas zonas que el de personas sanas. Estudios posteriores estiman que alrededor de una de cada cuatro personas sin respuesta aparente muestra signos de consciencia encubierta con estas técnicas. Esto tiene enormes implicaciones éticas y para el pronóstico.
@@ -56,7 +60,7 @@ En 2023 se publicaron los primeros resultados de un experimento «adversarial»,
 ## Estados alterados
 
 - **La anestesia general** suprime la consciencia alterando la comunicación entre el tálamo y la corteza y entre regiones corticales.
-- **Los sueños** son una forma de consciencia con poco contacto con el exterior (capítulo 25).
+- **Los sueños** son una forma de consciencia con poco contacto con el exterior (capítulo 28).
 - **La meditación, la hipnosis y algunas drogas** cambian la experiencia consciente y se usan como herramientas de investigación.
 - **El «libre albedrío».** Los experimentos de Benjamin Libet (1983) mostraron una actividad cerebral que precedía a la decisión consciente de mover un dedo. Se interpretaron como prueba de que no decidimos libremente, pero estudios posteriores sugieren que esa actividad refleja en parte fluctuaciones aleatorias, no una decisión ya tomada. El debate filosófico sigue abierto.
 

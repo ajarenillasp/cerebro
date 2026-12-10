@@ -9,9 +9,11 @@ const VISUALS = [
     'sentidos' => ['Los sentidos comparados', 'Receptores, rutas y curiosidades de cada sentido, y su relación con la migraña.', 'waves', '#C98A1E', [6, 7, 8, 9, 10]],
     'cifras'   => ['El cerebro en cifras', 'Neuronas, energía, cables y conexiones: los números que dan la escala del cerebro.', 'users', '#C4553D', [1, 2, 4]],
     'autonomo' => ['El cerebro vegetativo', 'Qué hacen el simpático y el parasimpático en cada órgano, el nervio vago y por qué no tenemos un cerebro reptiliano.', 'heart', '#3C8D5A', [12, 15]],
-    'sueno'    => ['Una noche de sueño', 'Las fases y los ciclos de una noche, los dos relojes del sueño y cuánto dormir a cada edad.', 'moon', '#3E6FA8', [25]],
-    'cefaleas' => ['Mapa de las cefaleas', 'Los tipos de dolor de cabeza, cómo distinguir los más frecuentes y cuándo es una urgencia.', 'alert', '#C4553D', [27, 28, 29]],
-    'cuidar'   => ['Cómo proteger el cerebro', 'Los 14 factores modificables del riesgo de demencia y los hábitos con más evidencia.', 'shield', '#3C8D5A', [26, 30, 35]],
+    'sueno'    => ['Una noche de sueño', 'Las fases y los ciclos de una noche, los dos relojes del sueño y cuánto dormir a cada edad.', 'moon', '#3E6FA8', [28]],
+    'cefaleas' => ['Mapa de las cefaleas', 'Los tipos de dolor de cabeza, cómo distinguir los más frecuentes y cuándo es una urgencia.', 'alert', '#C4553D', [30, 31, 32]],
+    'estudiar' => ['Estudiar con la ciencia', 'Qué técnicas de estudio funcionan, cómo vencer la curva del olvido y un calendario de repasos.', 'book', '#3E6FA8', [27, 26, 17]],
+    'potencial'=> ['El potencial del cerebro', 'Qué aumenta de verdad tus capacidades, qué tiene un efecto limitado y qué no está demostrado.', 'brain', '#7B5EA7', [41, 40, 22]],
+    'cuidar'   => ['Cómo proteger el cerebro', 'Los 14 factores modificables del riesgo de demencia y los hábitos con más evidencia.', 'shield', '#3C8D5A', [29, 33, 39]],
 ];
 
 function visual_for_chapter(int $n): array {
@@ -286,4 +288,42 @@ function vx_cuidar(): void {
     echo '<h2 class="vx-h2">Ocho hábitos con evidencia</h2><div class="nt-grid">';
     foreach ([['Ejercicio', 'run', '150-300 min semanales y fuerza 2 días', 'A', '#C4553D'], ['Sueño', 'moon', '7-9 horas con horario regular', 'A-B', '#3E6FA8'], ['Tensión arterial', 'heart', 'Medirla y tratarla', 'A', '#C4553D'], ['No fumar', 'wind', 'A cualquier edad', 'A', '#5F6B7A'], ['Alcohol', 'drop', 'Cuanto menos, mejor', 'B', '#C98A1E'], ['Dieta mediterránea', 'leaf', 'Verdura, legumbres, aceite de oliva', 'B', '#3C8D5A'], ['Vínculos y retos', 'users', 'Relaciones y aprender cosas nuevas', 'B-C', '#7B5EA7'], ['Oído y vista', 'eye', 'Audífonos y gafas si hacen falta', 'B', '#2F7F86']] as [$n, $ic, $d, $ev, $c]) echo '<div style="--tc:' . $c . '"><header><strong>' . icon($ic, 16) . ' ' . h($n) . '</strong><span>Evidencia ' . h($ev) . '</span></header><p>' . h($d) . '</p></div>';
     echo '</div>';
+}
+
+
+// ---------------------------------------------------------------- 10. Estudiar
+function vx_estudiar(): void {
+    $T = [['Práctica de recuperación (ponerse a prueba)', 3], ['Práctica espaciada', 3], ['Práctica intercalada', 2], ['Interrogación elaborativa («¿por qué?»)', 2], ['Autoexplicación', 2], ['Resumir', 1], ['Subrayar', 1], ['Palabras clave', 1], ['Imágenes mentales del texto', 1], ['Releer', 1]];
+    $C = [3 => ['#3C8D5A', 'Alta'], 2 => ['#C98A1E', 'Moderada'], 1 => ['#9AA3AE', 'Baja']];
+    echo '<figure class="vx-figure"><h3 class="fig-t">Utilidad de diez técnicas de estudio</h3><div class="lancet">';
+    foreach ($T as [$n, $v]) echo '<div><span>' . h($n) . '</span><div class="bar"><i style="width:' . ($v / 3 * 100) . '%;background:' . $C[$v][0] . '"></i></div><b>' . $C[$v][1] . '</b></div>';
+    echo '</div><figcaption>Clasificación de Dunlosky y colaboradores (2013), a partir de cientos de estudios. Las técnicas más populares, releer y subrayar, son de las menos eficaces.</figcaption></figure>';
+    // Curva del olvido: sin repaso y con repasos espaciados
+    $W = 900; $H = 280; $x = fn($d) => 80 + $d / 30 * ($W - 110); $y = fn($r) => 30 + (1 - $r) * ($H - 60);
+    $sin = []; for ($d = 0; $d <= 30; $d += 0.25) $sin[] = round($x($d), 1) . ',' . round($y(0.25 + 0.75 * exp(-$d / 1.6)), 1);
+    $rev = [0, 1, 3, 7, 21]; $con = []; $str = 1.6;
+    foreach ($rev as $i => $r0) { $r1 = $rev[$i + 1] ?? 30; for ($d = $r0; $d <= $r1; $d += 0.25) $con[] = round($x($d), 1) . ',' . round($y(0.35 + 0.65 * exp(-($d - $r0) / $str)), 1); $str *= 2.6; }
+    echo '<figure class="vx-figure"><h3 class="fig-t">La curva del olvido y el efecto de repasar</h3><svg viewBox="0 0 ' . $W . ' ' . ($H + 30) . '" role="img" aria-label="Sin repaso, el recuerdo cae deprisa en los primeros días; con repasos espaciados a 1, 3, 7 y 21 días, cada caída es más lenta">';
+    foreach ([1, 0.75, 0.5, 0.25] as $r) echo '<line x1="80" x2="' . ($W - 30) . '" y1="' . $y($r) . '" y2="' . $y($r) . '" class="grid"/><text x="70" y="' . ($y($r) + 5) . '" text-anchor="end" class="vx-axis small">' . ($r * 100) . ' %</text>';
+    foreach ([0, 3, 7, 14, 21, 30] as $d) echo '<text x="' . $x($d) . '" y="' . ($H + 22) . '" text-anchor="middle" class="vx-axis small">día ' . $d . '</text>';
+    foreach (array_slice($rev, 1) as $d) echo '<line x1="' . $x($d) . '" x2="' . $x($d) . '" y1="' . $y(1) . '" y2="' . $y(0) . '" stroke="#3C8D5A" stroke-dasharray="4 4" opacity=".5"/>';
+    echo '<polyline points="' . implode(' ', $sin) . '" fill="none" stroke="#C4553D" stroke-width="3"/><polyline points="' . implode(' ', $con) . '" fill="none" stroke="#3C8D5A" stroke-width="3"/>';
+    echo '<text x="' . ($x(24)) . '" y="' . ($y(0.25) + 22) . '" class="vx-axis" fill="#C4553D">Sin repaso</text><text x="' . ($x(8.5)) . '" y="' . ($y(0.7)) . '" class="vx-axis" fill="#3C8D5A">Con repasos espaciados (días 1, 3, 7 y 21)</text>';
+    echo '</svg><figcaption>Esquema orientativo basado en Ebbinghaus (1885) y estudios posteriores. Cada repaso, si es una prueba de recuperación y no una relectura, hace que el olvido siguiente sea más lento.</figcaption></figure>';
+    echo '<h2 class="vx-h2">Un calendario de repasos</h2><div class="steps-cal">';
+    foreach ([['Día 0', 'Estudia y haz la hoja en blanco'], ['Día 1', 'Primer repaso con preguntas'], ['Día 3', 'Segundo repaso'], ['Día 7', 'Tercer repaso, mezclando temas'], ['Día 21', 'Examen de prueba'], ['Examen', 'Repaso breve y a dormir']] as [$d, $t]) echo '<div><strong>' . h($d) . '</strong><span>' . h($t) . '</span></div>';
+    echo '</div>';
+    echo '<h2 class="vx-h2">Las cuatro reglas</h2><div class="nt-grid">';
+    foreach ([['Ponte a prueba', 'search', 'Recordar sin mirar enseña más que releer', 'A', '#3C8D5A'], ['Espacia', 'calendar', 'Varias sesiones cortas en días distintos', 'A', '#3E6FA8'], ['Mezcla', 'list', 'Problemas de tipos distintos en la misma sesión', 'B', '#C98A1E'], ['Duerme', 'moon', 'El sueño fija lo aprendido; sin trasnochar el día antes', 'A-B', '#7B5EA7']] as [$n, $ic, $d, $ev, $c]) echo '<div style="--tc:' . $c . '"><header><strong>' . icon($ic, 16) . ' ' . h($n) . '</strong><span>Evidencia ' . h($ev) . '</span></header><p>' . h($d) . '</p></div>';
+    echo '</div>';
+}
+
+// ---------------------------------------------------------------- 11. Potencial
+function vx_potencial(): void {
+    echo '<div class="sem3"><div style="--sc:#3C8D5A"><h3>' . icon('shield', 20) . ' Funciona</h3><ul><li>Aprender a fondo: el conocimiento organizado</li><li>Práctica deliberada con retroalimentación</li><li>Educación: cada año suma puntos de CI</li><li>Dormir 7-9 horas</li><li>Ejercicio físico regular</li><li>Cuidar tensión, oído y vista</li></ul></div><div style="--sc:#C98A1E"><h3>' . icon('traffic', 20) . ' Efecto limitado o concreto</h3><ul><li>Cafeína: más alerta, no más inteligencia</li><li>Videojuegos de acción: atención visual</li><li>Meditación: estrés y ánimo; algo de atención</li><li>Entrenamiento de velocidad en mayores: prometedor</li><li>Estimulantes en sanos: poco y con riesgos</li></ul></div><div style="--sc:#C4553D"><h3>' . icon('alert', 20) . ' No demostrado</h3><ul><li>Juegos cerebrales para la inteligencia</li><li>Suplementos «nootrópicos»</li><li>El efecto Mozart</li><li>Estimulación eléctrica doméstica</li><li>Microdosis de psicodélicos</li><li>La lectura rápida</li></ul></div></div>';
+    echo '<h2 class="vx-h2">Se mejora en lo que se practica</h2><div class="streams"><div style="--tc:#3C8D5A"><strong>Transferencia cercana</strong><span>Practicar un juego de memoria mejora en ese juego y en tareas muy parecidas.</span><small>Lo habitual y bien demostrado</small></div><div style="--tc:#C4553D"><strong>Transferencia lejana</strong><span>Que ese juego mejore la inteligencia, las notas o el trabajo apenas ocurre.</span><small>Para mejorar en algo, practica eso</small></div></div>';
+    echo '<figure class="vx-figure"><h3 class="fig-t">¿Cuánto explica la práctica deliberada?</h3><div class="lancet">';
+    foreach ([['Juegos (ajedrez…)', 26], ['Música', 21], ['Deporte', 18], ['Estudios', 4], ['Profesiones', 1]] as [$n, $v]) echo '<div><span>' . h($n) . '</span><div class="bar"><i style="width:' . ($v / 30 * 100) . '%;background:#7B5EA7"></i></div><b>' . ($v === 1 ? '&lt;1' : $v) . ' %</b></div>';
+    echo '</div><figcaption>Porcentaje de las diferencias de rendimiento explicado por la cantidad de práctica deliberada (metaanálisis de Macnamara y colaboradores, 2014). La práctica es imprescindible, pero no lo explica todo: influyen la capacidad, la edad de inicio, la motivación, la enseñanza y la suerte.</figcaption></figure>';
+    echo '<div class="box box-practico"><p><strong>No hay un 90 % del cerebro dormido.</strong> El potencial está en la plasticidad: en lo que aprendes y practicas, y en las condiciones que le das al cerebro para cambiar.</p></div>';
 }

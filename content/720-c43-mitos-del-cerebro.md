@@ -12,8 +12,8 @@ Los «neuromitos» son ideas falsas sobre el cerebro que se repiten en libros, c
 | Hay diez células gliales por cada neurona | **CHISME** | La proporción es cercana a una a una | 2 |
 | Nacemos con todas las neuronas que tendremos | **Matizable** | Se forman pocas neuronas nuevas en el adulto; el debate sigue abierto | 2 |
 | La dopamina es la molécula del placer | **Simplificación** | Señala el error de predicción y la motivación | 3, 14 |
-| Cada persona tiene un estilo de aprendizaje visual, auditivo o kinestésico | **CHISME** | Enseñar según el «estilo» no mejora el aprendizaje | 24 |
-| Escuchar a Mozart hace más inteligentes a los bebés | **CHISME** | El efecto original fue breve y no se replicó | 23 |
+| Cada persona tiene un estilo de aprendizaje visual, auditivo o kinestésico | **CHISME** | Enseñar según el «estilo» no mejora el aprendizaje | 26 |
+| Escuchar a Mozart hace más inteligentes a los bebés | **CHISME** | El efecto original fue breve y no se replicó | 25 |
 | Los juegos de entrenamiento cerebral te hacen más inteligente | **CHISME** | Mejoras en el propio juego, poca transferencia | 4, 20 |
 | La multitarea es eficiente | **CHISME** | Alternamos con un coste en tiempo y errores | 16 |
 | Tenemos menos capacidad de atención que un pez de colores | **CHISME** | La cifra no procede de ningún estudio | 16 |
@@ -21,15 +21,19 @@ Los «neuromitos» son ideas falsas sobre el cerebro que se repiten en libros, c
 | Desahogar la ira golpeando algo la reduce | **CHISME** | La mantiene o la aumenta | 13 |
 | Un hábito se forma en 21 días | **CHISME** | La mediana fue de 66 días, con mucha variación | 14 |
 | Hay un mapa de los sabores en la lengua | **CHISME** | Toda la lengua detecta todos los sabores | 10 |
-| Las gafas de colores curan la dislexia | **CHISME** | La dislexia es un problema fonológico | 18 |
+| Las gafas de colores curan la dislexia | **CHISME** | La dislexia es un problema fonológico | 18, 38 |
 | El bilingüismo da una ventaja cognitiva general | **Dudoso** | Efectos pequeños o nulos en los estudios grandes | 18 |
 | El azúcar provoca hiperactividad en los niños | **CHISME** | Los ensayos doble ciego no lo confirman; influyen las expectativas de los padres | — |
 | El cerebro masculino y el femenino son dos tipos distintos | **Simplificación** | Hay diferencias medias en algunas medidas, pero cada cerebro es un mosaico y las distribuciones se solapan mucho | — |
-| El alcohol mata neuronas | **Matizable** | El consumo moderado daña sobre todo conexiones y sustancia blanca; el excesivo sí causa pérdida neuronal y daño grave | 23 |
-| La oxitocina es la hormona de la confianza | **Simplificación** | Efectos dependientes del contexto y poco replicados | 15, 22 |
-| Los complementos para la memoria previenen el alzhéimer | **CHISME** | Ginkgo, omega-3 y nootrópicos no lo han demostrado | 26, 35 |
-| El aluminio causa alzhéimer | **CHISME** | Hipótesis no confirmada | 32 |
-| Las vacunas causan autismo | **CHISME** | Descartado en estudios con millones de niños | 22 |
+| El alcohol mata neuronas | **Matizable** | El consumo moderado daña sobre todo conexiones y sustancia blanca; el excesivo sí causa pérdida neuronal y daño grave | 25 |
+| La oxitocina es la hormona de la confianza | **Simplificación** | Efectos dependientes del contexto y poco replicados | 15, 23 |
+| Los complementos para la memoria previenen el alzhéimer | **CHISME** | Ginkgo, omega-3 y nootrópicos no lo han demostrado | 29, 39 |
+| Las personas superdotadas tienen más problemas mentales | **CHISME** | Los estudios grandes no lo confirman; tienen menos ansiedad | 22 |
+| Se puede leer muy deprisa sin perder comprensión | **CHISME** | La velocidad la limitan el reconocimiento de palabras y la comprensión | 27 |
+| Releer y subrayar son buenas formas de estudiar | **CHISME** | Ponerse a prueba y espaciar el estudio funcionan mucho mejor | 27 |
+| Los nootrópicos aumentan la inteligencia | **CHISME** | Ningún suplemento ni fármaco la aumenta de forma importante en personas sanas | 41 |
+| El aluminio causa alzhéimer | **CHISME** | Hipótesis no confirmada | 35 |
+| Las vacunas causan autismo | **CHISME** | Descartado en estudios con millones de niños | 23 |
 | Podemos «activar el nervio vago» con trucos para curar la ansiedad | **Dudoso** | Efectos breves; la teoría polivagal es controvertida | 12 |
 | La memoria funciona como una grabación | **CHISME** | La memoria reconstruye y puede distorsionarse | 17 |
 

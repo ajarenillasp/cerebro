@@ -772,3 +772,10 @@ label.btn{cursor:pointer}
 @media (max-width:800px){.ans{font-size:.8rem;gap:4px}.ans-cell,.ans-col{padding:8px}.ans-cell.organ{white-space:normal}.triune,.cef-groups,.cef-cols,.sem3{grid-template-columns:1fr}.lancet>div{grid-template-columns:130px 1fr 40px}}
 .triune .badge{justify-self:start}
 .nt-grid header span{white-space:nowrap}
+.steps-cal{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-bottom:16px;counter-reset:s}
+.steps-cal div{position:relative;padding:34px 10px 10px;text-align:center;display:grid;gap:4px}
+.steps-cal div::before{content:"";position:absolute;top:10px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:#3C8D5A;z-index:1}
+.steps-cal div::after{content:"";position:absolute;top:17px;left:0;right:0;height:2px;background:color-mix(in srgb,#3C8D5A 40%,transparent)}
+.steps-cal strong{font:400 1.1rem var(--serif)}
+.steps-cal span{font-size:.85rem;color:var(--ink-2)}
+@media (max-width:800px){.steps-cal{grid-template-columns:repeat(3,1fr)}}

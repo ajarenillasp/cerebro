@@ -42,6 +42,11 @@ Recomendaciones de la Academia Americana de Medicina del Sueño y la Fundación 
 - **Limpieza:** el espacio entre las células aumenta durante el sueño en ratones, lo que favorecería la retirada de desechos (sistema glinfático); los detalles de este mecanismo se debaten (capítulo 1).
 - **Cuerpo:** dormir poco altera el apetito (más grelina, menos leptina), la sensibilidad a la insulina, la tensión arterial y la respuesta a las vacunas.
 
+::: {custom-style="Recuadro Ciencia"}
+**En profundidad: ¿limpia el sueño el cerebro?** En 2013, el equipo de Maiken Nedergaard publicó en *Science* que, en ratones dormidos, el espacio entre las células del cerebro aumentaba alrededor de un 60 % y el líquido cefalorraquídeo circulaba mejor, lo que aceleraba la eliminación de la proteína beta-amiloide. Nació así la idea del sueño como «lavado» del cerebro, que se popularizó enormemente. En personas, una sola noche sin dormir aumenta ligeramente el amiloide medido en el cerebro. Pero en 2024, un equipo del Imperial College de Londres midió la eliminación de una sustancia marcadora en ratones y encontró lo contrario: era alrededor de un 30 % **menor** durante el sueño y un 50 % menor con anestesia. Otros investigadores han criticado sus métodos. El debate sigue abierto. Lo que no está en duda es que dormir poco de forma crónica se asocia a peor salud cerebral.
+:::
+
+
 ## Los trastornos más frecuentes
 
 - **Insomnio crónico:** dificultad para dormir al menos tres noches por semana durante tres meses, con repercusión de día. El tratamiento de primera elección es la **terapia cognitivo-conductual para el insomnio (TCC-I)**, más eficaz a largo plazo que los somníferos. Evidencia: **A**. Los hipnóticos son útiles a corto plazo, pero generan tolerancia y dependencia.

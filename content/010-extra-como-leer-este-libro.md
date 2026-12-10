@@ -18,10 +18,10 @@ Es el libro hermano de la guía *Migraña: del gen a la sinapsis, del síntoma a
 - **Parte I. El órgano y sus piezas:** anatomía, neuronas y glía, sinapsis, redes y métodos para estudiar el cerebro.
 - **Parte II. Percibir el mundo:** visión, oído y equilibrio, tacto y dolor, olfato y gusto.
 - **Parte III. Mover y sentir:** movimiento, el cerebro vegetativo (sistema nervioso autónomo), emociones, motivación y estrés.
-- **Parte IV. Pensar:** atención y consciencia, memoria, lenguaje, razonamiento y decisiones, funciones ejecutivas, inteligencia y creatividad, y el cerebro social.
-- **Parte V. El cerebro a lo largo de la vida:** desarrollo, plasticidad y aprendizaje, sueño, envejecimiento.
-- **Parte VI. Cuando algo falla:** los dolores de cabeza, de la cefalea tensional a las cefaleas secundarias, y lo esencial del ictus, la epilepsia, las demencias, los traumatismos craneales y la salud mental.
-- **Parte VII. Cuidar el cerebro:** hábitos con evidencia, mitos y tecnologías del futuro.
+- **Parte IV. Pensar:** atención y consciencia, memoria, lenguaje, razonamiento y decisiones, funciones ejecutivas, inteligencia y creatividad, altas capacidades, el cerebro social y el cerebro que predice.
+- **Parte V. El cerebro a lo largo de la vida:** desarrollo, plasticidad y aprendizaje, cómo estudiar según la ciencia, sueño y envejecimiento.
+- **Parte VI. Cuando algo falla:** los dolores de cabeza, de la cefalea tensional a las cefaleas secundarias, y lo esencial del ictus, la epilepsia, las demencias, los traumatismos craneales, la salud mental y las dificultades del aprendizaje y el TDAH.
+- **Parte VII. Cuidar el cerebro:** hábitos con evidencia, cómo pensar mejor, el potencial del cerebro, los problemas cotidianos de la mente, mitos, curiosidades y tecnologías del futuro.
 
 ## Cómo se marca la evidencia {.unnumbered}
 
@@ -37,7 +37,7 @@ Como en la guía de migraña, las afirmaciones sobre qué funciona para cuidar e
 
 ## Un libro vivo {.unnumbered}
 
-El libro se escribió por etapas y se seguirá actualizando. Esta edición incluye las siete partes completas, con 38 capítulos, un epílogo y anexos. Los cambios quedan registrados en el historial (Anexo C), y cada capítulo indica la fecha de su última revisión.
+El libro se escribió por etapas y se seguirá actualizando. Esta edición incluye las siete partes completas, con 46 capítulos, un epílogo y anexos. Los cambios quedan registrados en el historial (Anexo C), y cada capítulo indica la fecha de su última revisión.
 
 ::: {custom-style="Recuadro Alerta"}
 Este libro es divulgativo y de consulta: **no sustituye la valoración de un profesional sanitario**. Ante síntomas neurológicos nuevos o bruscos (debilidad, dificultad para hablar, pérdida de visión, el peor dolor de cabeza de tu vida), llama al 112.

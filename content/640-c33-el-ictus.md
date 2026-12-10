@@ -35,7 +35,7 @@ El 112 activa el **Código Ictus**: el aviso al hospital adecuado para que un eq
 
 ## Después del ictus
 
-- **Rehabilitación** precoz e intensiva: fisioterapia, terapia ocupacional, logopedia, aprovechando la plasticidad del cerebro (capítulo 24).
+- **Rehabilitación** precoz e intensiva: fisioterapia, terapia ocupacional, logopedia, aprovechando la plasticidad del cerebro (capítulo 26).
 - **Prevención de un segundo ictus:** antiagregantes o anticoagulantes según la causa, control de la tensión y del colesterol, dejar de fumar.
 - **Secuelas invisibles:** cansancio, depresión (en alrededor de un tercio de los pacientes), dificultades de atención y memoria. Merecen tratamiento.
 
