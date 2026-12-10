@@ -9,11 +9,11 @@ const VISUALS = [
     'sentidos' => ['Los sentidos comparados', 'Receptores, rutas y curiosidades de cada sentido, y su relación con la migraña.', 'waves', '#C98A1E', [6, 7, 8, 9, 10]],
     'cifras'   => ['El cerebro en cifras', 'Neuronas, energía, cables y conexiones: los números que dan la escala del cerebro.', 'users', '#C4553D', [1, 2, 4]],
     'autonomo' => ['El cerebro vegetativo', 'Qué hacen el simpático y el parasimpático en cada órgano, el nervio vago y por qué no tenemos un cerebro reptiliano.', 'heart', '#3C8D5A', [12, 15]],
-    'sueno'    => ['Una noche de sueño', 'Las fases y los ciclos de una noche, los dos relojes del sueño y cuánto dormir a cada edad.', 'moon', '#3E6FA8', [28]],
-    'cefaleas' => ['Mapa de las cefaleas', 'Los tipos de dolor de cabeza, cómo distinguir los más frecuentes y cuándo es una urgencia.', 'alert', '#C4553D', [30, 31, 32]],
-    'estudiar' => ['Estudiar con la ciencia', 'Qué técnicas de estudio funcionan, cómo vencer la curva del olvido y un calendario de repasos.', 'book', '#3E6FA8', [27, 26, 17]],
-    'potencial'=> ['El potencial del cerebro', 'Qué aumenta de verdad tus capacidades, qué tiene un efecto limitado y qué no está demostrado.', 'brain', '#7B5EA7', [41, 40, 22]],
-    'cuidar'   => ['Cómo proteger el cerebro', 'Los 14 factores modificables del riesgo de demencia y los hábitos con más evidencia.', 'shield', '#3C8D5A', [29, 33, 39]],
+    'sueno'    => ['Una noche de sueño', 'Las fases y los ciclos de una noche, los dos relojes del sueño y cuánto dormir a cada edad.', 'moon', '#3E6FA8', [31]],
+    'cefaleas' => ['Mapa de las cefaleas', 'Los tipos de dolor de cabeza, cómo distinguir los más frecuentes y cuándo es una urgencia.', 'alert', '#C4553D', [33, 34, 35]],
+    'estudiar' => ['Estudiar con la ciencia', 'Qué técnicas de estudio funcionan, cómo vencer la curva del olvido y un calendario de repasos.', 'book', '#3E6FA8', [28, 29, 27, 30]],
+    'potencial'=> ['El potencial del cerebro', 'Qué aumenta de verdad tus capacidades, qué tiene un efecto limitado y qué no está demostrado.', 'brain', '#7B5EA7', [44, 43, 22]],
+    'cuidar'   => ['Cómo proteger el cerebro', 'Los 14 factores modificables del riesgo de demencia y los hábitos con más evidencia.', 'shield', '#3C8D5A', [32, 36, 42]],
 ];
 
 function visual_for_chapter(int $n): array {
@@ -293,11 +293,12 @@ function vx_cuidar(): void {
 
 // ---------------------------------------------------------------- 10. Estudiar
 function vx_estudiar(): void {
-    $T = [['Práctica de recuperación (ponerse a prueba)', 3], ['Práctica espaciada', 3], ['Práctica intercalada', 2], ['Interrogación elaborativa («¿por qué?»)', 2], ['Autoexplicación', 2], ['Resumir', 1], ['Subrayar', 1], ['Palabras clave', 1], ['Imágenes mentales del texto', 1], ['Releer', 1]];
-    $C = [3 => ['#3C8D5A', 'Alta'], 2 => ['#C98A1E', 'Moderada'], 1 => ['#9AA3AE', 'Baja']];
-    echo '<figure class="vx-figure"><h3 class="fig-t">Utilidad de diez técnicas de estudio</h3><div class="lancet">';
-    foreach ($T as [$n, $v]) echo '<div><span>' . h($n) . '</span><div class="bar"><i style="width:' . ($v / 3 * 100) . '%;background:' . $C[$v][0] . '"></i></div><b>' . $C[$v][1] . '</b></div>';
-    echo '</div><figcaption>Clasificación de Dunlosky y colaboradores (2013), a partir de cientos de estudios. Las técnicas más populares, releer y subrayar, son de las menos eficaces.</figcaption></figure>';
+    $T = [['Práctica espaciada', 0.85, 3], ['Ponerse a prueba', 0.74, 3], ['Preguntarse por qué', 0.56, 2], ['Imágenes mentales del texto', 0.56, 1], ['Autoexplicación', 0.54, 2], ['Palabras clave', 0.50, 1], ['Releer', 0.47, 1], ['Práctica intercalada', 0.47, 2], ['Subrayar', 0.44, 1], ['Resumir', 0.44, 1]];
+    $C = [3 => ['#3C8D5A', 'alta'], 2 => ['#C98A1E', 'moderada'], 1 => ['#9AA3AE', 'baja']];
+    echo '<figure class="vx-figure"><h3 class="fig-t">Cuánto ayudan diez técnicas de estudio</h3><div class="lancet">';
+    foreach ($T as [$n, $v, $u]) echo '<div><span>' . h($n) . '</span><div class="bar"><i style="width:' . round($v / 0.9 * 100) . '%;background:' . $C[$u][0] . '"></i></div><b>' . number_format($v, 2, ',', '') . '</b></div>';
+    echo '</div><div class="dy-legend">'; foreach ($C as [$c, $l]) echo '<span><i style="background:' . $c . '"></i>Utilidad ' . $l . '</span>'; echo '</div>';
+    echo '<figcaption>Tamaño del efecto medio de cada técnica frente a grupos de comparación (metaanálisis de Donoghue y Hattie, 2021: 242 estudios y más de 169.000 participantes). El color indica la utilidad general que les dio la revisión de Dunlosky y colaboradores (2013), que tiene en cuenta además en cuántas situaciones funcionan. Todas ayudan algo; espaciar y ponerse a prueba son las que más rinden. La mayoría de los estudios medían recuerdo de datos: para la comprensión profunda, los efectos son menores.</figcaption></figure>';
     // Curva del olvido: sin repaso y con repasos espaciados
     $W = 900; $H = 280; $x = fn($d) => 80 + $d / 30 * ($W - 110); $y = fn($r) => 30 + (1 - $r) * ($H - 60);
     $sin = []; for ($d = 0; $d <= 30; $d += 0.25) $sin[] = round($x($d), 1) . ',' . round($y(0.25 + 0.75 * exp(-$d / 1.6)), 1);

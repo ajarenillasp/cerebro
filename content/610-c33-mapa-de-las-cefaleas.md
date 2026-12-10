@@ -19,9 +19,9 @@ El trigémino y los nervios cervicales convergen en un mismo núcleo del tronco 
 
 | Grupo | Qué son | Ejemplos |
 |---|---|---|
-| **Cefaleas primarias** | El dolor es la enfermedad; no hay otra causa | Migraña, cefalea tensional, cefalea en racimos y otras (capítulo 31) |
-| **Cefaleas secundarias** | El dolor es síntoma de otra cosa | Por fiebre o infección, abuso de medicación, hipertensión intracraneal, hemorragia, tumor, arteritis (capítulo 32) |
-| **Neuralgias y dolores faciales** | Dolor de un nervio concreto | Neuralgia del trigémino, del occipital (capítulo 32) |
+| **Cefaleas primarias** | El dolor es la enfermedad; no hay otra causa | Migraña, cefalea tensional, cefalea en racimos y otras (capítulo 34) |
+| **Cefaleas secundarias** | El dolor es síntoma de otra cosa | Por fiebre o infección, abuso de medicación, hipertensión intracraneal, hemorragia, tumor, arteritis (capítulo 35) |
+| **Neuralgias y dolores faciales** | Dolor de un nervio concreto | Neuralgia del trigémino, del occipital (capítulo 35) |
 
 Más del 90 % de las consultas por dolor de cabeza corresponden a cefaleas primarias, sobre todo migraña y cefalea tensional.
 

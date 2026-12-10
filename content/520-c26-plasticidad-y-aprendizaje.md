@@ -30,7 +30,7 @@ Tras un ictus o un traumatismo, la recuperación más rápida ocurre en las prim
 ## Cómo aprende mejor el cerebro
 
 ::: {custom-style="Recuadro Practico"}
-**Técnicas con evidencia sólida** (el capítulo 27 las explica en detalle y propone un plan de estudio):
+**Técnicas con evidencia sólida** (los capítulos 27 a 30 las explican en detalle y proponen planes de estudio):
 
 - **Práctica de recuperación:** ponerse a prueba en lugar de releer.
 - **Práctica espaciada:** repartir el estudio en el tiempo.

@@ -57,7 +57,7 @@ Expresar los datos como **frecuencias naturales** («9 de cada 108») en lugar d
 
 ## Decidir mejor
 
-El capítulo 40 desarrolla estas ideas con herramientas prácticas para razonar mejor.
+El capítulo 43 desarrolla estas ideas con herramientas prácticas para razonar mejor.
 
 - **Dormir y descansar** antes de las decisiones importantes: el cansancio y el hambre aumentan los atajos.
 - **Pensar en contra:** buscar activamente los argumentos contrarios a la opción preferida.

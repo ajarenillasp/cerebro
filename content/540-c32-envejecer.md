@@ -66,5 +66,5 @@ No significa que se pueda evitar el 45 % de las demencias de cada persona, sino 
 :::
 
 ::: {custom-style="Recuadro Clave"}
-**Puente con la migraña.** La migraña suele mejorar con la edad y en muchas mujeres tras la menopausia. Las auras pueden persistir sin dolor, y a partir de los 50 años un aura nueva obliga a descartar un accidente isquémico transitorio. Una cefalea nueva después de los 50 años siempre debe consultarse (capítulo 32).
+**Puente con la migraña.** La migraña suele mejorar con la edad y en muchas mujeres tras la menopausia. Las auras pueden persistir sin dolor, y a partir de los 50 años un aura nueva obliga a descartar un accidente isquémico transitorio. Una cefalea nueva después de los 50 años siempre debe consultarse (capítulo 35).
 :::

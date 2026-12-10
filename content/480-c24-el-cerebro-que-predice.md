@@ -47,7 +47,7 @@ El ejemplo más sólido de un error de predicción en el cerebro procede del est
 
 La dopamina no señala el placer, sino la **sorpresa** respecto a lo esperado. Ese mismo cálculo es el núcleo de muchos algoritmos de aprendizaje por refuerzo en inteligencia artificial.
 
-**La sorpresa enseña.** Aprendemos sobre todo cuando algo no encaja. Por eso equivocarse en una pregunta y recibir la respuesta correcta deja más huella que leerla: el error de predicción marca qué hay que actualizar. Hacerse preguntas **antes** de estudiar un tema, aunque se falle, mejora el aprendizaje posterior de ese contenido (el «efecto del pretest»). Evidencia: **B**. El capítulo 27 desarrolla estas ideas.
+**La sorpresa enseña.** Aprendemos sobre todo cuando algo no encaja. Por eso equivocarse en una pregunta y recibir la respuesta correcta deja más huella que leerla: el error de predicción marca qué hay que actualizar. Hacerse preguntas **antes** de estudiar un tema, aunque se falle, mejora el aprendizaje posterior de ese contenido (el «efecto del pretest»). Evidencia: **B**. El capítulo 28 desarrolla estas ideas.
 
 ## Expectativas que cambian lo que sentimos
 

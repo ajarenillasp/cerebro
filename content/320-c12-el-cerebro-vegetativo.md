@@ -26,7 +26,7 @@ Es el gran nervio del parasimpático. Sale del tronco del encéfalo y recorre el
 
 **Respirar despacio.** Respirar a unas seis respiraciones por minuto (por ejemplo, inspirar en 4 segundos y espirar en 6) aumenta la variabilidad cardiaca y reduce la activación simpática. Es la base de técnicas de relajación y de biofeedback con evidencia en la ansiedad, la hipertensión y algunas cefaleas. Evidencia: **B**.
 
-**Estimulación del nervio vago.** Con un dispositivo implantado se usa desde hace décadas en la epilepsia resistente y en algunas depresiones; con dispositivos externos en el cuello o la oreja se ha estudiado en la migraña y la cefalea en racimos (capítulo 31).
+**Estimulación del nervio vago.** Con un dispositivo implantado se usa desde hace décadas en la epilepsia resistente y en algunas depresiones; con dispositivos externos en el cuello o la oreja se ha estudiado en la migraña y la cefalea en racimos (capítulo 34).
 
 ::: {custom-style="Recuadro Chisme"}
 **«Activa tu nervio vago con estos trucos.» En gran parte, chisme.** Las redes están llenas de ejercicios para «resetear» el vago: hacer gárgaras, tararear, echarse agua fría, cantar. Algunos tienen efectos reales pero breves sobre el ritmo cardiaco; la mayoría no se ha estudiado como tratamiento y ninguno «cura» la ansiedad o la inflamación. La **teoría polivagal**, muy popular en terapia, se basa en supuestos anatómicos y evolutivos que muchos neurocientíficos consideran erróneos.
@@ -64,5 +64,5 @@ El artículo de Cesario, Johnson y Eisthen de 2020 lo resume en su título: *Tu 
 - **Síncope vasovagal:** el desmayo «por impresión». Suele ser benigno; ayuda tumbarse y elevar las piernas al notar los primeros síntomas.
 
 ::: {custom-style="Recuadro Clave"}
-**Puente con la migraña.** Durante el ataque de migraña hay síntomas autonómicos: náuseas, vómitos, palidez, a veces lagrimeo o congestión nasal. El vaciado gástrico se enlentece y por eso los comprimidos se absorben peor. Y en la cefalea en racimos los signos autonómicos del lado del dolor (ojo rojo, lagrimeo, párpado caído) son tan llamativos que forman parte de su definición (capítulo 31).
+**Puente con la migraña.** Durante el ataque de migraña hay síntomas autonómicos: náuseas, vómitos, palidez, a veces lagrimeo o congestión nasal. El vaciado gástrico se enlentece y por eso los comprimidos se absorben peor. Y en la cefalea en racimos los signos autonómicos del lado del dolor (ojo rojo, lagrimeo, párpado caído) son tan llamativos que forman parte de su definición (capítulo 34).
 :::

@@ -53,7 +53,7 @@ No elegimos sentir una emoción, pero sí podemos influir en ella. Las estrategi
 
 ## Emociones y memoria
 
-Recordamos mejor lo que nos emociona: la adrenalina y el cortisol, a través de la amígdala, refuerzan la consolidación en el hipocampo. Pero recordar con intensidad no es recordar con exactitud: los **recuerdos «flash»**, como dónde estábamos en un atentado, se viven como muy nítidos y aun así cambian con los años. El estrés extremo puede alterar la memoria y está en la base del **trastorno de estrés postraumático** (capítulo 37).
+Recordamos mejor lo que nos emociona: la adrenalina y el cortisol, a través de la amígdala, refuerzan la consolidación en el hipocampo. Pero recordar con intensidad no es recordar con exactitud: los **recuerdos «flash»**, como dónde estábamos en un atentado, se viven como muy nítidos y aun así cambian con los años. El estrés extremo puede alterar la memoria y está en la base del **trastorno de estrés postraumático** (capítulo 40).
 
 ::: {custom-style="Recuadro Clave"}
 **Puente con la migraña.** El estrés es el desencadenante más citado por las personas con migraña, y la ansiedad y la depresión son mucho más frecuentes en ellas. Además, el dolor tiene un componente emocional procesado por la ínsula y el cíngulo: por eso las técnicas de relajación, la terapia cognitivo-conductual y el biofeedback reducen la frecuencia y el impacto de las cefaleas.

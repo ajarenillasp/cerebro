@@ -60,7 +60,7 @@ Ninguna teoría ha logrado imponerse, y todavía no existe una explicación acep
 ## Estados alterados
 
 - **La anestesia general** suprime la consciencia alterando la comunicación entre el tálamo y la corteza y entre regiones corticales.
-- **Los sueños** son una forma de consciencia con poco contacto con el exterior (capítulo 28).
+- **Los sueños** son una forma de consciencia con poco contacto con el exterior (capítulo 31).
 - **La meditación, la hipnosis y algunas drogas** cambian la experiencia consciente y se usan como herramientas de investigación.
 - **El «libre albedrío».** Los experimentos de Benjamin Libet (1983) mostraron una actividad cerebral que precedía a la decisión consciente de mover un dedo. Se interpretaron como prueba de que no decidimos libremente, pero estudios posteriores sugieren que esa actividad refleja en parte fluctuaciones aleatorias, no una decisión ya tomada. El debate filosófico sigue abierto.
 

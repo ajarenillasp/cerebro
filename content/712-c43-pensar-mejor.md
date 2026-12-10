@@ -54,7 +54,7 @@ Entre 2011 y 2015, un torneo financiado por la comunidad de inteligencia de Esta
 
 ## Las condiciones del buen pensamiento
 
-El razonamiento depende del estado del cerebro (capítulos 15 y 28):
+El razonamiento depende del estado del cerebro (capítulos 15 y 31):
 
 - **Sueño:** una noche sin dormir afecta al juicio de forma parecida a una alcoholemia moderada y aumenta la asunción de riesgos.
 - **Estrés agudo intenso:** favorece las respuestas automáticas y reduce la flexibilidad.

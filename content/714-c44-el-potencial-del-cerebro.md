@@ -6,7 +6,7 @@
 
 ## No hay un 90 % dormido
 
-La idea de que usamos solo el 10 % del cerebro es falsa (capítulo 43). Todas las regiones tienen funciones, todas se activan a lo largo del día y una lesión pequeña en casi cualquier sitio tiene consecuencias. El cerebro funciona cerca de su **límite energético**: consume una quinta parte de la energía del cuerpo, y solo una pequeña fracción de sus neuronas puede estar muy activa a la vez sin agotar ese presupuesto.
+La idea de que usamos solo el 10 % del cerebro es falsa (capítulo 46). Todas las regiones tienen funciones, todas se activan a lo largo del día y una lesión pequeña en casi cualquier sitio tiene consecuencias. El cerebro funciona cerca de su **límite energético**: consume una quinta parte de la energía del cuerpo, y solo una pequeña fracción de sus neuronas puede estar muy activa a la vez sin agotar ese presupuesto.
 
 El potencial del cerebro no está en una parte sin usar, sino en su **plasticidad**: la capacidad de reorganizar sus conexiones con la experiencia (capítulo 26). Lo que podemos aumentar no es el hardware, sino lo que hacemos con él.
 
@@ -56,7 +56,7 @@ La conclusión general es que el cerebro mejora en lo que practica. Para mejorar
 **Ningún medicamento, suplemento ni droga aumenta de forma importante la inteligencia de una persona sana.** Los estimulantes recetados para el TDAH no deben usarse sin indicación médica: tienen riesgos cardiovasculares, de dependencia y de efectos psiquiátricos, y su compra sin receta es ilegal.
 :::
 
-- **Cafeína.** Aumenta el estado de alerta, la velocidad de reacción y la atención sostenida, sobre todo con sueño o cansancio. Es la sustancia cognitiva más usada del mundo y la más estudiada. Con el consumo diario se desarrolla tolerancia, y tomada por la tarde empeora el sueño (capítulo 28). Evidencia: **A** para la alerta.
+- **Cafeína.** Aumenta el estado de alerta, la velocidad de reacción y la atención sostenida, sobre todo con sueño o cansancio. Es la sustancia cognitiva más usada del mundo y la más estudiada. Con el consumo diario se desarrolla tolerancia, y tomada por la tarde empeora el sueño (capítulo 31). Evidencia: **A** para la alerta.
 - **Estimulantes de prescripción** (metilfenidato, anfetaminas, modafinilo) en personas sanas: efectos pequeños y variables en algunas tareas, a menudo menores que la **sensación** de rendir más que producen. El modafinilo muestra beneficios modestos en tareas complejas, sobre todo con privación de sueño.
 - **«Nootrópicos» de venta libre** (ginkgo, fosfatidilserina, mezclas comerciales): no han demostrado mejorar la memoria ni prevenir el deterioro en ensayos de calidad. Un gran ensayo con ginkgo en más de 3.000 personas mayores no redujo la demencia (estudio GEM, 2008).
 - **Creatina:** algunos ensayos sugieren pequeñas mejoras en la memoria a corto plazo con falta de sueño o en personas mayores; la evidencia es todavía limitada. Evidencia: **C**.
@@ -84,8 +84,8 @@ Durante el siglo XX, las puntuaciones de CI subieron unos 3 puntos por década e
 1. **Aprender a fondo** algo que te importe: el conocimiento organizado es la mayor ventaja cognitiva.
 2. **Practicar de forma deliberada**, con retos a tu medida y retroalimentación.
 3. **Dormir 7-9 horas:** ninguna sustancia compensa la falta de sueño.
-4. **Hacer ejercicio** aeróbico y de fuerza (capítulo 39).
-5. **Cuidar la salud general:** tensión arterial, oído, vista, alcohol y tabaco (capítulo 29).
+4. **Hacer ejercicio** aeróbico y de fuerza (capítulo 42).
+5. **Cuidar la salud general:** tensión arterial, oído, vista, alcohol y tabaco (capítulo 32).
 6. **Proteger la atención:** menos interrupciones y menos multitarea (capítulo 16).
 7. **Rodearte de personas que te estimulen** y aprender con ellas.
 8. **Desconfiar de lo que promete resultados rápidos** sin esfuerzo.

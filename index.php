@@ -102,7 +102,7 @@ function page_home(): void {
             ['La dopamina no es el placer', 'Señala la diferencia entre lo que esperabas y lo que obtienes: tiene más que ver con el deseo y el aprendizaje.', 3, '#3E6FA8'],
             ['Ver es predecir', 'El cerebro rellena el punto ciego, corrige las sombras y anticipa el movimiento. Las ilusiones muestran sus atajos.', 24, '#2F7F86'],
             ['El dolor lo interpreta el cerebro', 'Puede haber daño sin dolor y dolor sin daño. Las expectativas cambian lo que sentimos: el placebo libera endorfinas reales.', 9, '#C98A1E'],
-            ['Releer engaña', 'La sensación de dominar un tema al releerlo es una ilusión. Ponerse a prueba y espaciar el estudio funcionan mucho mejor.', 27, '#3C8D5A'],
+            ['Releer engaña', 'La sensación de dominar un tema al releerlo es una ilusión. Ponerse a prueba y espaciar el estudio funcionan mucho mejor.', 28, '#3C8D5A'],
         ];
         foreach ($ideas as [$t, $d, $n, $c]): ?>
           <a class="idea" href="<?= h(url('capitulo/' . $n)) ?>" style="--tc:<?= $c ?>"><strong><?= h($t) ?></strong><span><?= h($d) ?></span><small>Capítulo <?= $n ?></small></a>
@@ -112,7 +112,7 @@ function page_home(): void {
 
     <section class="band">
       <h2>El libro, de principio a fin</h2>
-      <p class="intro">Siete partes y 46 capítulos, del funcionamiento de una neurona a cómo estudiar, pensar mejor y cuidar el cerebro.</p>
+      <p class="intro">Siete partes y 49 capítulos, del funcionamiento de una neurona a cómo estudiar, pensar mejor y cuidar el cerebro.</p>
       <div class="journey">
         <?php
         $plan = [['i', 'El órgano y sus piezas'], ['ii', 'Percibir el mundo'], ['iii', 'Mover y sentir'], ['iv', 'Pensar'], ['v', 'El cerebro a lo largo de la vida'], ['vi', 'Cuando algo falla'], ['vii', 'Cuidar el cerebro']];

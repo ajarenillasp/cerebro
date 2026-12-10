@@ -20,7 +20,7 @@ El cerebro es el objeto más complejo que conocemos y está lleno de sorpresas. 
 
 **De paseo o en bólido.** Las señales eléctricas viajan a menos de 2 metros por segundo en las fibras finas sin mielina y a más de 100 metros por segundo, unos 400 kilómetros por hora, en las más gruesas y mielinizadas.
 
-**El cerebro no siente dolor.** El tejido cerebral no tiene receptores del dolor. Por eso algunas operaciones se hacen con el paciente despierto, hablando o moviendo una mano, para no lesionar zonas del lenguaje o del movimiento. El dolor de cabeza procede de las meninges, los vasos y los nervios que rodean el cerebro (capítulo 30).
+**El cerebro no siente dolor.** El tejido cerebral no tiene receptores del dolor. Por eso algunas operaciones se hacen con el paciente despierto, hablando o moviendo una mano, para no lesionar zonas del lenguaje o del movimiento. El dolor de cabeza procede de las meninges, los vasos y los nervios que rodean el cerebro (capítulo 33).
 
 ## Historias que cambiaron la neurociencia
 
@@ -60,7 +60,7 @@ El cerebro es el objeto más complejo que conocemos y está lleno de sorpresas. 
 
 **Recordarlo todo.** Unas pocas decenas de personas en el mundo tienen una **memoria autobiográfica muy superior**: pueden decir qué hicieron, qué tiempo hacía y qué día de la semana era en casi cualquier fecha de los últimos veinte o treinta años. No suelen tener mejor memoria para listas o datos: su capacidad se limita a la propia vida.
 
-**Mayores con memoria de jóvenes.** Los llamados **superancianos**, personas de más de 80 años con una memoria similar a la de personas de 50 o 60, tienen una corteza más gruesa de lo esperado en algunas regiones y pierden volumen más despacio (capítulo 29).
+**Mayores con memoria de jóvenes.** Los llamados **superancianos**, personas de más de 80 años con una memoria similar a la de personas de 50 o 60, tienen una corteza más gruesa de lo esperado en algunas regiones y pierden volumen más despacio (capítulo 32).
 
 **Por qué no recuerdas cuando eras bebé.** La mayoría de los adultos no conserva recuerdos anteriores a los 3 o 4 años: la **amnesia infantil**. No es que los bebés no formen recuerdos: un estudio de 2025 con resonancia en bebés despiertos mostró que el hipocampo ya codifica recuerdos de experiencias concretas hacia el primer año de vida. El problema parece ser recuperarlos más tarde, quizá porque el cerebro y el lenguaje cambian tanto que esos recuerdos quedan inaccesibles.
 

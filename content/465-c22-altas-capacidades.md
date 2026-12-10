@@ -70,7 +70,7 @@ Hay un matiz interesante en ese último estudio: los adolescentes que tenían la
 
 ## Doble excepcionalidad
 
-Se habla de **doble excepcionalidad** cuando las altas capacidades coexisten con un trastorno del aprendizaje o del neurodesarrollo: dislexia, TDAH, autismo, trastorno de la coordinación (capítulo 38). Son los casos que más se escapan, porque cada condición **enmascara** a la otra: la capacidad compensa la dificultad y el resultado parece un alumno «normal» o «vago», o bien la dificultad oculta la capacidad y nadie sospecha que el alumno podría rendir mucho más. Una evaluación completa debe buscar ambas cosas.
+Se habla de **doble excepcionalidad** cuando las altas capacidades coexisten con un trastorno del aprendizaje o del neurodesarrollo: dislexia, TDAH, autismo, trastorno de la coordinación (capítulo 41). Son los casos que más se escapan, porque cada condición **enmascara** a la otra: la capacidad compensa la dificultad y el resultado parece un alumno «normal» o «vago», o bien la dificultad oculta la capacidad y nadie sospecha que el alumno podría rendir mucho más. Una evaluación completa debe buscar ambas cosas.
 
 ## Qué ayuda de verdad
 

@@ -22,7 +22,7 @@ El caso de H. M. (capítulo 5) fue clave: sin hipocampos no podía formar recuer
 ## Cómo se forma un recuerdo
 
 1. **Codificación:** prestar atención y relacionar lo nuevo con lo que ya sabemos. Cuanto más se elabora y se relaciona, mejor se recuerda.
-2. **Consolidación:** en las horas y días siguientes, el recuerdo se estabiliza. Durante el **sueño**, el hipocampo «reproduce» los patrones de actividad del día y los transfiere poco a poco a la corteza (capítulo 28).
+2. **Consolidación:** en las horas y días siguientes, el recuerdo se estabiliza. Durante el **sueño**, el hipocampo «reproduce» los patrones de actividad del día y los transfiere poco a poco a la corteza (capítulo 31).
 3. **Almacenamiento:** el recuerdo queda distribuido en redes de neuronas cuyas sinapsis se han reforzado (capítulo 3). No hay un lugar único para cada recuerdo.
 4. **Recuperación:** recordar reactiva esa red, pero el recuerdo se vuelve maleable y se guarda de nuevo, a veces con cambios (**reconsolidación**).
 
@@ -54,7 +54,7 @@ Hermann Ebbinghaus describió en 1885 la **curva del olvido**: perdemos gran par
 
 - **Olvidos cotidianos:** no recordar dónde has dejado las llaves o el nombre de alguien suele deberse a falta de atención al codificar, no a una enfermedad. Aumentan con el estrés, el cansancio, la falta de sueño y la ansiedad.
 - **Amnesia global transitoria:** durante unas horas, una persona, normalmente mayor de 50 años, no puede formar recuerdos nuevos y pregunta una y otra vez lo mismo. Se recupera por completo. Asusta mucho y debe valorarse en urgencias, pero suele ser benigna.
-- **Deterioro cognitivo y demencia:** cuando los olvidos son progresivos, afectan a hechos recientes importantes, se repiten las mismas preguntas y se pierde autonomía, hay que consultar (capítulo 35).
+- **Deterioro cognitivo y demencia:** cuando los olvidos son progresivos, afectan a hechos recientes importantes, se repiten las mismas preguntas y se pierde autonomía, hay que consultar (capítulo 38).
 
 ::: {custom-style="Recuadro Chisme"}
 **«Tenemos memoria fotográfica.»** La memoria eidética, recordar una imagen con todo detalle como una foto, no se ha demostrado de forma convincente en adultos. Las personas con memorias excepcionales usan técnicas (como el **palacio de la memoria**: asociar lo que se quiere recordar a lugares de un recorrido conocido) o tienen una memoria autobiográfica extraordinaria, que es otra cosa.

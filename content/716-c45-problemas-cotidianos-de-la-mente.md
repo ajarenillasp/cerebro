@@ -45,7 +45,7 @@ Bajo presión, personas bien preparadas rinden por debajo de su nivel. La psicó
 
 En deportistas y músicos ocurre otro fenómeno: bajo presión empiezan a **controlar conscientemente** movimientos que tenían automatizados, y eso los entorpece.
 
-**Qué ayuda:** practicar en condiciones parecidas a las reales (con tiempo limitado, delante de otros), escribir las preocupaciones antes de la prueba, centrar la atención en la tarea y no en uno mismo y, en el examen, saltar la pregunta bloqueada y volver después (capítulo 27).
+**Qué ayuda:** practicar en condiciones parecidas a las reales (con tiempo limitado, delante de otros), escribir las preocupaciones antes de la prueba (con resultados dispares en los estudios, capítulo 29), centrar la atención en la tarea y no en uno mismo y, en el examen, saltar la pregunta bloqueada y volver después (capítulo 29).
 
 ## Pensamientos que no se van
 
@@ -67,13 +67,13 @@ La expresión **niebla mental** describe una sensación de pensamiento lento, fa
 | Tras una infección (incluida la COVID-19 persistente) | Comienzo tras la infección, con fatiga |
 | Cambios hormonales (embarazo, perimenopausia) | Coincide con esos periodos |
 | Migraña y otros dolores crónicos | Empeora antes y después de los ataques |
-| Conmoción cerebral | Tras un golpe en la cabeza (capítulo 36) |
+| Conmoción cerebral | Tras un golpe en la cabeza (capítulo 39) |
 
 ## Fenómenos curiosos y normales
 
-- **Déjà vu.** La sensación intensa de haber vivido ya el momento presente. Unas dos terceras partes de las personas lo han experimentado, más en la juventud y con cansancio. Parece deberse a una señal de familiaridad que se activa sin que haya un recuerdo real. Si es muy frecuente, dura poco y se acompaña de sensaciones extrañas, olores raros o desconexión, puede ser una crisis epiléptica focal del lóbulo temporal y debe consultarse (capítulo 34).
+- **Déjà vu.** La sensación intensa de haber vivido ya el momento presente. Unas dos terceras partes de las personas lo han experimentado, más en la juventud y con cansancio. Parece deberse a una señal de familiaridad que se activa sin que haya un recuerdo real. Si es muy frecuente, dura poco y se acompaña de sensaciones extrañas, olores raros o desconexión, puede ser una crisis epiléptica focal del lóbulo temporal y debe consultarse (capítulo 37).
 - **Sacudidas al dormirse.** La sensación de caer con un sobresalto al quedarse dormido (mioclonías hípnicas) es muy frecuente y benigna; aumenta con el cansancio, la cafeína y el estrés.
-- **Parálisis del sueño.** Despertarse sin poder moverse durante unos segundos o minutos, a veces con la sensación de una presencia en la habitación. Ocurre al menos una vez en la vida en torno al **8 %** de la población: el cerebro despierta mientras se mantiene la parálisis muscular propia del sueño REM (capítulo 28). Es inofensiva, aunque angustiosa.
+- **Parálisis del sueño.** Despertarse sin poder moverse durante unos segundos o minutos, a veces con la sensación de una presencia en la habitación. Ocurre al menos una vez en la vida en torno al **8 %** de la población: el cerebro despierta mientras se mantiene la parálisis muscular propia del sueño REM (capítulo 31). Es inofensiva, aunque angustiosa.
 - **La agotadora «fuerza de voluntad».** La idea de que el autocontrol es un depósito que se vacía con el uso no se confirmó en un gran estudio en 23 laboratorios (Hagger y cols., 2016). Sí influyen el cansancio, el sueño y, sobre todo, lo que creemos sobre nuestra propia capacidad.
 
 ## Cuándo consultar
@@ -89,4 +89,4 @@ La expresión **niebla mental** describe una sensación de pensamiento lento, fa
 - La procrastinación, la rumiación o los pensamientos intrusivos te hacen sufrir o interfieren en tu vida: un psicólogo puede ayudarte con técnicas eficaces.
 :::
 
-El capítulo 29 explica la diferencia entre los olvidos propios de la edad y los que anuncian un deterioro cognitivo.
+El capítulo 32 explica la diferencia entre los olvidos propios de la edad y los que anuncian un deterioro cognitivo.

@@ -9,7 +9,7 @@ Pocas palabras se usan tanto y se entienden tan poco como «inteligencia». La p
 En los tests de inteligencia, las personas que puntúan bien en un tipo de tarea (vocabulario, razonamiento con figuras, cálculo, memoria) tienden a puntuar bien en las demás. Charles Spearman llamó a ese factor común **g**, la inteligencia general. Por debajo hay capacidades más específicas:
 
 - **Inteligencia fluida:** razonar ante problemas nuevos. Alcanza su máximo en la juventud y declina lentamente.
-- **Inteligencia cristalizada:** conocimientos y vocabulario acumulados. Sigue creciendo hasta edades avanzadas (capítulo 29).
+- **Inteligencia cristalizada:** conocimientos y vocabulario acumulados. Sigue creciendo hasta edades avanzadas (capítulo 32).
 - Velocidad de procesamiento, memoria de trabajo, capacidad visoespacial.
 
 El cociente intelectual (CI) es una puntuación relativa: 100 es la media de la población de referencia y dos tercios de las personas están entre 85 y 115.

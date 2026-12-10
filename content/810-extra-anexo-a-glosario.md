@@ -22,6 +22,8 @@
 
 **Bastones y conos.** Fotorreceptores de la retina: los bastones, para ver con poca luz; los conos, para el detalle y el color.
 
+**Carga cognitiva.** Esfuerzo que impone a la memoria de trabajo una tarea de aprendizaje; puede deberse al contenido, a una mala presentación o al trabajo de comprender.
+
 **Cefalea primaria y secundaria.** Primaria: el dolor es la enfermedad (migraña, cefalea tensional). Secundaria: el dolor es síntoma de otra causa.
 
 **Cerebelo.** Estructura situada detrás del tronco del encéfalo; coordina el movimiento y el equilibrio y participa en funciones cognitivas.
@@ -42,11 +44,17 @@
 
 **Depresión cortical propagada.** Onda lenta de despolarización seguida de silencio eléctrico que recorre la corteza; es la base del aura de la migraña.
 
+**Dificultades deseables.** Condiciones de estudio que hacen el aprendizaje más costoso en el momento pero más duradero, como ponerse a prueba o espaciar.
+
 **Discalculia.** Dificultad persistente para aprender los conceptos numéricos básicos y el cálculo.
 
 **Dislexia.** Dificultad persistente para leer y escribir palabras con precisión y fluidez, de origen sobre todo fonológico.
 
 **Doble excepcionalidad.** Coexistencia de altas capacidades con un trastorno del aprendizaje o del neurodesarrollo.
+
+**Efecto de generación.** Mejor recuerdo de lo que uno mismo produce que de lo que solo lee.
+
+**Efecto de inversión de la pericia.** Las ayudas que benefician a los principiantes dejan de ayudar, o perjudican, a quienes ya dominan un tema.
 
 **Engrama.** Huella física de un recuerdo en el cerebro: el conjunto de neuronas y conexiones que lo sostienen.
 
@@ -65,6 +73,8 @@
 **Hipotálamo.** Región en la base del cerebro que regula temperatura, hambre, sed, sueño, hormonas y ritmos diarios.
 
 **Ictus.** Interrupción brusca del riego de una zona del cerebro, por un coágulo (isquémico) o por una hemorragia.
+
+**Intención de implementación.** Plan concreto del tipo «cuando ocurra X, haré Y», que facilita pasar de la intención a la acción.
 
 **Interocepción.** Percepción del estado interno del cuerpo: latido, respiración, hambre.
 
@@ -96,6 +106,8 @@
 
 **Propiocepción.** Sentido de la posición y el movimiento del propio cuerpo.
 
+**Reaprendizaje sucesivo.** Practicar con preguntas hasta acertar en varias sesiones separadas por días.
+
 **Red neuronal por defecto.** Conjunto de regiones que se activan cuando no atendemos a una tarea externa: al recordar, imaginar o divagar.
 
 **Sensibilización central.** Aumento de la respuesta de las neuronas del sistema nervioso central, que amplifica el dolor.
@@ -111,6 +123,8 @@
 **Sustancia blanca y sustancia gris.** La gris contiene sobre todo cuerpos de neuronas y sinapsis; la blanca, axones mielinizados que conectan regiones.
 
 **Tálamo.** Estructura profunda que actúa como relevo y filtro de la información sensorial camino de la corteza.
+
+**Tamaño del efecto.** Medida de cuánto difiere un grupo de otro en desviaciones típicas; 0,2 se considera pequeño, 0,5 medio y 0,8 grande.
 
 **TDAH.** Trastorno por déficit de atención e hiperactividad: patrón persistente de inatención, hiperactividad o impulsividad desde la infancia.
 
