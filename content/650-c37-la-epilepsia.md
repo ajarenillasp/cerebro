@@ -2,7 +2,7 @@
 
 # La epilepsia
 
-Una crisis epiléptica es una descarga eléctrica anormal, excesiva y sincronizada de un grupo de neuronas. La **epilepsia** es la tendencia a tener crisis repetidas sin un desencadenante agudo. En España la padecen más de **400.000 personas** y se diagnostican unos 20.000 casos nuevos al año, sobre todo en la infancia y en mayores de 65 años, según la Sociedad Española de Neurología. Con el tratamiento adecuado, alrededor del 70 % de las personas queda libre de crisis.
+Una crisis epiléptica es una descarga eléctrica anormal, excesiva y sincronizada de un grupo de neuronas. La **epilepsia** es la tendencia a tener crisis repetidas sin un desencadenante agudo. En España la padecen más de **400.000 personas** y se diagnostican unos 20.000 casos nuevos al año, sobre todo en la infancia y en mayores de 65 años, según la Sociedad Española de Neurología. Con el tratamiento adecuado, alrededor del 70 % de las personas queda libre de crisis. En el mundo, según la OMS, unos **50 millones** de personas tienen epilepsia, casi el 80 % en países de ingresos bajos y medios, donde tres de cada cuatro no reciben el tratamiento que necesitan, aunque los fármacos básicos son baratos. El riesgo de muerte prematura es hasta tres veces mayor que el de la población general, y el estigma sigue siendo a menudo más difícil de superar que las propias crisis.
 
 ## No todas las crisis son convulsiones
 

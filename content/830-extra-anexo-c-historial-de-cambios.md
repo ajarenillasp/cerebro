@@ -2,6 +2,10 @@
 
 # Anexo C. Historial de cambios {.unnumbered}
 
+## 10 de diciembre de 2026, Parte VI revisada {.unnumbered}
+
+- Revisión y ampliación de la Parte VI (Cuando algo falla): carga mundial de las enfermedades del sistema nervioso (3.400 millones de personas, GBD 2021); prevalencia mundial de las cefaleas (2022 y 2025); cifras mundiales del ictus y la epilepsia; lo que frenan en números el lecanemab y el donanemab; y corrección de la edad de inicio de los trastornos mentales (el 35 % antes de los 14 años, no la mitad), según el metaanálisis de Solmi y cols.
+
 ## 10 de diciembre de 2026, Parte V revisada {.unnumbered}
 
 - Revisión y ampliación de la Parte V (Cambiar a lo largo de la vida): pantallas y bienestar adolescente (Orben y Przybylski, 2019); duración del sueño y mortalidad (metaanálisis de 1,4 millones de personas); la prevalencia mundial de la apnea del sueño; y las distintas edades a las que cada capacidad mental alcanza su máximo.

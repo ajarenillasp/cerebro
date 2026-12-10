@@ -51,7 +51,7 @@ La adolescencia no es una infancia larga ni una edad adulta inmadura, sino una e
 - El sistema de recompensa es muy sensible y madura antes que el control prefrontal: más búsqueda de novedad y de riesgo, sobre todo delante de los amigos.
 - Gran sensibilidad a la aceptación y al rechazo social.
 - El reloj interno se retrasa: los adolescentes tienen sueño más tarde y les cuesta madrugar (capítulo 31).
-- Es la edad en la que empiezan la mayoría de los trastornos mentales: la mitad comienza antes de los 14 años y tres cuartas partes antes de los 25.
+- Es la edad en la que empiezan muchos trastornos mentales: según el metaanálisis más amplio (Solmi y cols., 2022), un 35 % aparece antes de los 14 años, casi la mitad antes de los 18 y el 62 % antes de los 25; la edad de máxima aparición ronda los 14 años y medio (capítulo 40).
 
 Es también una etapa de enorme capacidad de aprendizaje, creatividad y adaptación. El cerebro adolescente es especialmente vulnerable al **alcohol** y al **cannabis**, cuyo consumo frecuente se asocia a peores resultados cognitivos y, en el caso del cannabis de alta potencia, a mayor riesgo de psicosis en personas predispuestas. Evidencia: **B**.
 

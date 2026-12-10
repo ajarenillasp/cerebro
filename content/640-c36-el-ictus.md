@@ -41,6 +41,8 @@ El 112 activa el **Código Ictus**: el aviso al hospital adecuado para que un eq
 
 ## Prevenir
 
+En el mundo hubo en 2021 unos **11,9 millones de ictus nuevos** y **7,3 millones de muertes** por ictus, la tercera causa de muerte tras la cardiopatía isquémica y la COVID-19; el 84 % de esa carga se atribuye a factores de riesgo modificables (GBD 2021, Feigin y cols., 2024). A escala mundial los hemorrágicos son más frecuentes que en España (en torno a un tercio), porque la hipertensión mal controlada es más común en los países de ingresos bajos y medios.
+
 | Factor | Qué hacer |
 |---|---|
 | **Hipertensión** (el más importante) | Medir la tensión periódicamente y tratarla |

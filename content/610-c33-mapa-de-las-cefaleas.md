@@ -29,7 +29,7 @@ Más del 90 % de las consultas por dolor de cabeza corresponden a cefaleas prima
 
 | | Cefalea tensional | Migraña | Cefalea en racimos |
 |---|---|---|---|
-| Frecuencia en la población | La más frecuente (alrededor del 40 % en un año en algunos estudios) | 14-15 % en el mundo; 13 % en España | Alrededor del 0,1 % |
+| Frecuencia en la población | La más frecuente (alrededor del 26 % en un año en el mundo; más en algunos estudios) | 14-15 % en el mundo; 13 % en España | Alrededor del 0,1 % |
 | Más en | Mujeres, ligeramente | Mujeres (3:1) | Hombres (en torno a 3:1) |
 | Localización | Ambos lados, «como una cinta» | A menudo un lado | Siempre un lado, alrededor del ojo |
 | Tipo de dolor | Opresivo | Pulsátil | Taladrante, insoportable |
@@ -37,6 +37,8 @@ Más del 90 % de las consultas por dolor de cabeza corresponden a cefaleas prima
 | Duración | De 30 minutos a días | 4-72 horas | 15-180 minutos, varias veces al día |
 | Con el movimiento | No empeora | Empeora | La persona no puede estarse quieta |
 | Acompañantes | Pocos o ninguno | Náuseas, molestia con la luz y el ruido | Ojo rojo, lagrimeo, mucosidad, párpado caído del mismo lado |
+
+**¿Cuánta gente tiene dolor de cabeza?** Una revisión de 357 estudios de todo el mundo (Stovner y cols., 2022) estimó que en un año el **52 %** de la población tiene algún trastorno de cefalea: el 14 % migraña, el 26 % cefalea tensional y el 4,6 % dolor de cabeza 15 días o más al mes. Cada día, alrededor del **16 %** de la población mundial tiene dolor de cabeza. Un estudio más reciente, con métodos idénticos en 17 países y más de 41.000 adultos (2025), obtuvo cifras aún mayores (dolor de cabeza en el último año en el 65 %, migraña en alrededor del 24-26 %), lo que sugiere que las estimaciones anteriores se quedaban cortas, sobre todo en los países de ingresos bajos y medios.
 
 ## Las señales de alarma
 

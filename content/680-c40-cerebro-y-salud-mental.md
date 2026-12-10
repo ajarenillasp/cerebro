@@ -25,7 +25,7 @@ Durante décadas se explicó la depresión como un «desequilibrio químico», u
 | **Trastorno bipolar** | Episodios de depresión y de manía o hipomanía | Estabilizadores como el litio, psicoeducación. Evidencia: **A** |
 | **Esquizofrenia** | Alucinaciones, delirios, desorganización y síntomas negativos | Antipsicóticos, intervención temprana, rehabilitación y apoyo. Evidencia: **A** |
 
-La depresión afecta, según la OMS, a alrededor del 5 % de los adultos en el mundo, y la ansiedad, a una proporción parecida. La mitad de los trastornos mentales empiezan antes de los 14 años.
+La depresión afecta, según la OMS, a alrededor del 5 % de los adultos en el mundo, y la ansiedad, a una proporción parecida. En conjunto, **más de 1.000 millones de personas** viven con un trastorno mental (OMS, 2025), y en 2021 hubo unos 727.000 suicidios. Los trastornos mentales empiezan pronto: según un metaanálisis de 192 estudios con más de 700.000 personas (Solmi y cols., 2022), el 35 % aparece antes de los 14 años, casi la mitad antes de los 18 y el 62 % antes de los 25. A menudo se oye que «la mitad empieza antes de los 14», pero esa cifra procede de estudios más antiguos y es una sobreestimación.
 
 ## Lo que muestra el cerebro
 

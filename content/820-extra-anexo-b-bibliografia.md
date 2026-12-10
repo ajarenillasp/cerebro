@@ -207,3 +207,10 @@
 201. Benjafield AV, et al. Estimation of the global prevalence and burden of obstructive sleep apnoea: a literature-based analysis. *Lancet Respir Med* 2019;7:687-698.
 202. Hartshorne JK, Germine LT. When does cognitive functioning peak? The asynchronous rise and fall of different cognitive abilities across the lifespan. *Psychol Sci* 2015;26:433-443.
 203. Orben A, Przybylski AK. The association between adolescent well-being and digital technology use. *Nat Hum Behav* 2019;3:173-182.
+204. GBD 2021 Nervous System Disorders Collaborators (Steinmetz JD, et al.). Global, regional, and national burden of disorders affecting the nervous system, 1990-2021. *Lancet Neurol* 2024;23:344-381.
+205. GBD 2021 Stroke Risk Factor Collaborators (Feigin VL, et al.). Global, regional, and national burden of stroke and its risk factors, 1990-2021. *Lancet Neurol* 2024;23:973-1003.
+206. Organización Mundial de la Salud. Epilepsia: nota descriptiva. Ginebra: OMS, 2024.
+207. Organización Mundial de la Salud. World mental health today: latest data. Ginebra: OMS, 2025.
+208. Solmi M, Radua J, et al. Age at onset of mental disorders worldwide: large-scale meta-analysis of 192 epidemiological studies. *Mol Psychiatry* 2022;27:281-295.
+209. Stovner LJ, Hagen K, Linde M, Steiner TJ. The global prevalence of headache: an update, with analysis of the influences of methodological factors on prevalence estimates. *J Headache Pain* 2022;23:34.
+210. Stovner LJ, Steiner TJ, et al. The global prevalence of headache disorders of public-health importance: a meta-analysis of population-based individual participant data from 41,614 adults from 17 countries. *J Headache Pain* 2025;26:204.
