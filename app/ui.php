@@ -56,7 +56,7 @@ function part_theme(?string $partSlug): array {
 
 // Icono temático por capítulo (para tarjetas)
 function chapter_icon(int $n): string {
-    $map = [1 => 'compass', 2 => 'brain', 3 => 'flask', 4 => 'waves', 5 => 'search', 6 => 'eye', 7 => 'eye', 8 => 'waves', 9 => 'hand', 10 => 'leaf'];
+    $map = [1 => 'compass', 2 => 'brain', 3 => 'flask', 4 => 'waves', 5 => 'search', 6 => 'eye', 7 => 'eye', 8 => 'waves', 9 => 'hand', 10 => 'leaf', 11 => 'run', 12 => 'heart', 13 => 'heart', 14 => 'compass', 15 => 'waves', 16 => 'eye', 17 => 'book', 18 => 'chat', 19 => 'traffic', 20 => 'list', 21 => 'brain', 22 => 'users', 23 => 'sun', 24 => 'brain', 25 => 'moon', 26 => 'clock', 27 => 'alert', 28 => 'alert', 29 => 'stethoscope', 30 => 'alert', 31 => 'waves', 32 => 'brain', 33 => 'shield', 34 => 'heart', 35 => 'run', 36 => 'traffic', 37 => 'flask', 38 => 'book'];
     return $map[$n] ?? 'book';
 }
 

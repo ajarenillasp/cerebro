@@ -8,6 +8,10 @@ const VISUALS = [
     'vision'   => ['Del ojo a la corteza', 'El camino de la visión, por qué cada hemisferio ve la mitad del mundo y qué se pierde según dónde esté la lesión.', 'eye', '#2F7F86', [6, 7]],
     'sentidos' => ['Los sentidos comparados', 'Receptores, rutas y curiosidades de cada sentido, y su relación con la migraña.', 'waves', '#C98A1E', [6, 7, 8, 9, 10]],
     'cifras'   => ['El cerebro en cifras', 'Neuronas, energía, cables y conexiones: los números que dan la escala del cerebro.', 'users', '#C4553D', [1, 2, 4]],
+    'autonomo' => ['El cerebro vegetativo', 'Qué hacen el simpático y el parasimpático en cada órgano, el nervio vago y por qué no tenemos un cerebro reptiliano.', 'heart', '#3C8D5A', [12, 15]],
+    'sueno'    => ['Una noche de sueño', 'Las fases y los ciclos de una noche, los dos relojes del sueño y cuánto dormir a cada edad.', 'moon', '#3E6FA8', [25]],
+    'cefaleas' => ['Mapa de las cefaleas', 'Los tipos de dolor de cabeza, cómo distinguir los más frecuentes y cuándo es una urgencia.', 'alert', '#C4553D', [27, 28, 29]],
+    'cuidar'   => ['Cómo proteger el cerebro', 'Los 14 factores modificables del riesgo de demencia y los hábitos con más evidencia.', 'shield', '#3C8D5A', [26, 30, 35]],
 ];
 
 function visual_for_chapter(int $n): array {
@@ -214,4 +218,72 @@ function vx_cifras(): void {
     echo '</div>';
     echo '<figure class="vx-figure"><h3 class="fig-t">¿Dónde están las neuronas?</h3><div class="sexbars"><div><span>Cerebelo</span><div class="bar"><i style="width:80%;background:#2F7F86"></i></div><b>69.000 M</b></div><div><span>Corteza</span><div class="bar"><i style="width:19%;background:#3E6FA8"></i></div><b>16.000 M</b></div><div><span>Resto</span><div class="bar"><i style="width:1.5%;background:#C98A1E"></i></div><b>&lt;1.000 M</b></div></div><figcaption>Reparto aproximado de las 86.000 millones de neuronas (Azevedo y cols., 2009). El cerebelo, con el 10 % del volumen, contiene alrededor del 80 %.</figcaption></figure>';
     echo '<div class="box box-chisme"><p><strong>Chisme: «solo usamos el 10 % del cerebro».</strong> Todo el cerebro muestra actividad a lo largo del día, las lesiones en casi cualquier zona producen síntomas, y un órgano que gasta el 20 % de la energía no se habría mantenido si el 90 % no sirviera para nada.</p></div>';
+}
+
+
+// ---------------------------------------------------------------- 6. Autónomo
+function vx_autonomo(): void {
+    $O = [
+        ['Pupila', 'eye', 'Se dilata', 'Se contrae'],
+        ['Saliva', 'drop', 'Escasa y espesa (boca seca)', 'Abundante'],
+        ['Corazón', 'heart', 'Más rápido y con más fuerza', 'Más lento'],
+        ['Bronquios', 'wind', 'Se abren', 'Se cierran un poco'],
+        ['Estómago e intestino', 'apple', 'Digestión frenada', 'Digestión activa'],
+        ['Hígado', 'flask', 'Libera glucosa', 'Almacena glucosa'],
+        ['Glándula suprarrenal', 'alert', 'Libera adrenalina', '—'],
+        ['Vejiga', 'drop', 'Retiene la orina', 'Favorece la micción'],
+        ['Piel', 'hand', 'Sudor; vasos cerrados (palidez)', '—'],
+    ];
+    echo '<div class="ans"><div class="ans-col sym"><h2>' . icon('run', 22) . ' Simpático</h2><p>Esfuerzo, alarma, estrés. Mensajeros: noradrenalina y adrenalina.</p></div><div class="ans-col organs"><h2>Órgano</h2></div><div class="ans-col para"><h2>' . icon('moon', 22) . ' Parasimpático</h2><p>Reposo, digestión, recuperación. Mensajero: acetilcolina, sobre todo por el nervio vago.</p></div>';
+    foreach ($O as [$o, $ic, $sy, $pa]) echo '<div class="ans-cell sym">' . h($sy) . '</div><div class="ans-cell organ">' . icon($ic, 18) . ' ' . h($o) . '</div><div class="ans-cell para">' . h($pa) . '</div>';
+    echo '</div>';
+    echo '<div class="deep" style="margin-top:20px"><div><strong>Quién lo dirige</strong><span>El hipotálamo, núcleos del tronco del encéfalo y zonas de la corteza como la ínsula y el cíngulo: por eso los pensamientos y las emociones cambian el pulso y la digestión.</span></div><div><strong>El nervio vago</strong><span>Recorre el cuello, el tórax y el abdomen. Alrededor del 80 % de sus fibras informan al cerebro del estado de los órganos.</span></div><div><strong>El sistema entérico</strong><span>Entre 200 y 600 millones de neuronas en el intestino. Coordina la digestión y conversa con el cerebro; no «piensa».</span></div><div><strong>Respirar despacio</strong><span>Unas seis respiraciones por minuto (inspirar en 4 segundos y espirar en 6) aumentan la variabilidad cardiaca y reducen la activación simpática. Evidencia: B.</span></div></div>';
+    echo '<h2 class="vx-h2">¿Tres cerebros en uno?</h2><div class="triune"><div class="myth"><span class="badge badge-ev ev-chisme">Chisme</span><strong>El modelo del cerebro triuno</strong><ol><li>«Cerebro reptiliano»: instintos</li><li>«Cerebro límbico»: emociones</li><li>«Neocorteza»: razón</li></ol><p>Propuesto por Paul MacLean en los años sesenta y popularizado por Carl Sagan en 1977.</p></div><div class="fact"><span class="badge badge-ev ev-a">Lo que se sabe</span><strong>Un cerebro de redes</strong><ul><li>No descendemos de los reptiles: compartimos con ellos un antepasado.</li><li>Todos los vertebrados tienen las mismas grandes divisiones cerebrales, con distinto tamaño y organización.</li><li>Emoción y razón usan redes que trabajan juntas.</li></ul><p>Cesario, Johnson y Eisthen (2020): «Tu cerebro no es una cebolla con un pequeño reptil dentro».</p></div></div>';
+}
+
+// ---------------------------------------------------------------- 7. Sueño
+function vx_sueno(): void {
+    // Hipnograma de una noche típica: [horas, fase] con fases 0=vigilia, 1=REM, 2=N1, 3=N2, 4=N3
+    $seq = [[0, 0], [0.15, 2], [0.3, 3], [0.6, 4], [1.2, 3], [1.4, 1], [1.55, 3], [1.8, 4], [2.6, 3], [2.95, 1], [3.25, 3], [3.6, 4], [3.9, 3], [4.3, 1], [4.75, 3], [5.6, 1], [6.15, 3], [6.5, 2], [6.6, 3], [7.0, 1], [7.7, 0], [8, 0]];
+    $W = 900; $H = 260; $x = fn($t) => 100 + $t / 8 * ($W - 120); $y = fn($f) => 30 + $f * 48;
+    $pts = []; $prev = null;
+    foreach ($seq as [$t, $f]) { if ($prev !== null) $pts[] = round($x($t), 1) . ',' . $y($prev); $pts[] = round($x($t), 1) . ',' . $y($f); $prev = $f; }
+    echo '<figure class="vx-figure"><h3 class="fig-t">Una noche típica en un adulto joven</h3><svg viewBox="0 0 ' . $W . ' ' . ($H + 30) . '" role="img" aria-label="Hipnograma: cinco ciclos de unos 90 minutos; el sueño profundo predomina al principio de la noche y el REM al final">';
+    foreach (['Vigilia', 'REM', 'N1', 'N2', 'N3 profundo'] as $i => $l) echo '<text x="92" y="' . ($y($i) + 5) . '" text-anchor="end" class="vx-axis small">' . $l . '</text><line x1="100" x2="' . ($W - 20) . '" y1="' . $y($i) . '" y2="' . $y($i) . '" class="grid"/>';
+    for ($t = 0; $t <= 8; $t++) echo '<text x="' . $x($t) . '" y="' . ($H + 22) . '" text-anchor="middle" class="vx-axis small">' . $t . ' h</text>';
+    foreach ($seq as $i => [$t, $f]) if ($f === 1 && isset($seq[$i + 1])) echo '<rect x="' . $x($t) . '" y="' . ($y(1) - 8) . '" width="' . ($x($seq[$i + 1][0]) - $x($t)) . '" height="16" rx="4" fill="#7B5EA7" opacity=".35"/>';
+    foreach ($seq as $i => [$t, $f]) if ($f === 4 && isset($seq[$i + 1])) echo '<rect x="' . $x($t) . '" y="' . ($y(4) - 8) . '" width="' . ($x($seq[$i + 1][0]) - $x($t)) . '" height="16" rx="4" fill="#3E6FA8" opacity=".35"/>';
+    echo '<polyline points="' . implode(' ', $pts) . '" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>';
+    echo '</svg><figcaption>Esquema orientativo. Unos 4-6 ciclos de unos 90 minutos. El sueño profundo (azul) predomina en la primera mitad de la noche y el REM (violeta), en la segunda: recortar la mañana quita sobre todo sueño REM.</figcaption></figure>';
+    echo '<h2 class="vx-h2">Dos relojes</h2><div class="streams"><div style="--tc:#C98A1E"><strong>Presión del sueño</strong><span>La adenosina se acumula mientras estás despierto y se elimina al dormir. La cafeína bloquea sus receptores durante horas.</span><small>Consejo: nada de cafeína en las 6-8 horas antes de acostarte.</small></div><div style="--tc:#3E6FA8"><strong>Reloj circadiano</strong><span>El núcleo supraquiasmático marca un ritmo de unas 24 horas, ajustado por la luz de la mañana. Por la noche ordena producir melatonina.</span><small>Consejo: luz natural al despertar y luz tenue por la noche.</small></div></div>';
+    echo '<h2 class="vx-h2">Cuánto dormir</h2><figure class="vx-figure"><div class="sexbars">';
+    foreach ([['Niños (6-12 años)', 9, 12], ['Adolescentes (13-18)', 8, 10], ['Adultos', 7, 9], ['Mayores de 65', 7, 8]] as [$l, $a, $b]) echo '<div><span>' . h($l) . '</span><div class="bar range"><i style="margin-left:' . (($a - 5) / 9 * 100) . '%;width:' . (($b - $a) / 9 * 100) . '%;background:#3E6FA8"></i></div><b>' . $a . '-' . $b . ' h</b></div>';
+    echo '</div><figcaption>Horas recomendadas (Academia Americana de Medicina del Sueño y Fundación Nacional del Sueño de EE. UU.).</figcaption></figure>';
+}
+
+// ---------------------------------------------------------------- 8. Cefaleas
+function vx_cefaleas(): void {
+    echo '<div class="cef-groups"><div style="--tc:#3E6FA8"><strong>Cefaleas primarias</strong><span>El dolor es la enfermedad. Más del 90 % de las consultas.</span><small>Migraña, tensional, en racimos…</small></div><div style="--tc:#C4553D"><strong>Cefaleas secundarias</strong><span>El dolor es síntoma de otra causa.</span><small>Infección, abuso de medicación, hemorragia, arteritis…</small></div><div style="--tc:#7B5EA7"><strong>Neuralgias</strong><span>Dolor en el territorio de un nervio.</span><small>Trigémino, occipital, postherpética</small></div></div>';
+    $T = [
+        ['Cefalea tensional', '#2F7F86', ['Ambos lados, como una cinta', 'Opresiva, leve o moderada', 'De 30 minutos a días', 'No empeora al moverse', 'Pocos síntomas acompañantes'], 'Analgésico simple; amitriptilina y ejercicio si es frecuente'],
+        ['Migraña', '#7B5EA7', ['A menudo un lado', 'Pulsátil, moderada o intensa', '4-72 horas', 'Empeora al moverse', 'Náuseas, molestan la luz y el ruido'], 'AINE, triptanes, gepantes; preventivos si hay 4 o más días al mes'],
+        ['Cefalea en racimos', '#C4553D', ['Siempre un lado, alrededor del ojo', 'Taladrante, insoportable', '15-180 minutos, varias veces al día', 'Inquietud: no puede estarse quieto', 'Ojo rojo, lagrimeo, mucosidad, párpado caído'], 'Oxígeno al 100 % y sumatriptán subcutáneo; verapamilo'],
+    ];
+    echo '<div class="cef-cols">';
+    foreach ($T as [$n, $c, $f, $tx]) { echo '<article style="--tc:' . $c . '"><h3>' . h($n) . '</h3><ul>'; foreach ($f as $x) echo '<li>' . h($x) . '</li>'; echo '</ul><p>' . icon('pill', 15) . ' ' . h($tx) . '</p></article>'; }
+    echo '</div>';
+    echo '<h2 class="vx-h2">El semáforo de la cefalea</h2><div class="sem3"><div style="--sc:#C4553D"><h3>' . icon('alert', 20) . ' 112 o urgencias</h3><ul><li>Dolor «en trueno»: máximo en menos de un minuto</li><li>Fiebre con rigidez de nuca o manchas</li><li>Debilidad, habla, visión, confusión, convulsión</li><li>Tras un golpe, sobre todo con anticoagulantes</li></ul></div><div style="--sc:#D9822B"><h3>' . icon('stethoscope', 20) . ' Consulta pronto</h3><ul><li>Primera cefalea o cambio de patrón después de los 50</li><li>Empeora progresivamente durante semanas</li><li>Cambia mucho con la postura, la tos o el esfuerzo</li><li>Embarazo, posparto, cáncer, defensas bajas</li><li>Analgésicos más de 10-15 días al mes</li></ul></div><div style="--sc:#3C8D5A"><h3>' . icon('shield', 20) . ' Probablemente benigna</h3><ul><li>Patrón conocido desde hace años</li><li>Exploración normal</li><li>Sin señales de alarma</li><li>Responde a su tratamiento habitual</li></ul></div></div>';
+    echo '<div class="box box-practico"><p><strong>Las pruebas de imagen no son necesarias en la mayoría de las cefaleas.</strong> Se piden cuando hay señales de alarma o dudas. Para la migraña, la guía hermana <a href="https://migrana.smasp.org">migrana.smasp.org</a> lo explica todo.</p></div>';
+}
+
+// ---------------------------------------------------------------- 9. Cuidar
+function vx_cuidar(): void {
+    $F = [['Pérdida de audición', 7, 'Edad adulta'], ['Colesterol LDL alto', 7, 'Edad adulta'], ['Menos educación', 5, 'Juventud'], ['Aislamiento social', 5, 'Vejez'], ['Depresión', 3, 'Edad adulta'], ['Traumatismos craneales', 3, 'Edad adulta'], ['Contaminación del aire', 3, 'Vejez'], ['Inactividad física', 2, 'Edad adulta'], ['Diabetes', 2, 'Edad adulta'], ['Tabaco', 2, 'Edad adulta'], ['Hipertensión', 2, 'Edad adulta'], ['Pérdida de visión', 2, 'Vejez'], ['Obesidad', 1, 'Edad adulta'], ['Alcohol en exceso', 1, 'Edad adulta']];
+    $col = ['Juventud' => '#3E6FA8', 'Edad adulta' => '#7B5EA7', 'Vejez' => '#C98A1E'];
+    echo '<figure class="vx-figure"><h3 class="fig-t">14 factores modificables: alrededor del 45 % de las demencias</h3><div class="lancet">';
+    foreach ($F as [$n, $v, $e]) echo '<div><span>' . h($n) . '</span><div class="bar"><i style="width:' . ($v / 7 * 100) . '%;background:' . $col[$e] . '"></i></div><b>' . $v . ' %</b></div>';
+    echo '</div><div class="dy-legend">'; foreach ($col as $k => $c) echo '<span><i style="background:' . $c . '"></i>' . $k . '</span>'; echo '</div><figcaption>Fracción de los casos de demencia en el mundo atribuible a cada factor, según la Comisión <i>Lancet</i> de 2024. Las cifras se redondean y no se suman de forma exacta porque los factores se solapan.</figcaption></figure>';
+    echo '<h2 class="vx-h2">Ocho hábitos con evidencia</h2><div class="nt-grid">';
+    foreach ([['Ejercicio', 'run', '150-300 min semanales y fuerza 2 días', 'A', '#C4553D'], ['Sueño', 'moon', '7-9 horas con horario regular', 'A-B', '#3E6FA8'], ['Tensión arterial', 'heart', 'Medirla y tratarla', 'A', '#C4553D'], ['No fumar', 'wind', 'A cualquier edad', 'A', '#5F6B7A'], ['Alcohol', 'drop', 'Cuanto menos, mejor', 'B', '#C98A1E'], ['Dieta mediterránea', 'leaf', 'Verdura, legumbres, aceite de oliva', 'B', '#3C8D5A'], ['Vínculos y retos', 'users', 'Relaciones y aprender cosas nuevas', 'B-C', '#7B5EA7'], ['Oído y vista', 'eye', 'Audífonos y gafas si hacen falta', 'B', '#2F7F86']] as [$n, $ic, $d, $ev, $c]) echo '<div style="--tc:' . $c . '"><header><strong>' . icon($ic, 16) . ' ' . h($n) . '</strong><span>Evidencia ' . h($ev) . '</span></header><p>' . h($d) . '</p></div>';
+    echo '</div>';
 }

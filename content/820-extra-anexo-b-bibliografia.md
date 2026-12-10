@@ -41,3 +41,58 @@
 29. Buck L, Axel R. A novel multigene family may encode odorant receptors. *Cell* 1991;65:175-187.
 30. Bushdid C, et al. Humans can discriminate more than 1 trillion olfactory stimuli. *Science* 2014;343:1370-1372.
 31. Hummel T, et al. Effects of olfactory training in patients with olfactory loss. *Laryngoscope* 2009;119:496-499.
+
+## Parte III. Mover y sentir {.unnumbered}
+
+32. Blakemore SJ, Wolpert DM, Frith CD. Central cancellation of self-produced tickle sensation. *Nat Neurosci* 1998;1:635-640.
+33. Cesario J, Johnson DJ, Eisthen HL. Your brain is not an onion with a tiny reptile inside. *Curr Dir Psychol Sci* 2020;29:255-260.
+34. Feinstein JS, et al. Fear and panic in humans with bilateral amygdala damage. *Nat Neurosci* 2013;16:270-272.
+35. Kjærvik SL, Bushman BJ. A meta-analytic review of anger management activities that increase or decrease arousal. *Clin Psychol Rev* 2024;109:102414.
+36. Lally P, et al. How are habits formed: modelling habit formation in the real world. *Eur J Soc Psychol* 2010;40:998-1009.
+37. Hagger MS, et al. A multilab preregistered replication of the ego-depletion effect. *Perspect Psychol Sci* 2016;11:546-573.
+38. Berridge KC, Robinson TE. Liking, wanting, and the incentive-sensitization theory of addiction. *Am Psychol* 2016;71:670-679.
+39. McEwen BS. Protective and damaging effects of stress mediators. *N Engl J Med* 1998;338:171-179.
+
+## Parte IV. Pensar {.unnumbered}
+
+40. Bodien YG, et al. Cognitive motor dissociation in disorders of consciousness. *N Engl J Med* 2024;391:598-608.
+41. Owen AM, et al. Detecting awareness in the vegetative state. *Science* 2006;313:1402.
+42. Dunlosky J, et al. Improving students' learning with effective learning techniques. *Psychol Sci Public Interest* 2013;14:4-58.
+43. Loftus EF, Palmer JC. Reconstruction of automobile destruction. *J Verbal Learn Verbal Behav* 1974;13:585-589.
+44. Hartshorne JK, Tenenbaum JB, Pinker S. A critical period for second language acquisition: evidence from 2/3 million English speakers. *Cognition* 2018;177:263-277.
+45. Kahneman D. *Pensar rápido, pensar despacio*. Debate; 2012.
+46. Moffitt TE, et al. A gradient of childhood self-control predicts health, wealth, and public safety. *PNAS* 2011;108:2693-2698.
+47. Ritchie SJ, Tucker-Drob EM. How much does education improve intelligence? A meta-analysis. *Psychol Sci* 2018;29:1358-1369.
+48. Holt-Lunstad J, Smith TB, Layton JB. Social relationships and mortality risk: a meta-analytic review. *PLoS Med* 2010;7:e1000316.
+49. Singer T, et al. Empathy for pain involves the affective but not sensory components of pain. *Science* 2004;303:1157-1162.
+
+## Parte V. El cerebro a lo largo de la vida {.unnumbered}
+
+50. Maguire EA, et al. Navigation-related structural change in the hippocampi of taxi drivers. *PNAS* 2000;97:4398-4403.
+51. Pashler H, et al. Learning styles: concepts and evidence. *Psychol Sci Public Interest* 2008;9:105-119.
+52. Park DC, et al. The impact of sustained engagement on cognitive function in older adults: the Synapse Project. *Psychol Sci* 2014;25:103-112.
+53. Yoo SS, et al. The human emotional brain without sleep: a prefrontal amygdala disconnect. *Curr Biol* 2007;17:R877-878.
+54. Ngandu T, et al. A 2 year multidomain intervention to prevent cognitive decline in at-risk elderly people (FINGER). *Lancet* 2015;385:2255-2263.
+55. SPRINT MIND Investigators. Effect of intensive vs standard blood pressure control on probable dementia. *JAMA* 2019;321:553-561.
+56. DeKosky ST, et al. Ginkgo biloba for prevention of dementia (GEM). *JAMA* 2008;300:2253-2262.
+
+## Parte VI. Cuando algo falla {.unnumbered}
+
+57. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition. *Cephalalgia* 2018;38:1-211.
+58. Do TP, et al. Red and orange flags for secondary headaches in clinical practice: SNNOOP10 list. *Neurology* 2019;92:134-144.
+59. Saver JL. Time is brain, quantified. *Stroke* 2006;37:263-266.
+60. van Dyck CH, et al. Lecanemab in early Alzheimer's disease. *N Engl J Med* 2023;388:9-21.
+61. Sims JR, et al. Donanemab in early symptomatic Alzheimer disease (TRAILBLAZER-ALZ 2). *JAMA* 2023;330:512-527.
+62. Moncrieff J, et al. The serotonin theory of depression: a systematic umbrella review of the evidence. *Mol Psychiatry* 2023;28:3243-3256.
+63. Noetel M, et al. Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials. *BMJ* 2024;384:e075847.
+64. Olivier J, Creighton P. Bicycle injuries and helmet use: a systematic review and meta-analysis. *Int J Epidemiol* 2017;46:278-292.
+
+## Parte VII. Cuidar el cerebro {.unnumbered}
+
+65. Bull FC, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. *Br J Sports Med* 2020;54:1451-1462.
+66. Erickson KI, et al. Exercise training increases size of hippocampus and improves memory. *PNAS* 2011;108:3017-3022.
+67. Estruch R, et al. Primary prevention of cardiovascular disease with a Mediterranean diet supplemented with extra-virgin olive oil or nuts (PREDIMED). *N Engl J Med* 2018;378:e34.
+68. Barnes LL, et al. Trial of the MIND diet for prevention of cognitive decline in older persons. *N Engl J Med* 2023;389:602-611.
+69. Dekker S, et al. Neuromyths in education: prevalence and predictors of misconceptions among teachers. *Front Psychol* 2012;3:429.
+70. Card NS, et al. An accurate and rapidly calibrating speech neuroprosthesis. *N Engl J Med* 2024;391:609-618.
+71. Willett FR, et al. A high-performance speech neuroprosthesis. *Nature* 2023;620:1031-1036.

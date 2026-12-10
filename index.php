@@ -111,7 +111,7 @@ function page_home(): void {
 
     <section class="band">
       <h2>El libro, de principio a fin</h2>
-      <p class="intro">Siete partes, unos 30 capítulos. Se publica por etapas: ya están disponibles las dos primeras.</p>
+      <p class="intro">Siete partes y 38 capítulos, del funcionamiento de una neurona a cómo cuidar el cerebro.</p>
       <div class="journey">
         <?php
         $plan = [['i', 'El órgano y sus piezas'], ['ii', 'Percibir el mundo'], ['iii', 'Mover y sentir'], ['iv', 'Pensar'], ['v', 'El cerebro a lo largo de la vida'], ['vi', 'Cuando algo falla'], ['vii', 'Cuidar el cerebro']];
