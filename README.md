@@ -1,6 +1,6 @@
 # Cerebro · Guía de referencia (web)
 
-Versión web de la guía «Cerebro: del gen a la sinapsis, del síntoma al tratamiento» (edición 2026), publicada como utilidad gratuita de SMASP.
+Versión web de la guía «El cerebro: cómo percibimos, pensamos y sentimos» (edición 2026), publicada como utilidad gratuita de SMASP.
 
 - Web: `https://cerebro.smasp.org/`
 - Tecnología: PHP 8.2+ sin base de datos, desplegado en Hostinger desde este repositorio (igual que SMASP Call).
@@ -8,7 +8,7 @@ Versión web de la guía «Cerebro: del gen a la sinapsis, del síntoma al trata
 
 ## Qué incluye
 
-- **10 capítulos (partes I y II; el resto, en preparación)** en siete partes, más páginas de presentación, epílogo y anexos.
+- **10 capítulos (partes I y II; el resto, en preparación)**, con plan para siete partes, más presentación y anexos.
 - **Buscador** (`/buscar?q=...`) insensible a acentos.
 - **Asistente** (`/asistente`): responde solo con fragmentos del libro, cita el capítulo y avisa ante señales de alarma. Usa una API compatible con OpenAI (la misma configuración que SMASP Call).
 - **Versión completa** para imprimir o guardar en PDF (`/completo`) y **descarga en Word** (`descargas/`).
