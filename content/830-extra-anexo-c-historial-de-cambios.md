@@ -2,6 +2,10 @@
 
 # Anexo C. Historial de cambios {.unnumbered}
 
+## 10 de diciembre de 2026, Parte V revisada {.unnumbered}
+
+- Revisión y ampliación de la Parte V (Cambiar a lo largo de la vida): pantallas y bienestar adolescente (Orben y Przybylski, 2019); duración del sueño y mortalidad (metaanálisis de 1,4 millones de personas); la prevalencia mundial de la apnea del sueño; y las distintas edades a las que cada capacidad mental alcanza su máximo.
+
 ## 10 de diciembre de 2026, Parte III revisada {.unnumbered}
 
 - Revisión y ampliación de la Parte III (Mover y sentir): el «puente digital» entre el cerebro y la médula que permitió caminar a un hombre con tetraplejía (2023); la revisión de 2019 sobre si las emociones se leen en la cara; las cifras de la OMS sobre muertes y trastornos por alcohol (2024); y la definición del desgaste profesional en la CIE-11.

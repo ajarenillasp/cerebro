@@ -203,3 +203,7 @@
 197. Barrett LF, Adolphs R, Marsella S, Martinez AM, Pollak SD. Emotional expressions reconsidered: challenges to inferring emotion from human facial movements. *Psychol Sci Public Interest* 2019;20:1-68.
 198. Organización Mundial de la Salud. Global status report on alcohol and health and treatment of substance use disorders. Ginebra: OMS, 2024.
 199. Organización Mundial de la Salud. Burn-out an «occupational phenomenon»: International Classification of Diseases. Ginebra: OMS, 2019.
+200. Cappuccio FP, D'Elia L, Strazzullo P, Miller MA. Sleep duration and all-cause mortality: a systematic review and meta-analysis of prospective studies. *Sleep* 2010;33:585-592.
+201. Benjafield AV, et al. Estimation of the global prevalence and burden of obstructive sleep apnoea: a literature-based analysis. *Lancet Respir Med* 2019;7:687-698.
+202. Hartshorne JK, Germine LT. When does cognitive functioning peak? The asynchronous rise and fall of different cognitive abilities across the lifespan. *Psychol Sci* 2015;26:433-443.
+203. Orben A, Przybylski AK. The association between adolescent well-being and digital technology use. *Nat Hum Behav* 2019;3:173-182.

@@ -36,7 +36,7 @@ Hay ventanas en las que ciertos circuitos son especialmente moldeables:
 - **Sueño suficiente** y rutinas.
 - **Movimiento y juego libre**, también al aire libre.
 - **Un entorno seguro y afectuoso**, sin violencia ni estrés crónico.
-- **Pantallas:** la OMS desaconseja las pantallas antes de los 2 años (salvo videollamadas) y recomienda no más de una hora al día entre los 2 y los 4.
+- **Pantallas:** la OMS desaconseja las pantallas antes de los 2 años (salvo videollamadas) y recomienda no más de una hora al día entre los 2 y los 4. En los adolescentes, el debate sigue abierto: un análisis de más de 355.000 jóvenes de Reino Unido y EE. UU. (Orben y Przybylski, 2019) halló una relación negativa entre el uso de tecnología digital y el bienestar, pero pequeña, explicando como mucho el 0,4 % de las diferencias; dormir suficiente o desayunar se asociaban con más fuerza. Otros investigadores sostienen que el daño se concentra en ciertos usos (redes sociales, de noche) y en ciertos grupos, como las chicas adolescentes. Lo prudente: vigilar que la pantalla no quite sueño, ejercicio ni relaciones.
 :::
 
 ::: {custom-style="Recuadro Chisme"}

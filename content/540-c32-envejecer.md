@@ -16,6 +16,8 @@ Envejecer no equivale a perder la cabeza. Algunas capacidades declinan desde la 
 | Habilidades muy practicadas | Se mantienen |
 | Regulación emocional y bienestar | A menudo mejoran: las personas mayores se centran más en lo positivo |
 
+No hay una única «edad de oro» de la mente. Con datos de casi 50.000 personas de todas las edades, Hartshorne y Germine (2015) mostraron que cada capacidad alcanza su máximo en un momento distinto: algunas, como la velocidad de procesamiento, hacia el final de la adolescencia; otras, como reconocer caras o la memoria visual a corto plazo, hacia los 30; y el vocabulario y los conocimientos generales, mucho más tarde, entre los 50 y los 70. Envejecer es más un cambio de perfil que un declive uniforme.
+
 En el cerebro, el volumen disminuye poco a poco, sobre todo en la corteza prefrontal y el hipocampo; la sustancia blanca pierde integridad y aparecen pequeñas lesiones vasculares, más si hay hipertensión. Pero las neuronas no mueren masivamente con la edad normal: lo que se pierde son sobre todo sinapsis y conexiones.
 
 ## Olvidos normales o señal de alarma

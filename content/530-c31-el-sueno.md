@@ -35,6 +35,8 @@ El sueño profundo predomina en la primera mitad de la noche y el REM, en la seg
 
 Recomendaciones de la Academia Americana de Medicina del Sueño y la Fundación Nacional del Sueño de EE. UU.
 
+**Dormir poco… y dormir mucho.** Un metaanálisis de 16 estudios con casi 1,4 millones de personas seguidas durante 4 a 25 años (Cappuccio y cols., 2010) encontró que quienes dormían habitualmente menos de 6 horas tenían un riesgo de morir en ese periodo un **12 % mayor** que quienes dormían entre 6 y 8. Quienes dormían más de 8-9 horas tenían un riesgo un **30 % mayor**, pero los autores interpretan que dormir mucho suele ser una **señal** de una enfermedad de fondo (depresión, apnea, enfermedades crónicas) más que una causa. Son estudios de observación, con el sueño medido por cuestionario, así que no prueban causa y efecto, pero encajan con lo que muestran los experimentos de privación de sueño.
+
 ## Para qué sirve dormir
 
 - **Memoria:** durante el sueño el hipocampo reproduce lo aprendido y lo transfiere a la corteza; el sueño REM parece favorecer la integración y la creatividad.
@@ -50,7 +52,7 @@ Recomendaciones de la Academia Americana de Medicina del Sueño y la Fundación 
 ## Los trastornos más frecuentes
 
 - **Insomnio crónico:** dificultad para dormir al menos tres noches por semana durante tres meses, con repercusión de día. El tratamiento de primera elección es la **terapia cognitivo-conductual para el insomnio (TCC-I)**, más eficaz a largo plazo que los somníferos. Evidencia: **A**. Los hipnóticos son útiles a corto plazo, pero generan tolerancia y dependencia.
-- **Apnea obstructiva del sueño:** pausas respiratorias repetidas por cierre de la vía aérea. Ronquido fuerte, pausas observadas, somnolencia de día y cefalea al despertar. Aumenta el riesgo de hipertensión, ictus y accidentes. Se diagnostica con un estudio del sueño y se trata con CPAP, pérdida de peso o dispositivos.
+- **Apnea obstructiva del sueño:** pausas respiratorias repetidas por cierre de la vía aérea. Es muchísimo más frecuente de lo que se creía: se estima que la tienen unos **936 millones** de adultos de 30 a 69 años en el mundo, y **425 millones** en grado moderado o grave (Benjafield y cols., 2019); la mayoría sin diagnosticar. Ronquido fuerte, pausas observadas, somnolencia de día y cefalea al despertar. Aumenta el riesgo de hipertensión, ictus y accidentes. Se diagnostica con un estudio del sueño y se trata con CPAP, pérdida de peso o dispositivos.
 - **Síndrome de piernas inquietas:** necesidad de mover las piernas al reposar, por la tarde y la noche. Hay que revisar el hierro.
 - **Narcolepsia:** somnolencia diurna intensa y ataques de sueño, a veces con pérdida brusca del tono muscular ante emociones (cataplejía). Se debe a la pérdida de neuronas de orexina en el hipotálamo.
 - **Trastorno de conducta del sueño REM:** la persona «representa» sus sueños con movimientos, a veces violentos. En mayores puede preceder años a la enfermedad de Parkinson y otras sinucleinopatías: merece consulta neurológica.
