@@ -214,3 +214,4 @@
 208. Solmi M, Radua J, et al. Age at onset of mental disorders worldwide: large-scale meta-analysis of 192 epidemiological studies. *Mol Psychiatry* 2022;27:281-295.
 209. Stovner LJ, Hagen K, Linde M, Steiner TJ. The global prevalence of headache: an update, with analysis of the influences of methodological factors on prevalence estimates. *J Headache Pain* 2022;23:34.
 210. Stovner LJ, Steiner TJ, et al. The global prevalence of headache disorders of public-health importance: a meta-analysis of population-based individual participant data from 41,614 adults from 17 countries. *J Headache Pain* 2025;26:204.
+211. Ding D, et al. Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis. *Lancet Public Health* 2025;10:e668-e681.

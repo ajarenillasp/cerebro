@@ -21,8 +21,8 @@ No existe una pastilla para el cerebro, pero sí un conjunto de hábitos que, ma
 
 - Aumenta el flujo sanguíneo cerebral y la producción de BDNF, una proteína que favorece la plasticidad.
 - En un ensayo con 120 personas mayores, un año de caminar aumentó el volumen del hipocampo en torno a un 2 % frente a la pérdida en el grupo control (Erickson y cols., 2011).
-- Reduce los síntomas de depresión y ansiedad y mejora el sueño.
-- Los pasos cuentan: en grandes estudios de cohortes, el riesgo de demencia y de mortalidad disminuye progresivamente hasta en torno a 7.000-10.000 pasos al día.
+- Reduce los síntomas de depresión y ansiedad y mejora el sueño. El análisis más amplio hasta la fecha (Noetel y cols., *BMJ*, 2024: 218 ensayos, más de 14.000 personas con depresión) encontró reducciones moderadas con caminar o correr, yoga y ejercicios de fuerza, mayores cuanto más intenso era el ejercicio; el yoga y la fuerza fueron los mejor tolerados. Los autores proponen el ejercicio como uno de los tratamientos centrales de la depresión, junto a la psicoterapia y los fármacos, aunque la calidad de muchos ensayos es baja.
+- Los pasos cuentan, y no hacen falta 10.000. Un metaanálisis de 57 estudios con pasos medidos por dispositivos (Ding y cols., *Lancet Public Health*, 2025) comparó a quienes caminaban 7.000 pasos al día con quienes caminaban 2.000: tenían un 47 % menos de riesgo de morir en el periodo estudiado, un 38 % menos de demencia y un 22 % menos de síntomas depresivos. Pasar de 2.000 a 4.000 ya se asociaba a beneficios claros, y por encima de 7.000 la mejora adicional era pequeña. Son estudios de observación: quien camina más suele estar más sano por otros motivos, aunque los resultados encajan con los de los ensayos.
 
 ## Alimentación: patrones, no superalimentos
 

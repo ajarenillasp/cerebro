@@ -2,6 +2,10 @@
 
 # Anexo C. Historial de cambios {.unnumbered}
 
+## 10 de diciembre de 2026, Parte VII revisada; revisión completa terminada {.unnumbered}
+
+- Revisión de la Parte VII y el epílogo (Cuidar y aprovechar el cerebro): el ejercicio como tratamiento de la depresión (metaanálisis en red de 218 ensayos, 2024) y los 7.000 pasos diarios (metaanálisis de 57 estudios, 2025). Con esto termina la revisión completa del libro, parte por parte.
+
 ## 10 de diciembre de 2026, Parte VI revisada {.unnumbered}
 
 - Revisión y ampliación de la Parte VI (Cuando algo falla): carga mundial de las enfermedades del sistema nervioso (3.400 millones de personas, GBD 2021); prevalencia mundial de las cefaleas (2022 y 2025); cifras mundiales del ictus y la epilepsia; lo que frenan en números el lecanemab y el donanemab; y corrección de la edad de inicio de los trastornos mentales (el 35 % antes de los 14 años, no la mitad), según el metaanálisis de Solmi y cols.
