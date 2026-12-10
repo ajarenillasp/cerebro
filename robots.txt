@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /asistente.php
+Disallow: /admin
+Disallow: /aportar
+Sitemap: https://cerebro.smasp.org/sitemap.xml

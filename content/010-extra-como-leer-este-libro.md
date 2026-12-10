@@ -1,0 +1,44 @@
+---
+title: "El cerebro: cómo percibimos, pensamos y sentimos"
+subtitle: "Guía de referencia 2026"
+author: "SMASP"
+lang: es-ES
+---
+
+<!-- revisado: 2026-12-10 -->
+
+# Cómo leer este libro {.unnumbered}
+
+Este libro explica cómo funciona el cerebro: de qué está hecho, cómo convierte la luz en imágenes y las vibraciones del aire en palabras, cómo recuerda, razona y decide, por qué duele la cabeza y qué podemos hacer para cuidarlo. Está escrito para tres tipos de lectores a la vez: la persona curiosa, quien tiene un problema de salud y quiere entenderlo, y el profesional o estudiante que busca una referencia ordenada y actualizada.
+
+Es el libro hermano de la guía *Migraña: del gen a la sinapsis, del síntoma al tratamiento*, publicada en https://migrana.smasp.org. Aquella se centra en una enfermedad; este, en el órgano que la sufre. Cuando un tema conecta con la migraña, lo indicamos en recuadros titulados **Puente con la migraña**.
+
+## Cómo está organizado {.unnumbered}
+
+- **Parte I. El órgano y sus piezas:** anatomía, neuronas y glía, sinapsis, redes y métodos para estudiar el cerebro.
+- **Parte II. Percibir el mundo:** visión, oído y equilibrio, tacto y dolor, olfato y gusto.
+- **Parte III. Mover y sentir:** movimiento, emociones, motivación y estrés.
+- **Parte IV. Pensar:** atención y consciencia, memoria, lenguaje, razonamiento y decisiones, funciones ejecutivas, inteligencia y creatividad.
+- **Parte V. El cerebro a lo largo de la vida:** desarrollo, plasticidad y aprendizaje, sueño, envejecimiento.
+- **Parte VI. Cuando algo falla:** los dolores de cabeza, de la cefalea tensional a las cefaleas secundarias, y lo esencial del ictus, la epilepsia, las demencias y la salud mental.
+- **Parte VII. Cuidar el cerebro:** hábitos con evidencia, mitos y tecnologías del futuro.
+
+## Cómo se marca la evidencia {.unnumbered}
+
+Como en la guía de migraña, las afirmaciones sobre qué funciona para cuidar el cerebro llevan una marca:
+
+| Marca | Significado |
+|---|---|
+| **A** | Evidencia sólida: varios estudios de calidad y consenso científico |
+| **B** | Evidencia moderada |
+| **C** | Evidencia limitada o resultados contradictorios |
+| **D** | Hipótesis o datos preliminares |
+| **CHISME** | Se difunde sin pruebas, o las pruebas lo refutan |
+
+## Un libro que crece por etapas {.unnumbered}
+
+El libro se publica por partes. Esta edición incluye las partes I y II; las siguientes se irán añadiendo y quedarán registradas en el historial de cambios. Cada capítulo indica la fecha de su última revisión.
+
+::: {custom-style="Recuadro Alerta"}
+Este libro es divulgativo y de consulta: **no sustituye la valoración de un profesional sanitario**. Ante síntomas neurológicos nuevos o bruscos (debilidad, dificultad para hablar, pérdida de visión, el peor dolor de cabeza de tu vida), llama al 112.
+:::
