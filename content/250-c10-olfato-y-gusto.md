@@ -23,6 +23,7 @@ Un olor no activa un receptor, sino una **combinación** de receptores, como un 
 - **Anosmia** (pérdida total) e **hiposmia** (disminución). Las causas más frecuentes son las infecciones respiratorias, la sinusitis crónica con pólipos, los traumatismos craneales y la edad.
 - **Parosmia:** los olores se perciben distorsionados, a menudo desagradables (el café huele a podrido). Fue frecuente en la recuperación tras la COVID-19.
 - **Un aviso temprano.** La pérdida de olfato puede aparecer años antes de los síntomas motores en la **enfermedad de Parkinson** y es frecuente al inicio de la **enfermedad de Alzheimer**. No significa que toda pérdida de olfato anuncie una de ellas: la mayoría tiene causas benignas.
+- **Un indicador de salud general.** En un estudio con más de 3.000 personas de 57 a 85 años en Estados Unidos (Pinto y cols., 2014), quienes no identificaban casi ningún olor tenían una mortalidad a los cinco años cuatro veces mayor que quienes olían con normalidad, y más de tres veces mayor tras tener en cuenta la edad, otras enfermedades y los hábitos. La pérdida de olfato no causa directamente la muerte: probablemente refleja un envejecimiento general del organismo.
 - **Seguridad:** sin olfato no se detectan el humo, una fuga de gas o los alimentos estropeados. Conviene tener detectores de humo y de gas.
 
 ::: {custom-style="Recuadro Practico"}

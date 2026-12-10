@@ -26,15 +26,21 @@ La comprensión del habla depende de una red de la corteza temporal y frontal iz
 
 ## Pérdida de audición: más importante de lo que parece
 
+Según el primer Informe Mundial sobre la Audición de la OMS (2021), más de **1.500 millones de personas** tienen algún grado de pérdida de audición, y unos **430 millones** necesitan rehabilitación por una pérdida discapacitante. Si nada cambia, en 2050 serán casi 2.500 millones, una de cada cuatro personas. Más de mil millones de jóvenes corren riesgo de pérdida auditiva evitable por escuchar música a volumen alto durante mucho tiempo.
+
+
 - **Las células ciliadas no se regeneran** en los mamíferos. El ruido intenso y la edad las dañan de forma acumulativa.
 - **El ruido:** la exposición prolongada a más de 85 dB (tráfico intenso, algunas herramientas) daña el oído; cada 3 dB más, el tiempo seguro se reduce a la mitad. Los auriculares a volumen alto durante horas son hoy una causa frecuente en jóvenes.
 - **La presbiacusia** (pérdida por la edad) afecta primero a los agudos y a la comprensión en ambientes ruidosos.
 
 ::: {custom-style="Recuadro Clave"}
-**Oído y demencia.** La Comisión *Lancet* sobre la demencia (actualización de 2024) identificó la **pérdida de audición no tratada** como uno de los factores de riesgo modificables más importantes de la demencia, con un peso estimado del 7 % de los casos. Un ensayo clínico (ACHIEVE, 2023) sugirió que los audífonos podrían frenar el deterioro cognitivo en personas mayores con más riesgo. Revisar la audición y usar audífonos cuando hacen falta es una forma de cuidar el cerebro. Evidencia: **B**.
+**Oído y demencia.** La Comisión *Lancet* sobre la demencia (actualización de 2024) identificó la **pérdida de audición no tratada** como uno de los factores de riesgo modificables más importantes de la demencia, con un peso estimado del 7 % de los casos. El ensayo ACHIEVE (*Lancet*, 2023) asignó al azar a 977 personas de 70 a 84 años con pérdida auditiva no tratada a recibir audífonos y seguimiento por un audiólogo o una intervención de educación sanitaria. En el conjunto de participantes, los audífonos **no** frenaron el deterioro cognitivo en tres años. Pero en el subgrupo con más riesgo, procedente de un estudio cardiovascular previo, el deterioro fue un 48 % menor. Además, mejoraron la comunicación, la vida social y la soledad. Es un resultado prometedor, pero no definitivo. Revisar la audición y usar audífonos cuando hacen falta es una forma de cuidar el cerebro. Evidencia: **B**.
 :::
 
 ## Acúfenos: cuando el cerebro rellena el silencio
+
+Son muy frecuentes: según un metaanálisis de 2022 (Jarach y cols.), alrededor del **14 % de los adultos** los percibe en algún momento, el 10 % de los jóvenes y casi el 24 % de los mayores de 65 años, y en torno a un **2 %** los sufre de forma intensa.
+
 
 Los **acúfenos** (o tinnitus) son la percepción de un sonido, como un pitido, un zumbido o un siseo, sin una fuente externa. Afectan de forma persistente a alrededor de uno de cada diez adultos. La explicación más aceptada es parecida a la del dolor fantasma: cuando el oído deja de enviar información de ciertas frecuencias, las neuronas auditivas que las procesaban aumentan su actividad espontánea, y el cerebro lo interpreta como sonido.
 

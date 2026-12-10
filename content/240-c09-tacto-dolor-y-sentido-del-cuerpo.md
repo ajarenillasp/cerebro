@@ -53,6 +53,8 @@ Además, el tronco del encéfalo tiene un **sistema descendente** que inhibe o f
 
 ## Cuando el dolor se cronifica
 
+El dolor crónico es uno de los problemas de salud más extendidos. En la mayor encuesta europea (Breivik y cols., 2006), con más de 46.000 personas de 15 países e Israel, el **19 %** de los adultos tenía dolor de intensidad moderada o intensa desde hacía al menos seis meses (con diferencias entre países: un 12 % en España y un 30 % en Noruega). Una de cada cinco personas con dolor crónico había sido diagnosticada de depresión por su dolor, y muchas habían tenido que dejar o cambiar de trabajo. En 2019, la Clasificación Internacional de Enfermedades de la OMS (CIE-11) reconoció por primera vez el dolor crónico primario como una enfermedad en sí misma, no solo como un síntoma.
+
 Un dolor que dura más de tres meses ya no es solo una alarma. Con el tiempo, las neuronas de la médula y del cerebro pueden volverse más sensibles: responden con más fuerza y a estímulos que antes no dolían. Es la **sensibilización central**. Aparecen la **hiperalgesia** (un estímulo doloroso duele más) y la **alodinia** (duele algo que no debería doler, como el roce de la ropa).
 
 Por eso el dolor crónico no se trata solo buscando una lesión, sino también actuando sobre el sistema nervioso: ejercicio adaptado, educación sobre el dolor, terapias psicológicas, sueño y, cuando procede, fármacos que actúan sobre los circuitos del dolor.

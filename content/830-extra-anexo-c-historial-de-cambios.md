@@ -2,6 +2,10 @@
 
 # Anexo C. Historial de cambios {.unnumbered}
 
+## 10 de diciembre de 2026, Parte II revisada {.unnumbered}
+
+- Revisión y ampliación de la Parte II (Percibir el mundo): la epidemia de miopía y el papel del tiempo al aire libre; la terapia génica y la optogenética para devolver la vista; las cifras mundiales de pérdida auditiva (OMS, 2021) y de acúfenos; los resultados completos del ensayo ACHIEVE sobre audífonos y deterioro cognitivo, cuyo resultado principal fue negativo; la frecuencia del dolor crónico en Europa y su reconocimiento como enfermedad; y la relación entre pérdida de olfato y mortalidad.
+
 ## 10 de diciembre de 2026, Parte I revisada {.unnumbered}
 
 - Revisión y ampliación de la Parte I (El órgano y sus piezas): el cerebro humano como cerebro de primate a gran escala y el atlas celular de 2023; los experimentos con el cerebro dividido; el debate sobre las diferencias entre cerebros de hombres y mujeres; la poda de sinapsis por la microglía y su relación con la esquizofrenia; los astrocitos; el descubrimiento de la transmisión química y las sinapsis eléctricas; los datos del proyecto MICrONS; la «huella» individual del conectoma; y la resonancia de 11,7 teslas.

@@ -191,3 +191,11 @@
 185. Sekar A, et al. Schizophrenia risk from complex variation of complement component 4. *Nature* 2016;530:177-183.
 186. MICrONS Consortium. Functional connectomics spanning multiple areas of mouse visual cortex. *Nature* 2025;640:435-447.
 187. Finn ES, et al. Functional connectome fingerprinting: identifying individuals using patterns of brain connectivity. *Nat Neurosci* 2015;18:1664-1671.
+188. Holden BA, et al. Global prevalence of myopia and high myopia and temporal trends from 2000 through 2050. *Ophthalmology* 2016;123:1036-1042.
+189. He M, et al. Effect of time spent outdoors at school on the development of myopia among children in China: a randomized clinical trial. *JAMA* 2015;314:1142-1148.
+190. Sahel JA, et al. Partial recovery of visual function in a blind patient after optogenetic therapy. *Nat Med* 2021;27:1223-1229.
+191. Organización Mundial de la Salud. World report on hearing. Ginebra: OMS, 2021.
+192. Jarach CM, et al. Global prevalence and incidence of tinnitus: a systematic review and meta-analysis. *JAMA Neurol* 2022;79:888-900.
+193. Breivik H, et al. Survey of chronic pain in Europe: prevalence, impact on daily life, and treatment. *Eur J Pain* 2006;10:287-333.
+194. Pinto JM, et al. Olfactory dysfunction predicts 5-year mortality in older adults. *PLoS One* 2014;9:e107541.
+195. Gerkin RC, Castro JB. The number of olfactory stimuli that humans can discriminate is still unknown. *eLife* 2015;4:e08127.

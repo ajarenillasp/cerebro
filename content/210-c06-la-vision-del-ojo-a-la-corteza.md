@@ -75,6 +75,24 @@ La información tarda unas décimas de segundo en llegar del ojo a la corteza y 
 - **La fotofobia** se explica en parte porque las células de la retina con melanopsina conectan con neuronas del tálamo que también reciben señales de dolor de las meninges: por eso la luz empeora el dolor incluso en algunas personas ciegas con la retina conservada.
 :::
 
+## La epidemia de miopía
+
+La miopía, ver mal de lejos porque el ojo es demasiado largo para su sistema de enfoque, se está extendiendo a una velocidad que no puede explicar la genética. En 2016, un análisis de 145 estudios (Holden y cols.) estimó que la miopía afectaba en el año 2000 a cerca del 23 % de la población mundial y que, si continúan las tendencias, en **2050 afectará a la mitad** (unos 4.800 millones de personas), y casi un 10 % tendrá miopía alta, que aumenta el riesgo de desprendimiento de retina, glaucoma y otras complicaciones que pueden causar ceguera. En algunas ciudades de Asia oriental, la gran mayoría de los jóvenes ya son miopes.
+
+**Por qué ocurre.** Influyen la herencia, pero sobre todo el ambiente: muchas horas de trabajo de cerca y, especialmente, **poco tiempo al aire libre**. La luz intensa del exterior parece frenar el crecimiento excesivo del ojo durante la infancia.
+
+**Qué funciona.** En un ensayo con casi 1.900 niños de 6 años en China (He y cols., *JAMA*, 2015), añadir una clase diaria de 40 minutos al aire libre redujo la aparición de miopía en tres años del 40 % al 30 % de los niños. Otros tratamientos, como las gotas de atropina en dosis bajas y algunas lentes y lentillas especiales, frenan la progresión en niños que ya son miopes, bajo control oftalmológico. Evidencia: **A-B**.
+
+::: {custom-style="Recuadro Practico"}
+**Para los ojos de los niños:** al menos una o dos horas al día al aire libre, pausas frecuentes en la lectura y las pantallas para mirar a lo lejos, y revisión oftalmológica si entornan los ojos, se acercan mucho a lo que leen o tienen dificultades para ver la pizarra.
+:::
+
+## Devolver la vista
+
+- **Terapia génica.** En 2017 se aprobó en Estados Unidos, y en 2018 en Europa, el primer tratamiento génico para una enfermedad ocular hereditaria: la sustitución del gen *RPE65* en una forma de distrofia de la retina, que mejora la visión con poca luz.
+- **Optogenética.** En 2021, el equipo de José-Alain Sahel describió a un hombre ciego por retinitis pigmentosa que, tras recibir en la retina un gen que hace sensibles a la luz a sus células ganglionares y usar unas gafas especiales, pudo percibir, localizar y contar algunos objetos. Es un primer paso, no una curación.
+- **Prótesis visuales:** implantes en la retina o en la corteza visual producen percepciones de puntos de luz (fosfenos) que permiten distinguir formas sencillas. La visión que ofrecen todavía es muy limitada.
+
 ## Cuándo consultar
 
 ::: {custom-style="Recuadro Alerta"}
