@@ -2,6 +2,11 @@
 
 # Anexo C. Historial de cambios {.unnumbered}
 
+## 10 de diciembre de 2026, Parte IV revisada {.unnumbered}
+
+- Revisión y ampliación de la Parte IV (Pensar). Atención y consciencia: cómo actúa la atención sobre las neuronas, la ceguera por falta de atención, el móvil al volante, la privación crónica de sueño y la detección de consciencia encubierta en pacientes sin respuesta (estudio de 2024). Memoria: neuronas de lugar y de cuadrícula, el hipocampo como índice, los recuerdos de destello, los errores de los testigos y el «efecto Google», que no se ha replicado. Lenguaje: la red cerebral del lenguaje, la relación entre lenguaje y pensamiento y la importancia de las conversaciones con los niños. Razonar y decidir: el test del bate y la pelota, la aversión a la pérdida según el metaanálisis de 2024, el debate sobre los «empujones» y cuándo fiarse de la intuición. Funciones ejecutivas: cómo se miden, el estudio de Dunedin y la revisión de la prueba de la golosina. Inteligencia: cómo se mide el CI, su relación con la mortalidad y con el tamaño del cerebro. Cerebro social: el número de Dunbar, el metaanálisis sobre relaciones y mortalidad, el informe de la OMS sobre la soledad (2025) y los datos de prevalencia del autismo.
+- Corrección: en el capítulo de altas capacidades se atribuía a un metaanálisis sobre rendimiento académico una conclusión sobre los efectos emocionales de la aceleración; ahora se citan los estudios que la respaldan. En el capítulo de funciones ejecutivas, una remisión apuntaba a un capítulo equivocado.
+
 ## 10 de diciembre de 2026, última revisión {.unnumbered}
 
 - El capítulo sobre el estudio se sustituye por un bloque de cuatro capítulos, mucho más detallado y actualizado con los metaanálisis más recientes: cómo aprende el cerebro (27), las técnicas de estudio una a una con sus datos (28), organizar el estudio, pantallas, inteligencia artificial y exámenes (29) y estudiar según la edad y el objetivo (30). El libro pasa a 49 capítulos y los capítulos a partir del antiguo 28 aumentan su número en tres. Los números de capítulo citados en las entradas anteriores de este historial corresponden a la numeración de entonces.

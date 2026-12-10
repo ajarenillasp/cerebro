@@ -162,3 +162,24 @@
 156. Cooper H, Robinson JC, Patall EA. Does homework improve academic achievement? A synthesis of research, 1987-2003. *Rev Educ Res* 2006;76:1-62.
 157. Patall EA, Cooper H, Robinson JC. Parent involvement in homework: a research synthesis. *Rev Educ Res* 2008;78:1039-1101.
 158. Adolescent Sleep Working Group, Committee on Adolescence, Council on School Health. School start times for adolescents. *Pediatrics* 2014;134:642-649.
+159. Strayer DL, Drews FA, Crouch DJ. A comparison of the cell phone driver and the drunk driver. *Hum Factors* 2006;48:381-391.
+160. Van Dongen HPA, Maislin G, Mullington JM, Dinges DF. The cumulative cost of additional wakefulness: dose-response effects on neurobehavioral functions and sleep physiology from chronic sleep restriction and total sleep deprivation. *Sleep* 2003;26:117-126.
+161. O'Keefe J, Dostrovsky J. The hippocampus as a spatial map. *Brain Res* 1971;34:171-175.
+162. Hafting T, Fyhn M, Molden S, Moser MB, Moser EI. Microstructure of a spatial map in the entorhinal cortex. *Nature* 2005;436:801-806.
+163. Talarico JM, Rubin DC. Confidence, not consistency, characterizes flashbulb memories. *Psychol Sci* 2003;14:455-461.
+164. Innocence Project. DNA exonerations in the United States (1989-2020). Nueva York: Innocence Project, 2020.
+165. Sparrow B, Liu J, Wegner DM. Google effects on memory: cognitive consequences of having information at our fingertips. *Science* 2011;333:776-778.
+166. Camerer CF, et al. Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015. *Nat Hum Behav* 2018;2:637-644.
+167. Fedorenko E, Piantadosi ST, Gibson EAF. Language is primarily a tool for communication rather than thought. *Nature* 2024;630:575-586.
+168. Romeo RR, et al. Beyond the 30-million-word gap: children's conversational exposure is associated with language-related brain function. *Psychol Sci* 2018;29:700-710.
+169. Frederick S. Cognitive reflection and decision making. *J Econ Perspect* 2005;19(4):25-42.
+170. Brown AL, Imai T, Vieider FM, Camerer CF. Meta-analysis of empirical estimates of loss aversion. *J Econ Lit* 2024;62:485-516.
+171. Maier M, et al. No evidence for nudging after adjusting for publication bias. *PNAS* 2022;119:e2200300119.
+172. Watts TW, Duncan GJ, Quan H. Revisiting the marshmallow test: a conceptual replication investigating links between early delay of gratification and later outcomes. *Psychol Sci* 2018;29:1159-1177.
+173. Calvin CM, et al. Intelligence in youth and all-cause-mortality: systematic review with meta-analysis. *Int J Epidemiol* 2011;40:626-644.
+174. Pietschnig J, Gerdesmann D, Zeiler M, Voracek M. Of differing methods, disputed estimates and discordant interpretations: the meta-analytical multiverse of brain volume and IQ associations. *R Soc Open Sci* 2022;9:211621.
+175. Organización Mundial de la Salud. From loneliness to social connection: charting a path to healthier societies. Informe de la Comisión sobre Conexión Social. Ginebra: OMS, 2025.
+176. Shaw KA, et al. Prevalence and early identification of autism spectrum disorder among children aged 4 and 8 years — Autism and Developmental Disabilities Monitoring Network, 16 sites, United States, 2022. *MMWR Surveill Summ* 2025;74(2).
+177. Lindenfors P, Wartel A, Lind J. 'Dunbar's number' deconstructed. *Biol Lett* 2021;17:20210158.
+178. Steenbergen-Hu S, Moon SM. The effects of acceleration on high-ability learners: a meta-analysis. *Gifted Child Q* 2011;55:39-53.
+179. Bernstein BO, Lubinski D, Benbow CP. Academic acceleration in gifted youth and fruitless concerns regarding psychological well-being: a 35-year longitudinal study. *J Educ Psychol* 2021;113:830-845.

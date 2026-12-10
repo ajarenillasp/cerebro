@@ -12,9 +12,9 @@ En los tests de inteligencia, las personas que puntúan bien en un tipo de tarea
 - **Inteligencia cristalizada:** conocimientos y vocabulario acumulados. Sigue creciendo hasta edades avanzadas (capítulo 32).
 - Velocidad de procesamiento, memoria de trabajo, capacidad visoespacial.
 
-El cociente intelectual (CI) es una puntuación relativa: 100 es la media de la población de referencia y dos tercios de las personas están entre 85 y 115.
+**Cómo se mide.** Los tests más usados, como las escalas de Wechsler para adultos y para niños, combinan pruebas de vocabulario, semejanzas entre conceptos, razonamiento con matrices de figuras, rompecabezas visuales, memoria de dígitos y velocidad para tareas sencillas. El cociente intelectual (CI) es una puntuación **relativa**: compara el resultado con el de personas de la misma edad. Por convención, la media es 100 y la desviación típica, 15: dos tercios de las personas están entre 85 y 115, y el 95 %, entre 70 y 130. Una diferencia de pocos puntos entre dos personas no significa nada, porque cada medición tiene un margen de error de varios puntos.
 
-**Lo que predice.** El CI predice moderadamente el rendimiento escolar, el desempeño laboral y algunos aspectos de la salud. No mide la creatividad, la sabiduría, las habilidades sociales, la motivación ni el carácter, que también importan mucho en la vida.
+**Lo que predice.** El CI predice moderadamente el rendimiento escolar, el desempeño laboral y algunos aspectos de la salud. Un ejemplo llamativo: en un metaanálisis de 16 estudios con más de un millón de personas seguidas durante 17 a 69 años, cada 15 puntos más de CI en la infancia o la juventud se asociaron a un **24 % menos de riesgo de muerte** (Calvin y cols., 2011), y la relación apenas cambiaba al tener en cuenta la clase social de la familia. Probablemente intervienen la educación, el trabajo, los hábitos de salud y la capacidad para manejar la información médica. No mide la creatividad, la sabiduría, las habilidades sociales, la motivación ni el carácter, que también importan mucho en la vida.
 
 ## Genes y ambiente
 
@@ -33,7 +33,7 @@ El cociente intelectual (CI) es una puntuación relativa: 100 es la media de la 
 
 ## El cerebro inteligente
 
-No hay una zona de la inteligencia. Los estudios de neuroimagen asocian el razonamiento a una red **frontoparietal** (la teoría P-FIT de Jung y Haier) y a la eficiencia de la comunicación entre regiones, más que al tamaño. La correlación entre el volumen cerebral y el CI existe, pero es pequeña (en torno a 0,2-0,3). El cerebro de Einstein, estudiado durante décadas, mostró algunas particularidades anatómicas, pero con un solo caso no se pueden sacar conclusiones.
+No hay una zona de la inteligencia. Los estudios de neuroimagen asocian el razonamiento a una red **frontoparietal** (la teoría P-FIT de Jung y Haier) y a la eficiencia de la comunicación entre regiones, más que al tamaño. La correlación entre el volumen cerebral y el CI existe, pero es modesta: el mayor metaanálisis disponible, con más de 26.000 personas, la sitúa en torno a 0,24 (Pietschnig y cols., 2022). Dicho de otro modo, el tamaño del cerebro explica alrededor del 6 % de las diferencias de inteligencia entre personas: importa mucho más cómo está organizado y conectado. El cerebro de Einstein, estudiado durante décadas, mostró algunas particularidades anatómicas, pero con un solo caso no se pueden sacar conclusiones.
 
 ## La creatividad
 

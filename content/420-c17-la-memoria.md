@@ -19,6 +19,15 @@ El caso de H. M. (capítulo 5) fue clave: sin hipocampos no podía formar recuer
 
 **Memoria de trabajo.** Su capacidad es pequeña: en torno a **cuatro elementos** a la vez, según los estudios modernos, menos que el famoso «siete más o menos dos» de George Miller (1956). Agrupar la información (recordar 600 123 456 en tres bloques) amplía lo que cabe.
 
+## El hipocampo: un mapa y un índice
+
+El hipocampo, una estructura con forma de caballito de mar en la cara interna del lóbulo temporal, es imprescindible para formar recuerdos episódicos nuevos. Dos descubrimientos ayudan a entender por qué:
+
+- **Un mapa del espacio.** En 1971, John O'Keefe descubrió en ratas **neuronas de lugar**: cada una se activa cuando el animal está en un punto concreto de su entorno. En 2005, May-Britt y Edvard Moser encontraron en la corteza vecina **neuronas de cuadrícula**, que se activan formando una retícula de triángulos regulares sobre el espacio, como un sistema de coordenadas. Los tres recibieron el Nobel de Medicina en 2014. En personas se han registrado neuronas parecidas durante operaciones de epilepsia.
+- **Un índice de la experiencia.** Según la teoría más aceptada, el hipocampo no guarda el recuerdo completo, sino un **índice** que vincula las piezas repartidas por la corteza: lo que se vio, se oyó y se sintió. Reactivar el índice reactiva el conjunto. Con el tiempo, gracias a la repetición y al sueño, la corteza aprende a reconstruir el recuerdo con menos ayuda del hipocampo, sobre todo su contenido general; los detalles vívidos de un episodio parecen depender del hipocampo durante mucho más tiempo.
+
+Esto explica que el caso de H. M. perdiera la capacidad de formar recuerdos nuevos pero conservara muchos recuerdos antiguos, y que en el alzhéimer, que afecta pronto al hipocampo, se olvide primero lo reciente.
+
 ## Cómo se forma un recuerdo
 
 1. **Codificación:** prestar atención y relacionar lo nuevo con lo que ya sabemos. Cuanto más se elabora y se relaciona, mejor se recuerda.
@@ -35,19 +44,24 @@ El caso de H. M. (capítulo 5) fue clave: sin hipocampos no podía formar recuer
 
 Elizabeth Loftus mostró desde los años setenta que la forma de preguntar cambia lo que recordamos: tras ver un accidente, quienes oyeron «¿a qué velocidad iban los coches cuando **se estrellaron**?» recordaban más velocidad, y algunos cristales rotos que no existían, que quienes oyeron «cuando **se tocaron**». También es posible implantar recuerdos falsos de episodios de la infancia que nunca ocurrieron. Esto tiene consecuencias en los juicios: la seguridad de un testigo no garantiza que su recuerdo sea exacto.
 
+## Recuerdos que parecen fotografías
+
+Los recuerdos de momentos muy emocionantes, como dónde estábamos al conocer una noticia impactante, parecen grabados con todo detalle. Se llaman **recuerdos de destello**. El día después de los atentados del 11 de septiembre de 2001, Jennifer Talarico y David Rubin pidieron a 54 estudiantes que describieran cómo se habían enterado y también un acontecimiento cotidiano de los días anteriores, y volvieron a preguntarles semanas o meses después. Ambos tipos de recuerdo cambiaron y se deterioraron por igual; lo único que no disminuyó en los recuerdos del 11-S fue la **seguridad** de los participantes en que eran exactos. La emoción no hace los recuerdos más fieles, sino más vívidos y convincentes.
+
+## Testigos que se equivocan con total seguridad
+
+Las consecuencias de una memoria reconstructiva son muy serias en los juicios. En Estados Unidos, el Innocence Project analizó las primeras 375 personas condenadas injustamente y exculpadas después gracias a pruebas de ADN: en el **69 %** de los casos había habido una identificación errónea por parte de testigos, a menudo víctimas sinceras y seguras de lo que decían. Las ruedas de reconocimiento mal hechas, las preguntas sugerentes y el tiempo transcurrido favorecen los errores. Por eso muchos países han cambiado los procedimientos: que quien dirige la rueda no sepa quién es el sospechoso, avisar al testigo de que el culpable puede no estar y registrar su grado de seguridad en el primer momento.
+
+## ¿Nos hace Internet olvidar?
+
+En 2011, un estudio publicado en *Science* (Sparrow y cols.) describió el «efecto Google»: recordaríamos peor la información que sabemos que podremos buscar, y mejor dónde encontrarla. Fue muy citado, pero su experimento más conocido **no se replicó** en un gran proyecto de repetición de estudios publicados en *Science* y *Nature* (Camerer y cols., 2018) ni en otra réplica independiente. Lo que sí parece claro es algo más sencillo: lo que no nos esforzamos en recordar, porque lo delegamos, no se aprende. Y los estudios recientes con inteligencia artificial apuntan en la misma dirección (capítulo 29).
+
 ## El olvido
 
 Hermann Ebbinghaus describió en 1885 la **curva del olvido**: perdemos gran parte de lo aprendido en las primeras horas y días, y después el ritmo se frena. Repasar en el momento adecuado frena el olvido. Olvidar es útil: elimina lo irrelevante, permite generalizar y evita que los recuerdos antiguos interfieran con los nuevos.
 
 ::: {custom-style="Recuadro Practico"}
-**Cómo recordar mejor, según la evidencia** (revisión de Dunlosky y cols., 2013):
-
-- **Ponerse a prueba** (recuperación activa): intentar recordar sin mirar, con tarjetas, preguntas o explicándoselo a otro. Utilidad: **alta**.
-- **Repasar espaciado:** varias sesiones separadas por días, mejor que una sesión larga. Utilidad: **alta**.
-- **Intercalar temas** o tipos de problemas en la misma sesión. Utilidad: moderada.
-- **Explicarse el porqué** de lo que se aprende. Utilidad: moderada.
-- **Releer y subrayar** dan sensación de dominio, pero aportan poco. Utilidad: **baja**.
-- **Dormir bien** después de estudiar.
+**Cómo recordar mejor.** Ponerse a prueba sin mirar, repartir los repasos en el tiempo y dormir bien son, con diferencia, las estrategias más eficaces; releer y subrayar ayudan mucho menos. Los capítulos 27 a 30 lo explican con detalle, con los datos de cada técnica.
 :::
 
 ## Cuando la memoria falla

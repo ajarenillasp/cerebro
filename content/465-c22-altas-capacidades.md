@@ -78,7 +78,7 @@ La respuesta educativa combina tres herramientas, y la mejor mezcla depende de c
 
 - **Enriquecimiento:** profundizar y ampliar los contenidos del curso, con proyectos, problemas abiertos, investigación o programas extraescolares. Es la medida más habitual.
 - **Agrupamiento por capacidad** en algunas materias o actividades, para trabajar con compañeros de nivel parecido.
-- **Aceleración o flexibilización:** adelantar un curso o una materia. En España la regula el Real Decreto 943/2003, que permite anticipar el inicio de una etapa o reducir su duración. Los metaanálisis muestran beneficios académicos claros y **no encuentran daños sociales o emocionales** en promedio (Steenbergen-Hu y cols., 2016). Funciona mejor si el alumno lo desea y la decisión se prepara con la familia y el profesorado. Evidencia: **B**.
+- **Aceleración o flexibilización:** adelantar un curso o una materia. En España la regula el Real Decreto 943/2003, que permite anticipar el inicio de una etapa o reducir su duración. Los metaanálisis muestran beneficios académicos claros (Steenbergen-Hu y cols., 2016) y, en lo social y emocional, efectos ligeramente positivos o nulos, no daños (Steenbergen-Hu y Moon, 2011). Un seguimiento del estudio SMPY hasta los 50 años tampoco encontró efectos negativos a largo plazo sobre el bienestar psicológico de quienes habían sido acelerados (Bernstein y cols., 2021). Funciona mejor si el alumno lo desea y la decisión se prepara con la familia y el profesorado. Evidencia: **B**.
 
 ::: {custom-style="Recuadro Practico"}
 **Para familias:**

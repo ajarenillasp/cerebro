@@ -14,7 +14,7 @@ Los «neuromitos» son ideas falsas sobre el cerebro que se repiten en libros, c
 | La dopamina es la molécula del placer | **Simplificación** | Señala el error de predicción y la motivación | 3, 14 |
 | Cada persona tiene un estilo de aprendizaje visual, auditivo o kinestésico | **CHISME** | Enseñar según el «estilo» no mejora el aprendizaje | 26 |
 | Escuchar a Mozart hace más inteligentes a los bebés | **CHISME** | El efecto original fue breve y no se replicó | 25 |
-| Los juegos de entrenamiento cerebral te hacen más inteligente | **CHISME** | Mejoras en el propio juego, poca transferencia | 4, 20 |
+| Los juegos de entrenamiento cerebral te hacen más inteligente | **CHISME** | Mejoras en el propio juego, poca transferencia | 20, 44 |
 | La multitarea es eficiente | **CHISME** | Alternamos con un coste en tiempo y errores | 16 |
 | Tenemos menos capacidad de atención que un pez de colores | **CHISME** | La cifra no procede de ningún estudio | 16 |
 | La fuerza de voluntad es un depósito que se agota | **Dudoso** | El efecto de «agotamiento» no se replicó | 14 |
