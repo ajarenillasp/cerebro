@@ -18,6 +18,12 @@ Todo ocurre en menos de un milisegundo. Existen también **sinapsis eléctricas*
 **En profundidad: una sinapsis por dentro.** La hendidura sináptica mide entre 20 y 40 nanómetros, unas dos mil veces menos que el grosor de un cabello. El neurotransmisor viaja empaquetado en **vesículas** que contienen miles de moléculas cada una: Bernard Katz demostró que se libera en «paquetes» de tamaño fijo, los cuantos, y recibió el Nobel en 1970. Cuando llega el potencial de acción, se abren canales de calcio; el calcio que entra activa un sensor (la sinaptotagmina) y un conjunto de proteínas, las **SNARE**, que funcionan como una cremallera y fusionan la vesícula con la membrana. Todo ocurre en menos de un milisegundo. La liberación es **probabilística**: en muchas sinapsis de la corteza, un impulso solo libera neurotransmisor en una fracción de las ocasiones, y esa probabilidad cambia con el aprendizaje. La toxina botulínica actúa cortando las proteínas SNARE: por eso bloquea la liberación de acetilcolina en el músculo y lo paraliza, un efecto que se aprovecha en medicina en dosis mínimas, también para prevenir la migraña crónica.
 :::
 
+## Cómo se descubrió la comunicación química
+
+Durante décadas se discutió si las neuronas se comunicaban con electricidad o con sustancias químicas. En 1921, Otto Loewi lo resolvió con un experimento que, según contó, se le ocurrió en sueños: estimuló el nervio vago de un corazón de rana aislado, lo que frenaba su latido, recogió el líquido que lo bañaba y lo pasó a un segundo corazón. Este también se frenó. El nervio había liberado una sustancia, que después se identificó como **acetilcolina**, el primer neurotransmisor conocido. Loewi y Henry Dale recibieron el Nobel en 1936.
+
+**También hay sinapsis eléctricas.** En algunos lugares, dos neuronas están unidas por canales que dejan pasar la corriente directamente de una a otra (uniones en hendidura). Son más rápidas, pero menos flexibles, y sirven para sincronizar grupos de neuronas, por ejemplo en ciertos ritmos cerebrales. En el cerebro humano predominan con mucho las sinapsis químicas.
+
 ## Dos tipos de receptores
 
 - **Ionotrópicos:** son canales que se abren al unirse el neurotransmisor. Efecto rápido, en milisegundos.

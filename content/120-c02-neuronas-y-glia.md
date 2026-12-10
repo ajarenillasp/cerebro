@@ -54,6 +54,16 @@ La mielinización continúa durante la infancia y la adolescencia, y en algunas 
 **«Hay diez células gliales por cada neurona.» Chisme.** La cifra se repitió durante décadas en libros de texto. Los recuentos modernos, con un método que disuelve el tejido y cuenta los núcleos (Herculano-Houzel y cols.), dan una proporción global cercana a **una a una**, con grandes diferencias entre regiones.
 :::
 
+## La microglía y la poda de conexiones
+
+Durante el desarrollo, el cerebro fabrica muchas más sinapsis de las que necesitará, y después elimina las que se usan poco. La microglía participa activamente en esa **poda**: unas proteínas del sistema inmunitario, las del complemento, «marcan» las sinapsis débiles y la microglía las engulle, como haría con un microbio.
+
+Este mecanismo ha dado una de las pistas más interesantes sobre la esquizofrenia. En 2016, un estudio genético con casi 29.000 personas con esquizofrenia y 36.000 controles (Sekar y cols., *Nature*) mostró que la señal genética más fuerte asociada al trastorno procede de variantes del gen **C4**, que codifica una proteína del complemento: cuanto más se expresa una de sus formas, mayor es el riesgo. En ratones, C4 interviene en la poda de sinapsis. Una hipótesis es que una poda excesiva durante la adolescencia, cuando suele empezar la esquizofrenia, contribuya a la pérdida de sinapsis observada en el trastorno. Es una pieza de un rompecabezas en el que intervienen cientos de genes y factores ambientales.
+
+## Los astrocitos, más que un sostén
+
+Un astrocito puede envolver con sus prolongaciones cientos de miles de sinapsis. Retira el neurotransmisor sobrante (sobre todo glutamato, que en exceso es tóxico), regula el potasio que liberan las neuronas al disparar, adapta el flujo de sangre a la actividad de cada zona y aporta energía a las neuronas en forma de lactato. Algunos investigadores hablan de **sinapsis tripartita** (dos neuronas y un astrocito) para subrayar que la glía participa en la comunicación. Cuánto influyen los astrocitos en el procesamiento de la información, y no solo en el mantenimiento, es un tema de investigación muy activo.
+
 ## ¿Se forman neuronas nuevas en el adulto?
 
 Durante gran parte del siglo XX se creyó que nacemos con todas las neuronas que tendremos. En los años noventa se demostró la formación de neuronas nuevas (**neurogénesis**) en el hipocampo de animales adultos, y en 1998 se publicaron datos en humanos. En 2018 dos estudios llegaron a conclusiones opuestas: uno no encontró neuronas nuevas en el hipocampo adulto y otro sí, y en 2019 un grupo español (Moreno-Jiménez y cols.) describió miles de neuronas jóvenes en personas de hasta 87 años, menos en la enfermedad de Alzheimer. El debate sigue abierto y depende mucho de cómo se procesan las muestras. Lo que sí está claro es que, aunque se formen, son pocas: la gran mayoría de nuestras neuronas nos acompañan toda la vida. Evidencia: **C**.

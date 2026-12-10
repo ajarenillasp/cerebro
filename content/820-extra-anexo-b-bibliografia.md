@@ -183,3 +183,11 @@
 177. Lindenfors P, Wartel A, Lind J. 'Dunbar's number' deconstructed. *Biol Lett* 2021;17:20210158.
 178. Steenbergen-Hu S, Moon SM. The effects of acceleration on high-ability learners: a meta-analysis. *Gifted Child Q* 2011;55:39-53.
 179. Bernstein BO, Lubinski D, Benbow CP. Academic acceleration in gifted youth and fruitless concerns regarding psychological well-being: a 35-year longitudinal study. *J Educ Psychol* 2021;113:830-845.
+180. Herculano-Houzel S. The remarkable, yet not extraordinary, human brain as a scaled-up primate brain and its associated cost. *PNAS* 2012;109(Suppl 1):10661-10668.
+181. Siletti K, et al. Transcriptomic diversity of cell types across the adult human brain. *Science* 2023;382:eadd7046.
+182. Gazzaniga MS. Forty-five years of split-brain research and still going strong. *Nat Rev Neurosci* 2005;6:653-659.
+183. Joel D, et al. Sex beyond the genitalia: the human brain mosaic. *PNAS* 2015;112:15468-15473.
+184. Chekroud AM, Ward EJ, Rosenberg MD, Holmes AJ. Patterns in the human brain mosaic discriminate males from females. *PNAS* 2016;113:E1968.
+185. Sekar A, et al. Schizophrenia risk from complex variation of complement component 4. *Nature* 2016;530:177-183.
+186. MICrONS Consortium. Functional connectomics spanning multiple areas of mouse visual cortex. *Nature* 2025;640:435-447.
+187. Finn ES, et al. Functional connectome fingerprinting: identifying individuals using patterns of brain connectivity. *Nat Neurosci* 2015;18:1664-1671.

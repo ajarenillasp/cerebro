@@ -2,6 +2,10 @@
 
 # Anexo C. Historial de cambios {.unnumbered}
 
+## 10 de diciembre de 2026, Parte I revisada {.unnumbered}
+
+- Revisión y ampliación de la Parte I (El órgano y sus piezas): el cerebro humano como cerebro de primate a gran escala y el atlas celular de 2023; los experimentos con el cerebro dividido; el debate sobre las diferencias entre cerebros de hombres y mujeres; la poda de sinapsis por la microglía y su relación con la esquizofrenia; los astrocitos; el descubrimiento de la transmisión química y las sinapsis eléctricas; los datos del proyecto MICrONS; la «huella» individual del conectoma; y la resonancia de 11,7 teslas.
+
 ## 10 de diciembre de 2026, Parte IV revisada {.unnumbered}
 
 - Revisión y ampliación de la Parte IV (Pensar). Atención y consciencia: cómo actúa la atención sobre las neuronas, la ceguera por falta de atención, el móvil al volante, la privación crónica de sueño y la detección de consciencia encubierta en pacientes sin respuesta (estudio de 2024). Memoria: neuronas de lugar y de cuadrícula, el hipocampo como índice, los recuerdos de destello, los errores de los testigos y el «efecto Google», que no se ha replicado. Lenguaje: la red cerebral del lenguaje, la relación entre lenguaje y pensamiento y la importancia de las conversaciones con los niños. Razonar y decidir: el test del bate y la pelota, la aversión a la pérdida según el metaanálisis de 2024, el debate sobre los «empujones» y cuándo fiarse de la intuición. Funciones ejecutivas: cómo se miden, el estudio de Dunedin y la revisión de la prueba de la golosina. Inteligencia: cómo se mide el CI, su relación con la mortalidad y con el tamaño del cerebro. Cerebro social: el número de Dunbar, el metaanálisis sobre relaciones y mortalidad, el informe de la OMS sobre la soledad (2025) y los datos de prevalencia del autismo.

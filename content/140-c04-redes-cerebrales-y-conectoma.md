@@ -28,7 +28,7 @@ Los grandes hitos de la microescala:
 - **1986:** el gusano *Caenorhabditis elegans*, con 302 neuronas, fue el primer animal con conectoma completo. Su reconstrucción a mano llevó más de una década.
 - **2024:** el consorcio FlyWire publicó el conectoma del cerebro completo de una mosca de la fruta adulta: unas **140.000 neuronas** y decenas de millones de sinapsis.
 - **2024:** un equipo de Harvard y Google reconstruyó **un milímetro cúbico de corteza humana**, procedente de una cirugía de epilepsia: unas 57.000 células y unos 150 millones de sinapsis, que ocuparon 1,4 petabytes de datos.
-- **2025:** el proyecto MICrONS reconstruyó un milímetro cúbico de corteza visual de ratón, combinando la estructura con la actividad registrada mientras el animal veía imágenes.
+- **2025:** el proyecto MICrONS reconstruyó un milímetro cúbico de corteza visual de ratón, con más de 200.000 células, unos 4 kilómetros de axones y más de 500 millones de sinapsis, y lo combinó con la actividad de decenas de miles de esas neuronas registrada mientras el animal veía películas. Uno de sus hallazgos: las neuronas inhibidoras no frenan al azar, sino que eligen con gran precisión a qué neuronas excitadoras se conectan.
 
 Un conectoma humano completo a escala de sinapsis queda todavía muy lejos: un cerebro humano tiene más de un millón de veces el volumen reconstruido en 2024.
 
@@ -54,6 +54,10 @@ El cerebro está organizado como una red de **«mundo pequeño»**: la mayoría 
 **En profundidad: el club de los ricos.** Al analizar el conectoma con la teoría de grafos, Martijn van den Heuvel y Olaf Sporns observaron en 2011 que los nodos centrales del cerebro no solo tienen muchas conexiones: además están **densamente conectados entre sí**, formando un «club de los ricos». Lo integran regiones como el precúneo, partes de la corteza frontal y parietal superior, el hipocampo, el tálamo y el putamen. Por ese núcleo pasa una gran parte de las rutas más cortas entre regiones, lo que permite integrar información de todo el cerebro. Tiene un precio: son las conexiones más largas y caras de mantener. Las placas de amiloide del alzhéimer se acumulan precisamente en los nodos de la red por defecto, quizá por su actividad constante durante toda la vida.
 :::
 
+
+## Cada conectoma es único
+
+Los mapas de conectividad funcional (qué regiones se activan a la vez) son tan individuales como una huella dactilar. En 2015, Emily Finn y sus colegas de Yale analizaron a 126 personas del Proyecto Conectoma Humano y comprobaron que el patrón de conectividad obtenido en una sesión permitía identificar a cada persona en otra sesión distinta con un acierto en torno al 94 %, y hasta del 99 % usando solo la red frontoparietal. Esos mismos patrones predecían en parte la inteligencia fluida. Los autores advirtieron que estas técnicas no sirven todavía para hacer predicciones fiables sobre personas concretas en la práctica.
 
 ## Ritmos: cómo se sincronizan las redes
 

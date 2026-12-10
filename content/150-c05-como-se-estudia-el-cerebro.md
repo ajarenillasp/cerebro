@@ -29,6 +29,7 @@ Hans Berger registró el primer EEG humano en 1924. En 2005, registrando neurona
 - **Tomografía computarizada (TC o escáner):** rayos X; rápida y disponible en todas las urgencias. Ideal para ver una hemorragia o una fractura.
 - **Resonancia magnética (RM):** sin radiación; muestra la anatomía con gran detalle. Imprescindible para la esclerosis múltiple, los tumores o los ictus pequeños.
 - **Resonancia magnética funcional (RMf):** mide cambios en la oxigenación de la sangre (señal BOLD, descrita por Seiji Ogawa en 1990). Cuando una zona trabaja más, recibe más sangre oxigenada con unos segundos de retraso. Es la técnica de las imágenes del cerebro «que se ilumina».
+- **Resonancia de campo ultraalto:** los hospitales usan imanes de 1,5 o 3 teslas; algunos centros de investigación, de 7 teslas. En 2024, el escáner Iseult de 11,7 teslas, en el centro NeuroSpin de Francia, obtuvo las primeras imágenes de cerebros humanos vivos a esa intensidad, con un detalle que permite ver vasos y capas de la corteza invisibles con los equipos habituales.
 - **Tomografía por emisión de positrones (PET):** usa marcadores radiactivos para medir el consumo de glucosa, el flujo sanguíneo o la presencia de proteínas como el amiloide de la enfermedad de Alzheimer.
 
 ::: {custom-style="Recuadro Ciencia"}
