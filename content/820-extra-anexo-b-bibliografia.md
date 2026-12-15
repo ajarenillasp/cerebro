@@ -215,3 +215,7 @@
 209. Stovner LJ, Hagen K, Linde M, Steiner TJ. The global prevalence of headache: an update, with analysis of the influences of methodological factors on prevalence estimates. *J Headache Pain* 2022;23:34.
 210. Stovner LJ, Steiner TJ, et al. The global prevalence of headache disorders of public-health importance: a meta-analysis of population-based individual participant data from 41,614 adults from 17 countries. *J Headache Pain* 2025;26:204.
 211. Ding D, et al. Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis. *Lancet Public Health* 2025;10:e668-e681.
+212. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR)*. Washington: APA, 2022.
+213. Organización Mundial de la Salud. Clasificación Internacional de Enfermedades, 11.ª revisión (CIE-11). Ginebra: OMS, 2022. icd.who.int.
+214. Regier DA, Narrow WE, Clarke DE, et al. DSM-5 field trials in the United States and Canada, Part II: test-retest reliability of selected categorical diagnoses. *Am J Psychiatry* 2013;170:59-70.
+215. Kotov R, Krueger RF, Watson D, et al. The Hierarchical Taxonomy of Psychopathology (HiTOP): a dimensional alternative to traditional nosologies. *J Abnorm Psychol* 2017;126:454-477.

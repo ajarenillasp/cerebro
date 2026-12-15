@@ -2,6 +2,10 @@
 
 # Anexo C. Historial de cambios {.unnumbered}
 
+## 15 de diciembre de 2026 {.unnumbered}
+
+- Capítulo 40: nuevo apartado «Cómo se diagnostican: el DSM y la CIE», con las novedades del DSM-5-TR (2022) y la CIE-11, las grandes familias de trastornos y dónde se tratan en el libro, la fiabilidad de los diagnósticos y las alternativas dimensionales (RDoC y HiTOP).
+
 ## 10 de diciembre de 2026, Parte VII revisada; revisión completa terminada {.unnumbered}
 
 - Revisión de la Parte VII y el epílogo (Cuidar y aprovechar el cerebro): el ejercicio como tratamiento de la depresión (metaanálisis en red de 218 ensayos, 2024) y los 7.000 pasos diarios (metaanálisis de 57 estudios, 2025). Con esto termina la revisión completa del libro, parte por parte.
