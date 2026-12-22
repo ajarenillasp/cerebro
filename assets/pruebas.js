@@ -17,7 +17,7 @@
   var AREAS = [
     ['Atención e impulsividad', 0, 10, 'Compatible con un <strong>TDAH</strong>, pero también con dormir mal, ansiedad o exceso de tareas.', L('pruebas/tdah', 'Haz la prueba ASRS'), 'capitulo/43', 1],
     ['Relación social, rutinas e intereses', 4, 14, 'Puede apuntar a <strong>rasgos autistas</strong>, o a timidez o ansiedad social.', L('pruebas/autismo', 'Haz la prueba AQ-10'), 'capitulo/44', 1],
-    ['Sensibilidad', 2, 12, 'Encaja con la <strong>alta sensibilidad</strong>, que es un rasgo y no un trastorno. Si la molestia aparece con el dolor de cabeza, piensa en la migraña.', '', 'capitulo/42', 0],
+    ['Sensibilidad', 2, 12, 'Encaja con la <strong>alta sensibilidad</strong>, que es un rasgo y no un trastorno. Si la molestia aparece con el dolor de cabeza, piensa en la migraña.', L('pruebas/sensibilidad', 'Haz la prueba HSCS-A'), 'capitulo/42', 0],
     ['Ansiedad', 1, 11, 'Compatible con un problema de <strong>ansiedad</strong>.', L('pruebas/ansiedad', 'Haz la prueba GAD-7'), 'capitulo/40', 0],
     ['Estado de ánimo', 3, 13, 'Compatible con una <strong>depresión</strong> o con una mala racha.', L('pruebas/animo', 'Haz la prueba PHQ-9'), 'capitulo/40', 0],
     ['Obsesiones y rituales', 6, 16, 'Conviene valorar un <strong>trastorno obsesivo-compulsivo</strong> si te ocupa cerca de una hora al día o te angustia.', '', 'capitulo/45', 0],
@@ -67,6 +67,22 @@
       var ac = nums(f.dataset.acuerdo); p = v.filter(function (z, i) { return ac.indexOf(i + 1) >= 0 ? z <= 1 : z >= 2; }).length;
       return p >= 6 ? cab(p, 10, 6, 'Por encima del punto de corte: conviene plantearse una evaluación') + '<p>Tienes bastantes rasgos que son frecuentes en el autismo. No es un diagnóstico: la ansiedad también puede subir la puntuación. Importa si te pasa <strong>desde la infancia</strong> y si te supone dificultades o un gran esfuerzo.</p>'
         : cab(p, 10, 6, 'Por debajo del punto de corte') + '<p>Tienes pocos de los rasgos que mide este cuestionario. <strong>No descarta el autismo</strong>, sobre todo si llevas toda la vida esforzándote por encajar. En ese caso, consulta igualmente.</p>';
+    }
+    if (tipo === 'sensibilidad') {
+      // Media de 1 a 7. Percentiles 25 y 75 de la muestra española (Costa-López y cols., 2026, tabla 1).
+      var m = function (ns) { return sum(ns.map(function (n) { return v[n - 1] + 1; })) / ns.length; };
+      var es = function (n) { return n.toFixed(1).replace('.', ','); };
+      var zona = function (n, a, b) { return n > b ? 'más que la mayoría' : n < a ? 'menos que la mayoría' : 'como la mayoría'; };
+      var t = m([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
+      t = Math.round(t * 10) / 10;
+      var q = t > 6.1 ? ['Sensibilidad alta', 'Puntúas por encima de tres de cada cuatro participantes del estudio español. Encaja con lo que se llama <strong>persona altamente sensible</strong>.']
+        : t < 4.8 ? ['Sensibilidad baja', 'Puntúas por debajo de tres de cada cuatro participantes. Los estímulos te afectan menos que a la mayoría.']
+        : ['Sensibilidad media', 'Estás en la zona central, donde queda la mitad de los participantes.'];
+      var sub = [['Agobio con las prisas y las demandas', [4, 6, 8, 9, 12], 4.2, 5.8], ['Molestia con ruido y violencia', [2, 7, 11], 4.3, 6.7], ['Disfrute de lo sutil y lo bello', [1, 3, 5, 10], 5.5, 6.5]];
+      return '<p class="pr-num"><strong>' + es(t) + '</strong> de 7</p>' + bar(t, 7) + '<h2>' + q[0] + '</h2><p>' + q[1] + '</p><h3>Por aspectos</h3><ul class="pr-areas">'
+        + sub.map(function (d) { var n = Math.round(m(d[1]) * 10) / 10; return '<li><strong>' + d[0] + ': ' + es(n) + '</strong>' + bar(n, 7) + '<span>' + zona(n, d[2], d[3]).replace(/^./, function (c) { return c.toUpperCase(); }) + '.</span></li>'; }).join('')
+        + '</ul><p><strong>No es un trastorno ni un diagnóstico.</strong> Si el ruido, el cansancio o las emociones te hacen sufrir o te limitan, consulta: puede haber ansiedad, migraña, TDAH o autismo, solos o junto a la sensibilidad. ' + L('pruebas/general', 'El test general') + ' ayuda a orientarse.</p>'
+        + '<p class="muted small">Tramos calculados por la guía con los percentiles 25 (4,8) y 75 (6,1) del estudio. La muestra era pequeña y no representativa: 372 personas, el 76 % mujeres.</p>';
     }
     p = sum(v);
     if (tipo === 'ansiedad') {

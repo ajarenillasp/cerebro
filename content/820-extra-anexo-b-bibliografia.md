@@ -241,3 +241,4 @@
 235. Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. *J Gen Intern Med* 2001;16:606-613.
 236. Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. *Arch Intern Med* 2006;166:1092-1097.
 237. García-Campayo J, et al. Cultural adaptation into Spanish of the generalized anxiety disorder-7 (GAD-7) scale as a screening tool. *Health Qual Life Outcomes* 2010;8:8.
+238. Costa-López B, Ruiz-Robledillo N, Albaladejo-Blázquez N, Baryła-Matejczuk M, Ferrer-Cascales R, Pluess M. Psychometric properties of the Spanish adaptation of the Highly Sensitive Child Scale for use with adults. *Curr Issues Pers Psychol* 2026;14(1):55. doi:10.5114/cipp/213517.

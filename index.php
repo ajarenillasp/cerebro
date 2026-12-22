@@ -97,7 +97,7 @@ function page_home(): void {
     <section class="sister" style="border-left-color:#2F7F86">
       <span class="vx-ico" style="--pc:#2F7F86"><?= icon('compass', 30) ?></span>
       <div><h2>¿Es normal o conviene consultarlo?</h2>
-      <p>Un test general y cuestionarios de cribado sobre TDAH, autismo, ansiedad y estado de ánimo, con sus límites bien explicados. Orientan, no diagnostican, y tus respuestas no salen de tu dispositivo.</p>
+      <p>Un test general y cuestionarios sobre TDAH, autismo, alta sensibilidad, ansiedad y estado de ánimo, con sus límites bien explicados. Orientan, no diagnostican, y tus respuestas no salen de tu dispositivo.</p>
       <a class="btn" href="<?= h(url('pruebas')) ?>"><?= icon('list', 18) ?> Ver las pruebas</a></div>
     </section>
 

@@ -52,9 +52,13 @@ Los rasgos pueden sumarse: una persona puede ser muy sensible y tener además TD
 
 ## Las pruebas que existen
 
-La herramienta más usada es la **Escala de Personas Altamente Sensibles** (HSPS) de Aron y Aron (1997), de 27 preguntas, y su versión corta de 12. En investigación se responden de 1 a 7. Los puntos de corte publicados son preliminares.
+**La HSCS-A** es la que puedes [hacer aquí](/pruebas/sensibilidad): doce frases que se puntúan de 1 a 7. Se validó con **372 adultos de España** (Costa-López y cols., 2026) y su resultado se parece mucho al de la escala clásica (correlación de 0,83). Mide tres aspectos: el agobio con las prisas y las demandas, la molestia con estímulos intensos y el disfrute de lo sutil y lo bello.
 
-La escala tiene derechos de autor, por lo que no la reproducimos. Puede hacerse en la web de su autora, [hsperson.com](https://hsperson.com). El [test general de orientación](/pruebas/general) de esta guía incluye dos preguntas propias sobre sensibilidad, junto a otras áreas, para ver el conjunto.
+**La escala clásica,** la HSPS de Aron y Aron (1997), tiene 27 preguntas y una versión corta de 12. Puede hacerse en la web de su autora, [hsperson.com](https://hsperson.com).
+
+::: {custom-style="Recuadro Alerta"}
+**Cómo leer el resultado.** No hay una frontera que separe a las personas sensibles de las demás. La prueba solo te compara con los participantes del estudio, que eran pocos y en su mayoría mujeres (76 %). Una puntuación alta describe una forma de ser; no explica por sí sola un malestar.
+:::
 
 ## Vivir bien siendo muy sensible
 

@@ -811,3 +811,7 @@ label.btn{cursor:pointer}
 .pr-crisis .ico{margin-top:6px}
 @media (max-width:600px){.pr-ops{flex-direction:column}.pr-ops label{flex:none}}
 @media print{#prueba{display:none}.pr-bar i{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+.siete .pr-ops{flex-direction:row;flex-wrap:nowrap;gap:6px}
+.siete .pr-ops label{flex:1 1 0;min-width:0}
+.siete .pr-ops span{padding:8px 0}

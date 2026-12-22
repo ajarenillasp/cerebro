@@ -78,6 +78,28 @@ const PRUEBAS = [
         ],
         'cita' => 'AQ-10 (adultos). Autism Research Centre, Universidad de Cambridge. Allison C, Auyeung B, Baron-Cohen S. J Am Acad Child Adolesc Psychiatry 2012;51:202-212. Se reproduce sin cambios la versión en español que distribuye el centro, para uso educativo sin ánimo de lucro.',
     ],
+    'sensibilidad' => [
+        'titulo' => 'Alta sensibilidad (PAS)', 'icono' => 'leaf', 'color' => '#3C8D5A', 'min' => 2, 'caps' => [42],
+        'desc' => 'La escala HSCS-A, de doce preguntas, validada con adultos de España. Mide un rasgo de la personalidad, no un trastorno.',
+        'tipo' => 'Publicado y validado en España (372 personas). No tiene un punto de corte: compara tu puntuación con la de los participantes.',
+        'intro' => 'Marca de 1 a 7 hasta qué punto es cierta cada frase en tu caso: 1 es «nada cierta» y 7, «totalmente cierta».',
+        'op' => ['1', '2', '3', '4', '5', '6', '7'],
+        'items' => [
+            'Se da cuenta cuando ha habido pequeños cambios en su entorno.',
+            'Los ruidos fuertes le hacen sentir incómodo/a.',
+            'Le encantan los olores agradables.',
+            'Se pone nervioso/a cuando tiene muchas cosas que hacer en poco tiempo.',
+            'Hay música que puede hacerle sentir muy feliz.',
+            'Le molesta cuando la gente intenta que haga demasiadas cosas a la vez.',
+            'No le gusta ver programas de televisión en los que hay mucha violencia.',
+            'Le resulta desagradable tener que hacer muchas cosas a la vez.',
+            'No le gusta que haya cambios en su vida.',
+            'Le encantan los sabores agradables.',
+            'No le gustan los ruidos fuertes.',
+            'Cuando alguien le observa, se pone nervioso/a y hace las cosas peor.',
+        ],
+        'cita' => 'Highly Sensitive Child Scale for use with adults (HSCS-A), versión española. Costa-López B, Ruiz-Robledillo N, Albaladejo-Blázquez N, Baryła-Matejczuk M, Ferrer-Cascales R, Pluess M. Current Issues in Personality Psychology 2026;14(1):55. doi:10.5114/cipp/213517. Ítems reproducidos sin cambios con licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 (CC BY-NC-SA 4.0).',
+    ],
     'ansiedad' => [
         'titulo' => 'Ansiedad (GAD-7)', 'icono' => 'waves', 'color' => '#3E6FA8', 'min' => 1, 'caps' => [40, 15],
         'desc' => 'Mide la ansiedad de las dos últimas semanas con siete preguntas. Es el que más se usa en atención primaria.',
@@ -124,11 +146,11 @@ function pr_crisis(): string {
 }
 
 function page_pruebas_index(): void {
-    layout_start('Pruebas de orientación', 'Test general de orientación y cuestionarios de cribado de TDAH, autismo, ansiedad y depresión, con sus límites explicados.');
+    layout_start('Pruebas de orientación', 'Test general de orientación y cuestionarios de TDAH, autismo, alta sensibilidad, ansiedad y depresión, con sus límites explicados.');
     echo '<div class="page wide"><h1>Pruebas de orientación</h1><p class="lead">¿Es una forma de ser o algo que conviene consultar? Empieza por el test general: te dirá qué áreas destacan y qué prueba hacer después.</p>' . pr_aviso() . '<div class="vx-grid">';
     foreach (PRUEBAS as $slug => $p)
         echo '<a class="vx-card' . ($slug === 'general' ? ' pr-first' : '') . '" href="' . h(url('pruebas/' . $slug)) . '" style="--pc:' . $p['color'] . '"><span class="vx-ico">' . icon($p['icono'], 28) . '</span><strong>' . h($p['titulo']) . '</strong><span>' . h($p['desc']) . ' ' . $p['min'] . ' min.</span></a>';
-    echo '</div><h2 class="vx-h2">¿Y la alta sensibilidad?</h2><p>No es un trastorno, sino un rasgo de la personalidad, así que no hay nada que diagnosticar. El test general incluye esta área, y el <a href="' . h(url('capitulo/42')) . '">capítulo 42</a> explica cómo distinguirla del autismo, el TDAH, la ansiedad o la migraña.</p>';
+    echo '</div><h2 class="vx-h2">La alta sensibilidad no es un trastorno</h2><p>Es un rasgo de la personalidad: la prueba dice cuánto de sensible eres en comparación con otras personas, no si te pasa algo. El <a href="' . h(url('capitulo/42')) . '">capítulo 42</a> explica cómo distinguirla del autismo, el TDAH, la ansiedad o la migraña.</p>';
     echo '<h2 class="vx-h2">¿Y los niños?</h2><p>Estas pruebas son para adultos. En los niños cuentan lo que observan la familia y el colegio y la comparación con otros de su edad: mira las señales en los capítulos <a href="' . h(url('capitulo/43')) . '">43 (TDAH)</a> y <a href="' . h(url('capitulo/44')) . '">44 (autismo)</a>, y consulta con el pediatra.</p>' . pr_crisis() . '</div>';
     layout_end();
 }
@@ -147,7 +169,7 @@ function page_prueba(string $slug): void {
     echo '<div class="page" style="--pc:' . $p['color'] . '"><nav class="crumbs">' . icon('list', 18) . '<a href="' . h(url('pruebas')) . '">Pruebas de orientación</a></nav><h1>' . h($p['titulo']) . '</h1>';
     echo '<p class="lead">' . h($p['desc']) . '</p><p class="pr-tipo"><strong>Qué tipo de prueba es:</strong> ' . h($p['tipo']) . '</p>' . pr_aviso();
     echo '<noscript><p><strong>Esta prueba necesita JavaScript</strong> para calcular el resultado en tu dispositivo.</p></noscript>';
-    echo '<form id="prueba" data-prueba="' . $slug . '" data-base="' . h(url('')) . '" data-acuerdo="' . implode(',', $p['acuerdo'] ?? []) . '" data-sombra="' . implode(',', $p['sombra'] ?? []) . '" autocomplete="off" novalidate><p class="pr-intro">' . h($p['intro']) . '</p>';
+    echo '<form id="prueba" data-prueba="' . $slug . '" data-base="' . h(url('')) . '" data-acuerdo="' . implode(',', $p['acuerdo'] ?? []) . '" data-sombra="' . implode(',', $p['sombra'] ?? []) . '"' . (count($p['op']) === 7 ? ' class="siete"' : '') . ' autocomplete="off" novalidate><p class="pr-intro">' . h($p['intro']) . '</p>';
     foreach ($p['items'] as $i => $t) pr_pregunta('q' . $i, $i + 1, $t, $p['op'], $p['sombra'][$i] ?? null);
     foreach ($p['extra'] ?? [] as $k => [$id, $t, $ops]) pr_pregunta($id, count($p['items']) + $k + 1, $t, $ops);
     if ($slug === 'animo') echo '<div id="pr-riesgo" role="alert" hidden><div class="box box-alerta"><p><strong>Lo que has marcado en la última pregunta es importante.</strong> No tienes que pasar por esto a solas. Llama ahora al <a href="tel:024">024</a>, gratuito y disponible las 24 horas, y díselo a alguien de confianza. Si estás en peligro, llama al <a href="tel:112">112</a>.</p></div></div>';

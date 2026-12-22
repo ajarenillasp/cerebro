@@ -61,6 +61,7 @@ Todas se hacen en tu navegador. **Las respuestas no se envían ni se guardan en 
 | [Test general](/pruebas/general) | Ver qué áreas destacan y qué mirar primero | Propio, orientativo, **no validado** |
 | [ASRS v1.1](/pruebas/tdah) | TDAH en adultos | Validado; muchos falsos positivos |
 | [AQ-10](/pruebas/autismo) | Rasgos autistas, desde los 16 años | Validado; un resultado bajo no lo descarta |
+| [HSCS-A](/pruebas/sensibilidad) | Alta sensibilidad, que es un rasgo y no un trastorno | Validado en España; sin punto de corte |
 | [GAD-7](/pruebas/ansiedad) | Ansiedad en las dos últimas semanas | Validado: sensibilidad 89 %, especificidad 82 % |
 | [PHQ-9](/pruebas/animo) | Depresión en las dos últimas semanas | Validado: sensibilidad 88 %, especificidad 88 % |
 
