@@ -52,7 +52,10 @@ function ap_all(): array {
     $f = ap_dir() . '/aportes.json';
     if (!is_file($f)) return [];
     $h = fopen($f, 'r'); flock($h, LOCK_SH); $raw = stream_get_contents($h); flock($h, LOCK_UN); fclose($h);
-    return $raw ? (json_decode($raw, true) ?: []) : [];
+    $all = $raw ? (json_decode($raw, true) ?: []) : [];
+    // El 22-12-2026 se insertaron cuatro capítulos: las aportaciones anteriores a los capítulos 42-49 pasan a 46-53.
+    foreach ($all as &$a) if (($a['fecha'] ?? '') < '2026-12-22' && preg_match('/^c(4[2-9])$/', (string)($a['page'] ?? ''), $m)) $a['page'] = 'c' . ((int)$m[1] + 4);
+    return $all;
 }
 function ap_published(string $page): array {
     return array_values(array_filter(ap_all(), fn($a) => $a['page'] === $page && $a['estado'] === 'publicada'));

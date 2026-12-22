@@ -6,7 +6,7 @@
 
 ## No hay un 90 % dormido
 
-La idea de que usamos solo el 10 % del cerebro es falsa (capítulo 46). Todas las regiones tienen funciones, todas se activan a lo largo del día y una lesión pequeña en casi cualquier sitio tiene consecuencias. El cerebro funciona cerca de su **límite energético**: consume una quinta parte de la energía del cuerpo, y solo una pequeña fracción de sus neuronas puede estar muy activa a la vez sin agotar ese presupuesto.
+La idea de que usamos solo el 10 % del cerebro es falsa (capítulo 50). Todas las regiones tienen funciones, todas se activan a lo largo del día y una lesión pequeña en casi cualquier sitio tiene consecuencias. El cerebro funciona cerca de su **límite energético**: consume una quinta parte de la energía del cuerpo, y solo una pequeña fracción de sus neuronas puede estar muy activa a la vez sin agotar ese presupuesto.
 
 El potencial del cerebro no está en una parte sin usar, sino en su **plasticidad**: la capacidad de reorganizar sus conexiones con la experiencia (capítulo 26). Lo que podemos aumentar no es el hardware, sino lo que hacemos con él.
 
@@ -84,7 +84,7 @@ Durante el siglo XX, las puntuaciones de CI subieron unos 3 puntos por década e
 1. **Aprender a fondo** algo que te importe: el conocimiento organizado es la mayor ventaja cognitiva.
 2. **Practicar de forma deliberada**, con retos a tu medida y retroalimentación.
 3. **Dormir 7-9 horas:** ninguna sustancia compensa la falta de sueño.
-4. **Hacer ejercicio** aeróbico y de fuerza (capítulo 42).
+4. **Hacer ejercicio** aeróbico y de fuerza (capítulo 46).
 5. **Cuidar la salud general:** tensión arterial, oído, vista, alcohol y tabaco (capítulo 32).
 6. **Proteger la atención:** menos interrupciones y menos multitarea (capítulo 16).
 7. **Rodearte de personas que te estimulen** y aprender con ellas.

@@ -31,7 +31,7 @@ El psicólogo australiano John Sweller construyó a partir de esta idea la **teo
 
 ## Lo que ya sabes decide lo que aprendes
 
-La memoria de trabajo es pequeña, pero la memoria a largo plazo es prácticamente ilimitada, y ambas colaboran. Cuando sabes mucho de un tema, la información nueva no entra como datos sueltos, sino que encaja en **esquemas**: estructuras organizadas de conocimiento. Un esquema ocupa un solo «hueco» de la memoria de trabajo aunque contenga muchísima información. Por eso un médico experto retiene sin esfuerzo una historia clínica que a un estudiante le satura, y un jugador de ajedrez recuerda una posición entera de un vistazo (capítulo 44).
+La memoria de trabajo es pequeña, pero la memoria a largo plazo es prácticamente ilimitada, y ambas colaboran. Cuando sabes mucho de un tema, la información nueva no entra como datos sueltos, sino que encaja en **esquemas**: estructuras organizadas de conocimiento. Un esquema ocupa un solo «hueco» de la memoria de trabajo aunque contenga muchísima información. Por eso un médico experto retiene sin esfuerzo una historia clínica que a un estudiante le satura, y un jugador de ajedrez recuerda una posición entera de un vistazo (capítulo 48).
 
 Dos consecuencias importantes:
 

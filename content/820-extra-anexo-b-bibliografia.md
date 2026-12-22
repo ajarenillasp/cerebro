@@ -219,3 +219,25 @@
 213. Organización Mundial de la Salud. Clasificación Internacional de Enfermedades, 11.ª revisión (CIE-11). Ginebra: OMS, 2022. icd.who.int.
 214. Regier DA, Narrow WE, Clarke DE, et al. DSM-5 field trials in the United States and Canada, Part II: test-retest reliability of selected categorical diagnoses. *Am J Psychiatry* 2013;170:59-70.
 215. Kotov R, Krueger RF, Watson D, et al. The Hierarchical Taxonomy of Psychopathology (HiTOP): a dimensional alternative to traditional nosologies. *J Abnorm Psychol* 2017;126:454-477.
+216. Aron EN, Aron A. Sensory-processing sensitivity and its relation to introversion and emotionality. *J Pers Soc Psychol* 1997;73:345-368.
+217. Lionetti F, Aron A, Aron EN, et al. Dandelions, tulips and orchids: evidence for the existence of low-sensitive, medium-sensitive and high-sensitive individuals. *Transl Psychiatry* 2018;8:24.
+218. Greven CU, Lionetti F, Booth C, et al. Sensory processing sensitivity in the context of environmental sensitivity: a critical review and development of research agenda. *Neurosci Biobehav Rev* 2019;98:287-305.
+219. Assary E, Zavos HMS, Krapohl E, Keers R, Pluess M. Genetic architecture of environmental sensitivity reflects multiple heritable components: a twin study with adolescents. *Mol Psychiatry* 2021;26:4896-4904.
+220. Falkenstein T, et al. The relationship between environmental sensitivity and common mental-health problems in adolescents and adults: a systematic review and meta-analysis. *Clin Psychol Sci* 2025. doi:10.1177/21677026251348428.
+221. Kessler RC, Adler L, Ames M, et al. The World Health Organization Adult ADHD Self-Report Scale (ASRS): a short screening scale for use in the general population. *Psychol Med* 2005;35:245-256.
+222. Chamberlain SR, Cortese S, Grant JE. Screening for adult ADHD using brief rating tools: what can we conclude from a positive screen? Some caveats. *Compr Psychiatry* 2021;106:152224.
+223. Sibley MH, et al. Late-onset ADHD reconsidered with comprehensive repeated assessments between ages 10 and 25. *Am J Psychiatry* 2018;175:140-149.
+224. Bellato A, Hall CL, Groom MJ, et al. Practitioner review: clinical utility of the QbTest for the assessment and diagnosis of attention-deficit/hyperactivity disorder. *J Child Psychol Psychiatry* 2024;65:845-861.
+225. Yeung A, et al. TikTok and attention-deficit/hyperactivity disorder: a cross-sectional study of social media content quality. *Can J Psychiatry* 2022;67:899-906.
+226. Cortese S, et al. Comparative efficacy and tolerability of medications for attention-deficit hyperactivity disorder in children, adolescents, and adults: a systematic review and network meta-analysis. *Lancet Psychiatry* 2018;5:727-738.
+227. Zhang L, et al. ADHD drug treatment and risk of suicidal behaviours, substance misuse, accidental injuries, transport accidents, and criminality: emulation of target trials. *BMJ* 2025;390:e083658.
+228. Allison C, Auyeung B, Baron-Cohen S. Toward brief «red flags» for autism screening: the Short Autism Spectrum Quotient and the Short Quantitative Checklist for Autism in toddlers in 1,000 cases and 3,000 controls. *J Am Acad Child Adolesc Psychiatry* 2012;51:202-212.
+229. Ashwood KL, et al. Predicting the diagnosis of autism in adults using the Autism-Spectrum Quotient (AQ) questionnaire. *Psychol Med* 2016;46:2595-2604.
+230. Waldren LH, et al. The importance of using an optimal cutoff value for the 10-item Autism-Spectrum Quotient (AQ10). *Psychol Assess* 2025;37:180-186.
+231. Loomes R, Hull L, Mandy WPL. What is the male-to-female ratio in autism spectrum disorder? A systematic review and meta-analysis. *J Am Acad Child Adolesc Psychiatry* 2017;56:466-474.
+232. Hull L, et al. «Putting on my best normal»: social camouflaging in adults with autism spectrum conditions. *J Autism Dev Disord* 2017;47:2519-2534.
+233. Lai MC, et al. Prevalence of co-occurring mental health diagnoses in the autism population: a systematic review and meta-analysis. *Lancet Psychiatry* 2019;6:819-829.
+234. Kinnaird E, Stewart C, Tchanturia K. Investigating alexithymia in autism: a systematic review and meta-analysis. *Eur Psychiatry* 2019;55:80-89.
+235. Kroenke K, Spitzer RL, Williams JBW. The PHQ-9: validity of a brief depression severity measure. *J Gen Intern Med* 2001;16:606-613.
+236. Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. *Arch Intern Med* 2006;166:1092-1097.
+237. García-Campayo J, et al. Cultural adaptation into Spanish of the generalized anxiety disorder-7 (GAD-7) scale as a screening tool. *Health Qual Life Outcomes* 2010;8:8.

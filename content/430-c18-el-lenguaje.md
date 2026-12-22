@@ -58,7 +58,7 @@ La escritura tiene unos 5.000 años, demasiado poco para que la evolución haya 
 ## Cuando el lenguaje falla
 
 - **Afasia:** pérdida del lenguaje por una lesión cerebral, casi siempre un ictus. Afecta a alrededor de un tercio de las personas que sufren un ictus. La logopedia intensiva mejora la recuperación, que puede continuar durante años. Evidencia: **A-B**.
-- **Recuperar la voz con interfaces cerebro-máquina:** en personas que han perdido el habla por una enfermedad neurológica, electrodos implantados en la corteza motora del habla y programas de inteligencia artificial ya permiten traducir en texto o voz sintética las palabras que intentan decir, con gran precisión en los mejores casos (capítulo 48).
+- **Recuperar la voz con interfaces cerebro-máquina:** en personas que han perdido el habla por una enfermedad neurológica, electrodos implantados en la corteza motora del habla y programas de inteligencia artificial ya permiten traducir en texto o voz sintética las palabras que intentan decir, con gran precisión en los mejores casos (capítulo 52).
 - **Disartria:** dificultad para articular por debilidad o falta de coordinación de los músculos, con el lenguaje en sí conservado.
 - **Afasia progresiva primaria:** pérdida gradual del lenguaje como síntoma inicial de una enfermedad neurodegenerativa.
 - **Tartamudez:** trastorno del ritmo del habla, con base neurobiológica y genética; no se debe a la ansiedad, aunque esta la empeora.

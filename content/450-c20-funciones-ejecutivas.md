@@ -50,7 +50,7 @@ La corteza prefrontal es la región que más ha crecido en la evolución de los 
 
 ## ¿Se pueden entrenar?
 
-- **Los juegos de «entrenamiento cerebral»** mejoran el rendimiento en esos juegos, pero transfieren poco a la vida diaria, según una revisión exhaustiva de 2016 (Simons y cols.). El capítulo 44 lo explica con detalle.
+- **Los juegos de «entrenamiento cerebral»** mejoran el rendimiento en esos juegos, pero transfieren poco a la vida diaria, según una revisión exhaustiva de 2016 (Simons y cols.). El capítulo 48 lo explica con detalle.
 - **Lo que sí muestra beneficios:** el ejercicio físico, especialmente el que exige coordinación y decisiones (deportes de equipo, artes marciales, danza); los programas escolares que trabajan el autocontrol de forma integrada en las actividades; y, en adultos, dormir bien y reducir el estrés. Evidencia: **B-C**.
 - **Estrategias externas:** listas, agendas, alarmas y rutinas compensan las dificultades ejecutivas, por ejemplo en el TDAH o tras un traumatismo. Es una forma de «externalizar» la función ejecutiva y funciona.
 

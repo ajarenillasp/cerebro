@@ -45,6 +45,8 @@ El cerebro de muchos animales y de los bebés ya tiene un **sentido aproximado d
 
 ## El TDAH
 
+El capítulo 43 explica a fondo cómo se evalúa, cómo se distingue del despiste normal y qué valor tienen los test.
+
 El **trastorno por déficit de atención e hiperactividad** se caracteriza por un patrón persistente de **falta de atención**, **hiperactividad** e **impulsividad**, en grado excesivo para la edad, que aparece antes de los 12 años y causa problemas en más de un ámbito (casa, colegio, trabajo, relaciones). Puede predominar la inatención, la hiperactividad-impulsividad o ser combinado.
 
 - **Frecuencia:** alrededor del **5 %** de los niños y adolescentes en el mundo y un **2,5-3 %** de los adultos. Se diagnostica más en chicos, pero en chicas predomina la inatención y se detecta más tarde.
@@ -67,7 +69,7 @@ El **trastorno por déficit de atención e hiperactividad** se caracteriza por u
 
 ## El autismo
 
-El trastorno del espectro autista, que afecta a la comunicación social y se acompaña de intereses restringidos, conductas repetitivas y diferencias sensoriales, se trata en el capítulo 23. Comparte con los anteriores su base genética y su frecuente coincidencia con ellos, en especial con el TDAH.
+El trastorno del espectro autista, que afecta a la comunicación social y se acompaña de intereses restringidos, conductas repetitivas y diferencias sensoriales, se trata en los capítulos 23 y 44. Comparte con los anteriores su base genética y su frecuente coincidencia con ellos, en especial con el TDAH.
 
 ## Cuándo consultar
 

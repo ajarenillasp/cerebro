@@ -43,6 +43,7 @@ function layout_start(string $title, string $desc = '', ?array $current = null, 
   <nav>
     <a href="<?= h(url('')) ?>"><?= icon('compass', 18) ?> Inicio</a>
     <a href="<?= h(url('visual')) ?>"><?= icon('eye', 18) ?> Infografías</a>
+    <a href="<?= h(url('pruebas')) ?>"><?= icon('list', 18) ?> Pruebas de orientación</a>
     <?php
     $open = false;
     foreach (items() as $it) {
@@ -82,6 +83,7 @@ function layout_end(array $opts = []): void {
 </footer>
 <script src="<?= h(url('assets/app.js')) ?>?v=<?= @filemtime(dirname(__DIR__) . '/assets/app.js') ?: 1 ?>" defer></script>
 <?php if (!empty($opts['visual'])): ?><script src="<?= h(url('assets/visual.js')) ?>?v=<?= @filemtime(dirname(__DIR__) . '/assets/visual.js') ?: 1 ?>" defer></script><?php endif; ?>
+<?php if (!empty($opts['pruebas'])): ?><script src="<?= h(url('assets/pruebas.js')) ?>?v=<?= @filemtime(dirname(__DIR__) . '/assets/pruebas.js') ?: 1 ?>" defer></script><?php endif; ?>
 <?php if (!empty($opts['assistant'])): ?>
 <script>window.MIGRANA_API = <?= json_encode(url('asistente.php')) ?>;</script>
 <?php endif; ?>

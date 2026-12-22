@@ -38,7 +38,7 @@ Ambos sistemas se han ido acercando y coinciden en lo esencial. El DSM-5 agrupa 
 
 | Familia de trastornos | Qué incluye, en pocas palabras | Dónde se trata en este libro |
 |---|---|---|
-| Del neurodesarrollo | Discapacidad intelectual, autismo, TDAH, trastornos del aprendizaje, de la comunicación y tics | Capítulos 23 y 41 |
+| Del neurodesarrollo | Discapacidad intelectual, autismo, TDAH, trastornos del aprendizaje, de la comunicación y tics | Capítulos 23, 41, 43 y 44 |
 | Espectro de la esquizofrenia y otros psicóticos | Pérdida de contacto con la realidad: delirios, alucinaciones, pensamiento desorganizado | Este capítulo |
 | Bipolar y depresivos | Alteraciones persistentes del estado de ánimo | Este capítulo |
 | De ansiedad; obsesivo-compulsivo y relacionados | Miedo o preocupación desproporcionados; obsesiones y compulsiones | Este capítulo y capítulo 15 |
@@ -54,7 +54,7 @@ Ambos sistemas se han ido acercando y coinciden en lo esencial. El DSM-5 agrupa 
 **Sus límites.** Los manuales son herramientas para que los profesionales se entiendan y para investigar, no descripciones de enfermedades con una causa única conocida. En las pruebas de campo del DSM-5 (Regier y cols., 2013), dos clínicos que entrevistaban por separado al mismo paciente coincidieron bien en diagnósticos como la esquizofrenia, el TDAH o el estrés postraumático, pero solo de forma «cuestionable» en la depresión mayor y la ansiedad generalizada, que estaban entre los trastornos de fiabilidad más baja. Además, muchas personas cumplen criterios de varios trastornos a la vez, y los síntomas se distribuyen de forma continua en la población, sin un corte natural entre «sano» y «enfermo». Por eso han surgido propuestas complementarias: el marco **RDoC** de los Institutos Nacionales de Salud Mental de EE. UU., que estudia dimensiones como la respuesta a la amenaza o a la recompensa desde los genes hasta la conducta, y el modelo **HiTOP**, que organiza la psicopatología en grandes dimensiones (como la tendencia a la angustia o a la desinhibición) en lugar de categorías separadas. Por ahora son herramientas de investigación; en la consulta se siguen usando el DSM y la CIE.
 
 ::: {custom-style="Recuadro Practico"}
-**Un diagnóstico es un punto de partida.** Sirve para orientar el tratamiento, acceder a ayudas y entender lo que pasa, pero no define a la persona ni dice todo sobre ella. No conviene autodiagnosticarse con listas de síntomas de internet: muchos síntomas aislados son normales, y lo que distingue un trastorno es la combinación, la duración y cuánto interfiere en la vida. Ante la duda, consulta con tu médico de familia.
+**Un diagnóstico es un punto de partida.** Sirve para orientar el tratamiento, acceder a ayudas y entender lo que pasa, pero no define a la persona ni dice todo sobre ella. No conviene autodiagnosticarse con listas de síntomas de internet: muchos síntomas aislados son normales, y lo que distingue un trastorno es la combinación, la duración y cuánto interfiere en la vida. Ante la duda, consulta con tu médico de familia. El capítulo 45 ayuda a distinguir lo normal de un trastorno y explica las pruebas de cribado.
 :::
 
 ## Lo que muestra el cerebro

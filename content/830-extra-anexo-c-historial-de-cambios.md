@@ -1,6 +1,11 @@
-<!-- revisado: 2026-12-10 -->
+<!-- revisado: 2026-12-22 -->
 
 # Anexo C. Historial de cambios {.unnumbered}
+
+## 22 de diciembre de 2026 {.unnumbered}
+
+- Cuatro capítulos nuevos en la Parte VI: 42, las personas altamente sensibles; 43, el TDAH a fondo; 44, el autismo a fondo; y 45, cómo distinguir lo normal de un trastorno. Los antiguos capítulos 42 a 49 pasan a ser 46 a 53.
+- Nueva sección de **pruebas interactivas**: un test general de orientación propio y cuatro cuestionarios de cribado publicados (ASRS v1.1, AQ-10, GAD-7 y PHQ-9). Las respuestas no se envían ni se guardan.
 
 ## 15 de diciembre de 2026 {.unnumbered}
 

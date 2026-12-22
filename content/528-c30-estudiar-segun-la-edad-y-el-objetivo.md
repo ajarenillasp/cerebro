@@ -74,7 +74,7 @@ Las mismas ideas aplicadas a la enseñanza tienen un respaldo amplio:
 - **Ejemplos resueltos al principio** y más autonomía a medida que se avanza.
 - **Enseñar a estudiar de forma explícita:** explicar a los estudiantes **por qué** releer engaña y por qué ponerse a prueba funciona. Sin esa explicación, la mayoría vuelve a las técnicas que le resultan más cómodas (capítulo 27).
 - **No hace falta corregir de inmediato:** en un experimento en 38 asignaturas universitarias, la corrección inmediata y la diferida unos días produjeron el mismo aprendizaje (capítulo 28).
-- **Desconfiar de las modas** que prometen enseñar según «estilos de aprendizaje», «gimnasia cerebral» o «hemisferios» (capítulo 46).
+- **Desconfiar de las modas** que prometen enseñar según «estilos de aprendizaje», «gimnasia cerebral» o «hemisferios» (capítulo 50).
 
 ::: {custom-style="Recuadro Clave"}
 **Lo esencial del bloque de estudio en diez líneas:**

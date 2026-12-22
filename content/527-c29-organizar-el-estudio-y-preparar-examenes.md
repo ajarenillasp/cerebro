@@ -72,8 +72,8 @@ El sueño interviene antes y después de estudiar (capítulos 27 y 31):
 
 ## Ejercicio, cafeína y alimentación
 
-- **Ejercicio regular:** favorece la plasticidad del hipocampo, el ánimo y el sueño (capítulo 42). Una sesión de ejercicio moderado antes de estudiar produce mejoras pequeñas y pasajeras de la atención.
-- **Cafeína:** aumenta el estado de alerta, sobre todo con sueño. Evítala en las 6-8 horas antes de acostarte, porque perjudica al sueño, y con él a la memoria (capítulo 44).
+- **Ejercicio regular:** favorece la plasticidad del hipocampo, el ánimo y el sueño (capítulo 46). Una sesión de ejercicio moderado antes de estudiar produce mejoras pequeñas y pasajeras de la atención.
+- **Cafeína:** aumenta el estado de alerta, sobre todo con sueño. Evítala en las 6-8 horas antes de acostarte, porque perjudica al sueño, y con él a la memoria (capítulo 48).
 - **Comer:** no hay alimentos que mejoren la memoria de una persona sana bien alimentada. Lo importante es no estudiar con hambre ni con una digestión pesada, y beber agua.
 
 ## La inteligencia artificial: ayuda o muleta
@@ -104,7 +104,7 @@ Un estudio del MIT publicado en 2025 como prepublicación, sin revisión por par
 
 ## Los nervios
 
-Un poco de activación ayuda a rendir; mucha bloquea. Sian Beilock mostró que las preocupaciones («voy a suspender») ocupan la memoria de trabajo que se necesita para razonar, y que esto perjudica más a quienes más dependen de ella (capítulo 45).
+Un poco de activación ayuda a rendir; mucha bloquea. Sian Beilock mostró que las preocupaciones («voy a suspender») ocupan la memoria de trabajo que se necesita para razonar, y que esto perjudica más a quienes más dependen de ella (capítulo 49).
 
 - **Lo que más protege es la preparación con práctica de recuperación:** saber que puedes recordar sin mirar porque lo has hecho muchas veces.
 - **Escribir las preocupaciones antes del examen:** en 2011, un estudio publicado en *Science* (Ramírez y Beilock) encontró que escribir durante 10 minutos sobre los miedos ante un examen mejoraba las notas de los estudiantes más ansiosos. Sin embargo, un experimento posterior en una asignatura universitaria real no encontró efecto (Myers y cols., 2021). Puede probarse, porque es inofensivo, pero no es una solución demostrada.

@@ -14,7 +14,7 @@ Los «neuromitos» son ideas falsas sobre el cerebro que se repiten en libros, c
 | La dopamina es la molécula del placer | **Simplificación** | Señala el error de predicción y la motivación | 3, 14 |
 | Cada persona tiene un estilo de aprendizaje visual, auditivo o kinestésico | **CHISME** | Enseñar según el «estilo» no mejora el aprendizaje | 26 |
 | Escuchar a Mozart hace más inteligentes a los bebés | **CHISME** | El efecto original fue breve y no se replicó | 25 |
-| Los juegos de entrenamiento cerebral te hacen más inteligente | **CHISME** | Mejoras en el propio juego, poca transferencia | 20, 44 |
+| Los juegos de entrenamiento cerebral te hacen más inteligente | **CHISME** | Mejoras en el propio juego, poca transferencia | 20, 48 |
 | La multitarea es eficiente | **CHISME** | Alternamos con un coste en tiempo y errores | 16 |
 | Tenemos menos capacidad de atención que un pez de colores | **CHISME** | La cifra no procede de ningún estudio | 16 |
 | La fuerza de voluntad es un depósito que se agota | **Dudoso** | El efecto de «agotamiento» no se replicó | 14 |
@@ -27,11 +27,11 @@ Los «neuromitos» son ideas falsas sobre el cerebro que se repiten en libros, c
 | El cerebro masculino y el femenino son dos tipos distintos | **Simplificación** | Hay diferencias medias en algunas medidas, pero cada cerebro es un mosaico y las distribuciones se solapan mucho | — |
 | El alcohol mata neuronas | **Matizable** | El consumo moderado daña sobre todo conexiones y sustancia blanca; el excesivo sí causa pérdida neuronal y daño grave | 25 |
 | La oxitocina es la hormona de la confianza | **Simplificación** | Efectos dependientes del contexto y poco replicados | 15, 23 |
-| Los complementos para la memoria previenen el alzhéimer | **CHISME** | Ginkgo, omega-3 y nootrópicos no lo han demostrado | 32, 42 |
+| Los complementos para la memoria previenen el alzhéimer | **CHISME** | Ginkgo, omega-3 y nootrópicos no lo han demostrado | 32, 46 |
 | Las personas superdotadas tienen más problemas mentales | **CHISME** | Los estudios grandes no lo confirman; tienen menos ansiedad | 22 |
 | Se puede leer muy deprisa sin perder comprensión | **CHISME** | La velocidad la limitan el reconocimiento de palabras y la comprensión | 29 |
 | Releer y subrayar son las mejores formas de estudiar | **Matizable** | Ayudan algo, pero ponerse a prueba y espaciar el estudio rinden mucho más por el mismo tiempo | 28 |
-| Los nootrópicos aumentan la inteligencia | **CHISME** | Ningún suplemento ni fármaco la aumenta de forma importante en personas sanas | 44 |
+| Los nootrópicos aumentan la inteligencia | **CHISME** | Ningún suplemento ni fármaco la aumenta de forma importante en personas sanas | 48 |
 | El aluminio causa alzhéimer | **CHISME** | Hipótesis no confirmada | 38 |
 | Las vacunas causan autismo | **CHISME** | Descartado en estudios con millones de niños | 23 |
 | Podemos «activar el nervio vago» con trucos para curar la ansiedad | **Dudoso** | Efectos breves; la teoría polivagal es controvertida | 12 |

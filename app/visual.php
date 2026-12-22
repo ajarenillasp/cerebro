@@ -12,8 +12,8 @@ const VISUALS = [
     'sueno'    => ['Una noche de sueño', 'Las fases y los ciclos de una noche, los dos relojes del sueño y cuánto dormir a cada edad.', 'moon', '#3E6FA8', [31]],
     'cefaleas' => ['Mapa de las cefaleas', 'Los tipos de dolor de cabeza, cómo distinguir los más frecuentes y cuándo es una urgencia.', 'alert', '#C4553D', [33, 34, 35]],
     'estudiar' => ['Estudiar con la ciencia', 'Qué técnicas de estudio funcionan, cómo vencer la curva del olvido y un calendario de repasos.', 'book', '#3E6FA8', [28, 29, 27, 30]],
-    'potencial'=> ['El potencial del cerebro', 'Qué aumenta de verdad tus capacidades, qué tiene un efecto limitado y qué no está demostrado.', 'brain', '#7B5EA7', [44, 43, 22]],
-    'cuidar'   => ['Cómo proteger el cerebro', 'Los 14 factores modificables del riesgo de demencia y los hábitos con más evidencia.', 'shield', '#3C8D5A', [32, 36, 42]],
+    'potencial'=> ['El potencial del cerebro', 'Qué aumenta de verdad tus capacidades, qué tiene un efecto limitado y qué no está demostrado.', 'brain', '#7B5EA7', [48, 47, 22]],
+    'cuidar'   => ['Cómo proteger el cerebro', 'Los 14 factores modificables del riesgo de demencia y los hábitos con más evidencia.', 'shield', '#3C8D5A', [32, 36, 46]],
 ];
 
 function visual_for_chapter(int $n): array {
