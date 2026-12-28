@@ -242,3 +242,32 @@
 236. Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. *Arch Intern Med* 2006;166:1092-1097.
 237. García-Campayo J, et al. Cultural adaptation into Spanish of the generalized anxiety disorder-7 (GAD-7) scale as a screening tool. *Health Qual Life Outcomes* 2010;8:8.
 238. Costa-López B, Ruiz-Robledillo N, Albaladejo-Blázquez N, Baryła-Matejczuk M, Ferrer-Cascales R, Pluess M. Psychometric properties of the Spanish adaptation of the Highly Sensitive Child Scale for use with adults. *Curr Issues Pers Psychol* 2026;14(1):55. doi:10.5114/cipp/213517.
+239. Vukasović T, Bratko D. Heritability of personality: a meta-analysis of behavior genetic studies. *Psychol Bull* 2015;141:769-785.
+240. Soto CJ. How replicable are links between personality traits and consequential life outcomes? The Life Outcomes of Personality Replication Project. *Psychol Sci* 2019;30:711-727.
+241. Roberts BW, et al. A systematic review of personality trait change through intervention. *Psychol Bull* 2017;143:117-141.
+242. Martínez-Molina A, Arias VB. Balanced and positively worded personality short-forms: Mini-IPIP validity and cross-cultural invariance. *PeerJ* 2018;6:e5542.
+243. Curran T, Hill AP. Perfectionism is increasing over time: a meta-analysis of birth cohort differences from 1989 to 2016. *Psychol Bull* 2019;145:410-429.
+244. Kiskimska ND, Martínez-Sánchez F. Spanish adaptation of the Perth Alexithymia Questionnaire: psychometric properties. *Mediterr J Clin Psychol* 2023;11(2).
+245. Becerra R, Baeza CG, Fernandez AM, Preece DA. Assessing alexithymia: psychometric properties of the Perth Alexithymia Questionnaire in a Spanish-speaking sample. *Front Psychiatry* 2021;12:710398.
+246. Winsper C, et al. The prevalence of personality disorders in the community: a global systematic review and meta-analysis. *Br J Psychiatry* 2020;216:69-78.
+247. Zanarini MC, et al. Attainment and stability of sustained symptomatic remission and recovery among patients with borderline personality disorder and axis II comparison subjects: a 16-year prospective follow-up study. *Am J Psychiatry* 2012;169:476-483.
+248. Storebø OJ, et al. Psychological therapies for people with borderline personality disorder. *Cochrane Database Syst Rev* 2020;5:CD012955.
+249. Bandelow B, Michaelis S, Wedekind D. Treatment of anxiety disorders. *Dialogues Clin Neurosci* 2017;19:93-107.
+250. Fawcett EJ, Power H, Fawcett JM. Women are at greater risk of OCD than men: a meta-analytic review of OCD prevalence worldwide. *J Clin Psychiatry* 2020;81(4).
+251. Knight T, et al. Prevalence of tic disorders: a systematic review and meta-analysis. *Pediatr Neurol* 2012;47:77-90.
+252. Merikangas KR, et al. Prevalence and correlates of bipolar spectrum disorder in the World Mental Health Survey Initiative. *Arch Gen Psychiatry* 2011;68:241-251.
+253. Dagani J, et al. Meta-analysis of the interval between the onset and management of bipolar disorder. *Can J Psychiatry* 2017;62:247-258.
+254. Benjet C, et al. The epidemiology of traumatic event exposure worldwide: results from the World Mental Health Survey Consortium. *Psychol Med* 2016;46:327-343.
+255. Koenen KC, et al. Posttraumatic stress disorder in the World Mental Health Surveys. *Psychol Med* 2017;47:2260-2274.
+256. Prins A, et al. Primary Care PTSD Screen for DSM-5 (PC-PTSD-5). National Center for PTSD, 2015; versión en español, 2022.
+257. Galmiche M, et al. Prevalence of eating disorders over the 2000-2018 period: a systematic literature review. *Am J Clin Nutr* 2019;109:1402-1413.
+258. Arcelus J, et al. Mortality rates in patients with anorexia nervosa and other eating disorders: a meta-analysis of 36 studies. *Arch Gen Psychiatry* 2011;68:724-731.
+259. Babor TF, et al. AUDIT: Cuestionario de Identificación de los Trastornos debidos al Consumo de Alcohol. Ginebra: OMS, 2001.
+260. Tran LT, et al. The prevalence of gambling and problematic gambling: a systematic review and meta-analysis. *Lancet Public Health* 2024;9:e594-e613.
+261. Charlson FJ, et al. Global epidemiology and burden of schizophrenia: findings from the Global Burden of Disease Study 2016. *Schizophr Bull* 2018;44:1195-1203.
+262. Marconi A, et al. Meta-analysis of the association between the level of cannabis use and risk of psychosis. *Schizophr Bull* 2016;42:1262-1269.
+263. Correll CU, et al. Comparison of early intervention services vs treatment as usual for early-phase psychosis: a systematic review, meta-analysis, and meta-regression. *JAMA Psychiatry* 2018;75:555-565.
+264. Finkelstein SA, et al. Incidence and prevalence of functional neurological disorder: a systematic review. *J Neurol Neurosurg Psychiatry* 2025;96:383-395.
+265. Kroenke K, Spitzer RL, Williams JBW. The PHQ-15: validity of a new measure for evaluating the severity of somatic symptoms. *Psychosom Med* 2002;64:258-266.
+266. Ros Montalbán S, et al. Validación de la versión española del cuestionario PHQ-15. *Actas Esp Psiquiatr* 2010;38:345-357.
+267. Organización Mundial de la Salud. The World Health Organization-Five Well-Being Index (WHO-5). Ginebra: OMS, 2024.

@@ -131,7 +131,7 @@ body.nosidebar .main{max-width:1000px;margin:0 auto}
 .sem-col li a:hover{text-decoration:underline}
 
 /* Recorrido por las partes (secuencia del libro) */
-.journey{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+.journey{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 .stop{display:flex;flex-direction:column;gap:8px;padding:16px 14px;border-radius:var(--r-md);background:var(--paper);border:1px solid var(--line);text-decoration:none;color:var(--ink);border-bottom:5px solid var(--pc)}
 .stop .roman{display:flex;align-items:center;justify-content:space-between;font:400 1.8rem/1 var(--serif);color:var(--pc)}
 .stop strong{font-size:.98rem;line-height:1.3}

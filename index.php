@@ -97,7 +97,7 @@ function page_home(): void {
     <section class="sister" style="border-left-color:#2F7F86">
       <span class="vx-ico" style="--pc:#2F7F86"><?= icon('compass', 30) ?></span>
       <div><h2>¿Es normal o conviene consultarlo?</h2>
-      <p>Un test general y cuestionarios sobre TDAH, autismo, alta sensibilidad, ansiedad y estado de ánimo, con sus límites bien explicados. Orientan, no diagnostican, y tus respuestas no salen de tu dispositivo.</p>
+      <p>Un test general y doce cuestionarios sobre personalidad, autoestima, alta sensibilidad, TDAH, autismo, ansiedad, ánimo, trauma, alcohol y más, con sus límites bien explicados. Orientan, no diagnostican, y tus respuestas no salen de tu dispositivo.</p>
       <a class="btn" href="<?= h(url('pruebas')) ?>"><?= icon('list', 18) ?> Ver las pruebas</a></div>
     </section>
 
@@ -122,10 +122,10 @@ function page_home(): void {
 
     <section class="band">
       <h2>El libro, de principio a fin</h2>
-      <p class="intro">Siete partes y 53 capítulos, del funcionamiento de una neurona a cómo estudiar, pensar mejor y cuidar el cerebro.</p>
+      <p class="intro">Ocho partes y 63 capítulos, del funcionamiento de una neurona a cómo estudiar, pensar mejor y cuidar el cerebro.</p>
       <div class="journey">
         <?php
-        $plan = [['i', 'El órgano y sus piezas'], ['ii', 'Percibir el mundo'], ['iii', 'Mover y sentir'], ['iv', 'Pensar'], ['v', 'El cerebro a lo largo de la vida'], ['vi', 'Cuando algo falla'], ['vii', 'Cuidar el cerebro']];
+        $plan = [['i', 'El órgano y sus piezas'], ['ii', 'Percibir el mundo'], ['iii', 'Mover y sentir'], ['iv', 'Pensar'], ['v', 'El cerebro a lo largo de la vida'], ['vi', 'Cuando algo falla'], ['vii', 'Cuidar el cerebro'], ['viii', 'Personalidad y salud mental']];
         $parts = [];
         foreach (items() as $it) if ($it['kind'] === 'parte' && preg_match('/^parte-([ivx]+)-/', $it['slug'], $mm)) $parts[$mm[1]] = $it;
         foreach ($plan as [$r, $label]):

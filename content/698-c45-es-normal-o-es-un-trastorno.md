@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-22 -->
+<!-- revisado: 2026-12-28 -->
 
 # ¿Es normal o es un trastorno? Guía de orientación y pruebas
 
@@ -34,7 +34,7 @@ La cuarta es decisiva. **Un rasgo que no hace sufrir ni limita no es un trastorn
 | **Inicio** | Antes de los 12 años | Primeros años de vida | Variable | Suele tener un comienzo | De siempre |
 | **¿Es un trastorno?** | Sí | Sí, del neurodesarrollo | Sí, si es intensa y limita | Sí | **No** |
 
-Otros que se confunden con ellos: el **trastorno obsesivo-compulsivo** (pensamientos no deseados que se alivian con rituales; en el autismo, en cambio, las rutinas suelen resultar agradables o calmantes), el **estrés postraumático**, el **trastorno bipolar**, los **trastornos de la personalidad**, el **síndrome de Tourette** (tics) y el **trastorno del desarrollo de la coordinación** (capítulo 41). Tener más de uno es frecuente.
+Otros que se confunden con ellos, y que se explican en la Parte VIII: el **trastorno obsesivo-compulsivo** (pensamientos no deseados que se alivian con rituales; en el autismo, en cambio, las rutinas suelen resultar agradables o calmantes), el **estrés postraumático**, el **trastorno bipolar**, los **trastornos de la personalidad**, el **síndrome de Tourette** (tics) y el **trastorno del desarrollo de la coordinación** (capítulo 41). Tener más de uno es frecuente.
 
 ## Qué puede decirte un test
 
@@ -64,8 +64,15 @@ Todas se hacen en tu navegador. **Las respuestas no se envían ni se guardan en 
 | [HSCS-A](/pruebas/sensibilidad) | Alta sensibilidad, que es un rasgo y no un trastorno | Validado en España; sin punto de corte |
 | [GAD-7](/pruebas/ansiedad) | Ansiedad en las dos últimas semanas | Validado: sensibilidad 89 %, especificidad 82 % |
 | [PHQ-9](/pruebas/animo) | Depresión en las dos últimas semanas | Validado: sensibilidad 88 %, especificidad 88 % |
+| [PC-PTSD-5](/pruebas/trauma) | Estrés postraumático en el último mes | Validado en inglés; traducción oficial sin validar |
+| [AUDIT](/pruebas/alcohol) | Consumo de alcohol en el último año | Validado, de la OMS |
+| [PHQ-15](/pruebas/cuerpo) | Síntomas físicos en las cuatro últimas semanas | Validado; no indica la causa |
+| [WHO-5](/pruebas/bienestar) | Bienestar general | Validado, de la OMS |
+| [Mini-IPIP](/pruebas/personalidad) | Los cinco grandes rasgos de personalidad | Validado; describe, no diagnostica |
+| [Rosenberg](/pruebas/autoestima) | Autoestima | Validado; sin punto de corte |
+| [PAQ](/pruebas/alexitimia) | Dificultad para reconocer emociones | Validado; sin punto de corte |
 
-La precisión de los dos últimos procede de sus estudios originales con 10 puntos como corte (Spitzer y cols., 2006; Kroenke y cols., 2001).
+La precisión indicada del GAD-7 y el PHQ-9 procede de sus estudios originales con 10 puntos como corte (Spitzer y cols., 2006; Kroenke y cols., 2001).
 
 ::: {custom-style="Recuadro Practico"}
 **Cómo usarlas bien:**

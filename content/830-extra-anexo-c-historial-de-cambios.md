@@ -2,6 +2,11 @@
 
 # Anexo C. Historial de cambios {.unnumbered}
 
+## 28 de diciembre de 2026 {.unnumbered}
+
+- Nueva **Parte VIII, Personalidad y salud mental**, con diez capítulos (53 a 62): los cinco grandes, otros rasgos, trastornos de la personalidad, ansiedad y TOC, depresión y bipolar, trauma, conducta alimentaria, adicciones, psicosis y síntomas físicos sin lesión. El epílogo pasa a ser el capítulo 63.
+- Siete pruebas nuevas: Mini-IPIP, Rosenberg, PAQ, PC-PTSD-5, AUDIT, PHQ-15 y WHO-5. El test general pasa de diez a trece áreas.
+
 ## 22 de diciembre de 2026 {.unnumbered}
 
 - Cuatro capítulos nuevos en la Parte VI: 42, las personas altamente sensibles; 43, el TDAH a fondo; 44, el autismo a fondo; y 45, cómo distinguir lo normal de un trastorno. Los antiguos capítulos 42 a 49 pasan a ser 46 a 53.

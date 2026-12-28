@@ -22,6 +22,7 @@ Es el libro hermano de la guía *Migraña: del gen a la sinapsis, del síntoma a
 - **Parte V. El cerebro a lo largo de la vida:** desarrollo, plasticidad y aprendizaje; un bloque de cuatro capítulos sobre cómo aprende el cerebro y cómo estudiar según la ciencia (técnicas, organización, exámenes, inteligencia artificial y estudio según la edad); sueño y envejecimiento.
 - **Parte VI. Cuando algo falla:** los dolores de cabeza, de la cefalea tensional a las cefaleas secundarias, y lo esencial del ictus, la epilepsia, las demencias, los traumatismos craneales, la salud mental, las dificultades del aprendizaje, la alta sensibilidad, el TDAH, el autismo y cómo distinguir lo normal de un trastorno.
 - **Parte VII. Cuidar el cerebro:** hábitos con evidencia, cómo pensar mejor, el potencial del cerebro, los problemas cotidianos de la mente, mitos, curiosidades y tecnologías del futuro.
+- **Parte VIII. Personalidad y salud mental:** los rasgos de la personalidad y los trastornos de ansiedad, ánimo, trauma, alimentación, adicciones, psicosis y síntomas físicos, con pruebas de orientación.
 
 ## Cómo se marca la evidencia {.unnumbered}
 
@@ -37,7 +38,7 @@ Como en la guía de migraña, las afirmaciones sobre qué funciona para cuidar e
 
 ## Un libro vivo {.unnumbered}
 
-El libro se escribió por etapas y se seguirá actualizando. Esta edición incluye las siete partes completas, con 53 capítulos, un epílogo y anexos. Los cambios quedan registrados en el historial (Anexo C), y cada capítulo indica la fecha de su última revisión.
+El libro se escribió por etapas y se seguirá actualizando. Esta edición incluye las ocho partes completas, con 63 capítulos, un epílogo y anexos. Los cambios quedan registrados en el historial (Anexo C), y cada capítulo indica la fecha de su última revisión.
 
 ::: {custom-style="Recuadro Alerta"}
 Este libro es divulgativo y de consulta: **no sustituye la valoración de un profesional sanitario**. Ante síntomas neurológicos nuevos o bruscos (debilidad, dificultad para hablar, pérdida de visión, el peor dolor de cabeza de tu vida), llama al 112.

@@ -39,16 +39,16 @@ Ambos sistemas se han ido acercando y coinciden en lo esencial. El DSM-5 agrupa 
 | Familia de trastornos | Qué incluye, en pocas palabras | Dónde se trata en este libro |
 |---|---|---|
 | Del neurodesarrollo | Discapacidad intelectual, autismo, TDAH, trastornos del aprendizaje, de la comunicación y tics | Capítulos 23, 41, 43 y 44 |
-| Espectro de la esquizofrenia y otros psicóticos | Pérdida de contacto con la realidad: delirios, alucinaciones, pensamiento desorganizado | Este capítulo |
-| Bipolar y depresivos | Alteraciones persistentes del estado de ánimo | Este capítulo |
-| De ansiedad; obsesivo-compulsivo y relacionados | Miedo o preocupación desproporcionados; obsesiones y compulsiones | Este capítulo y capítulo 15 |
-| Relacionados con traumas y factores de estrés | Estrés postraumático, trastornos de adaptación y, desde 2022, duelo prolongado | Capítulo 15 |
-| Disociativos y de síntomas somáticos | Alteraciones de la memoria o la identidad; síntomas físicos que causan gran preocupación | — |
-| De la conducta alimentaria | Anorexia, bulimia, atracones | — |
+| Espectro de la esquizofrenia y otros psicóticos | Pérdida de contacto con la realidad: delirios, alucinaciones, pensamiento desorganizado | Capítulo 61 |
+| Bipolar y depresivos | Alteraciones persistentes del estado de ánimo | Capítulo 57 |
+| De ansiedad; obsesivo-compulsivo y relacionados | Miedo o preocupación desproporcionados; obsesiones y compulsiones | Capítulo 56 |
+| Relacionados con traumas y factores de estrés | Estrés postraumático, trastornos de adaptación y, desde 2022, duelo prolongado | Capítulo 58 |
+| Disociativos y de síntomas somáticos | Alteraciones de la memoria o la identidad; síntomas físicos que causan gran preocupación | Capítulos 58 y 62 |
+| De la conducta alimentaria | Anorexia, bulimia, atracones | Capítulo 59 |
 | Del sueño-vigilia | Insomnio, narcolepsia, apnea, parasomnias | Capítulo 31 |
-| Relacionados con sustancias y adictivos | Alcohol, tabaco, otras drogas y juego patológico | Capítulo 14 |
+| Relacionados con sustancias y adictivos | Alcohol, tabaco, otras drogas y juego patológico | Capítulos 14 y 60 |
 | Neurocognitivos | Delirium y demencias («trastorno neurocognitivo mayor») | Capítulo 38 |
-| De la personalidad | Patrones duraderos y rígidos de pensar, sentir y relacionarse | — |
+| De la personalidad | Patrones duraderos y rígidos de pensar, sentir y relacionarse | Capítulo 55 |
 | Otros | Disfunciones sexuales, disforia de género, trastornos de la conducta y del control de impulsos, de la excreción, parafílicos | — |
 
 **Sus límites.** Los manuales son herramientas para que los profesionales se entiendan y para investigar, no descripciones de enfermedades con una causa única conocida. En las pruebas de campo del DSM-5 (Regier y cols., 2013), dos clínicos que entrevistaban por separado al mismo paciente coincidieron bien en diagnósticos como la esquizofrenia, el TDAH o el estrés postraumático, pero solo de forma «cuestionable» en la depresión mayor y la ansiedad generalizada, que estaban entre los trastornos de fiabilidad más baja. Además, muchas personas cumplen criterios de varios trastornos a la vez, y los síntomas se distribuyen de forma continua en la población, sin un corte natural entre «sano» y «enfermo». Por eso han surgido propuestas complementarias: el marco **RDoC** de los Institutos Nacionales de Salud Mental de EE. UU., que estudia dimensiones como la respuesta a la amenaza o a la recompensa desde los genes hasta la conducta, y el modelo **HiTOP**, que organiza la psicopatología en grandes dimensiones (como la tendencia a la angustia o a la desinhibición) en lugar de categorías separadas. Por ahora son herramientas de investigación; en la consulta se siguen usando el DSM y la CIE.
