@@ -24,8 +24,8 @@
     ['Lectura y números', 7, 17, 'Si viene de la infancia, puede ser <strong>dislexia</strong> o <strong>discalculia</strong>.', '', 'capitulo/41', 1],
     ['Huella de una experiencia grave', 8, 18, 'Conviene valorar un <strong>estrés postraumático</strong>. Tiene tratamientos eficaces.', L('pruebas/trauma', 'Haz la prueba PC-PTSD-5'), 'capitulo/58', 0],
     ['Rachas de energía muy alta', 9, 19, 'Consúltalo aunque en esas rachas te sientas bien: hay que descartar un <strong>trastorno bipolar</strong>.', '', 'capitulo/57', 0],
-    ['Sueño', 5, 15, 'Dormir mal imita o empeora casi todo lo demás. Si roncas y tienes sueño de día, pregunta por la <strong>apnea</strong>.', '', 'capitulo/31', 0],
-    ['Alcohol, sustancias o juego', 20, 23, 'Puede haber un <strong>consumo de riesgo o una adicción</strong>. Cuanto antes se pide ayuda, más fácil es.', L('pruebas/alcohol', 'Haz la prueba AUDIT si es el alcohol'), 'capitulo/60', 0],
+    ['Sueño', 5, 15, 'Dormir mal imita o empeora casi todo lo demás. Si roncas y tienes sueño de día, pregunta por la <strong>apnea</strong>.', '', 'capitulo/70', 0],
+    ['Alcohol, sustancias o juego', 20, 23, 'Puede haber un <strong>consumo de riesgo o una adicción</strong>. Cuanto antes se pide ayuda, más fácil es.', L('pruebas/alcohol', 'Prueba de alcohol') + ' · ' + L('pruebas/juego', 'de juego') + ' · ' + L('pruebas/tabaco', 'de tabaco'), 'capitulo/60', 0],
     ['Relación con la comida y el cuerpo', 21, 24, 'Conviene hablarlo con tu médico: puede ser un <strong>trastorno de la conducta alimentaria</strong>, y no hace falta estar peor para pedir ayuda.', '', 'capitulo/59', 0],
     ['Relaciones e identidad', 22, 25, 'Puede deberse a una mala época, a una <strong>depresión</strong>, a un trauma o a un <strong>trastorno de la personalidad</strong>. Solo se distingue conociendo tu historia.', '', 'capitulo/55', 0]
   ];
@@ -137,6 +137,31 @@
     if (tipo === 'bienestar') {
       p = sum(v) * 4;
       return cab(p, 100, 50, p <= 50 ? 'Bienestar bajo' : 'Bienestar aceptable o bueno') + (p <= 50 ? '<p>Conviene mirar si hay una depresión: haz el ' + L('pruebas/animo', 'PHQ-9') + ' y coméntalo con tu médico, sobre todo si dura más de dos semanas.</p>' : '<p>Puedes repetirla cada mes para ver cómo evolucionas.</p>') + '<p class="muted small">Va de 0 a 100; más es mejor. Un cambio de 10 puntos o más se considera relevante.</p>';
+    }
+    if (tipo === 'juego') {
+      p = sum(v);
+      return cab(p, 27, 8, p >= 8 ? 'Juego problemático' : p >= 3 ? 'Riesgo moderado' : p >= 1 ? 'Riesgo bajo' : 'Sin problemas con el juego')
+        + (p >= 8 ? '<p>El juego te está causando daño. No es falta de voluntad: es una adicción conocida y <strong>tiene tratamiento</strong>, público y confidencial. Habla con tu médico o con una unidad de conductas adictivas.</p>' : p >= 3 ? '<p>Ya hay consecuencias. Es buen momento para parar o poner límites, y para comentarlo con tu médico.</p>' : p >= 1 ? '<p>Hay alguna señal. Pon límites de dinero y de tiempo antes de empezar, y no intentes recuperar lo perdido.</p>' : '<p>No has señalado ninguna consecuencia en el último año.</p>')
+        + (p >= 3 ? '<ul><li>Puedes <strong>prohibirte el acceso</strong> a las webs y salas de juego: es un trámite gratuito.</li><li>Deja que alguien de confianza controle por un tiempo las cuentas y las tarjetas.</li><li>Las deudas agobian mucho y tienen salida. Si piensas en morir, llama ahora al <a href="tel:024">024</a>.</li></ul>' : '') + '<p>' + L('capitulo/60', 'Más sobre el juego') + '.</p>'
+        + '<p class="muted small">Tramos: 0 sin problemas, 1-2 riesgo bajo, 3-7 riesgo moderado, 8 o más juego problemático.</p>';
+    }
+    if (tipo === 'tabaco') {
+      p = sum(v);
+      return '<p class="pr-num"><strong>' + p + '</strong> de 10</p>' + bar(p, 10) + '<h2>Dependencia ' + (p >= 7 ? 'alta' : p >= 4 ? 'media' : 'baja') + '</h2>'
+        + (p >= 4 ? '<p>Tu cuerpo está acostumbrado a la nicotina, así que dejarlo «a pelo» cuesta más. La <strong>medicación y el apoyo profesional</strong> aumentan mucho las posibilidades de conseguirlo. Pídelos en tu centro de salud.</p>' : '<p>La dependencia física es baja. Pesan más el hábito y las situaciones: identifica cuándo fumas y prepara una alternativa. La ayuda profesional también te sirve.</p>')
+        + '<p><strong>Una dependencia baja no significa poco daño:</strong> ningún consumo de tabaco es seguro. Si ya lo has intentado, cada intento acerca al definitivo.</p><p class="muted small">Tramos: 0-3 baja, 4-6 media, 7-10 alta.</p>';
+    }
+    if (tipo === 'movil') {
+      p = sum(v) + 10;
+      return cab(p, 60, 32, p >= 32 ? 'Uso probablemente excesivo' : 'Por debajo del punto de corte')
+        + (p >= 32 ? '<p>El móvil puede estar quitándote sueño, concentración o tiempo con otras personas. Empieza por algo sencillo: fuera del dormitorio, notificaciones apagadas y un rato fijo al día sin él. Fíjate también en <strong>qué tapa</strong>: aburrimiento, soledad, ansiedad o tristeza.</p>' : '<p>No parece que tu uso sea problemático. Lo que cuenta es qué desplaza: sueño, estudio, trabajo, amigos.</p>')
+        + '<p>' + L('capitulo/49', 'Cómo recuperar la concentración') + '.</p><p class="muted small">Va de 10 a 60. El corte de 32 es el de la adaptación española. Los propios investigadores advierten de que estas escalas exageran: en su estudio, el 23 % de los jóvenes quedaba por encima, y eso no significa que tengan una adicción.</p>';
+    }
+    if (tipo === 'desgaste') {
+      var pt = v.map(function (z, i) { return (i === 12 ? 4 - z : z) * 25; }), pe = Math.round(sum(pt.slice(0, 6)) / 6), tr = Math.round(sum(pt.slice(6)) / 7);
+      return '<h2>' + (tr >= 50 ? 'Desgaste alto por el trabajo' : pe >= 50 ? 'Agotamiento alto, no solo por el trabajo' : 'Sin desgaste alto') + '</h2><ul class="pr-areas"><li><strong>Agotamiento general: ' + pe + ' de 100</strong>' + bar(pe, 100, 50) + '</li><li><strong>Agotamiento por el trabajo: ' + tr + ' de 100</strong>' + bar(tr, 100, 50) + '</li></ul>'
+        + (tr >= 50 ? '<p>El trabajo te está agotando. Cuidarte ayuda, pero lo que más cambia las cosas es <strong>modificar las condiciones</strong>: carga, horarios, apoyo. Coméntalo con tu médico y con prevención de riesgos laborales.</p>' : pe >= 50 ? '<p>Estás agotado, y el trabajo no parece la causa principal. Puede deberse a dormir mal, a cuidar de alguien, a una depresión o a una enfermedad física, como anemia o tiroides. <strong>Consulta con tu médico.</strong></p>' : '<p>Tu nivel de agotamiento no es alto. Repite la prueba si cambia tu situación.</p>')
+        + (tr >= 50 || pe >= 50 ? '<p>Si además has perdido el interés por casi todo, haz el ' + L('pruebas/animo', 'PHQ-9') + ': puede haber una depresión.</p>' : '') + '<p>' + L('capitulo/71', 'Qué ayuda') + '.</p><p class="muted small">Cada escala va de 0 a 100. El corte de 50 es el más usado en investigación, no un límite clínico oficial.</p>';
     }
     p = sum(v);
     if (tipo === 'ansiedad') {

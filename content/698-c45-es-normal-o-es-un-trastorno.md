@@ -67,6 +67,10 @@ Todas se hacen en tu navegador. **Las respuestas no se envían ni se guardan en 
 | [PC-PTSD-5](/pruebas/trauma) | Estrés postraumático en el último mes | Validado en inglés; traducción oficial sin validar |
 | [AUDIT](/pruebas/alcohol) | Consumo de alcohol en el último año | Validado, de la OMS |
 | [PHQ-15](/pruebas/cuerpo) | Síntomas físicos en las cuatro últimas semanas | Validado; no indica la causa |
+| [PGSI](/pruebas/juego) | Juego de apuestas en el último año | Validado en España |
+| [Fagerström](/pruebas/tabaco) | Dependencia de la nicotina | Validado |
+| [CBI](/pruebas/desgaste) | Desgaste laboral | Validado en España; el corte es orientativo |
+| [SAS-SV](/pruebas/movil) | Uso excesivo del móvil | Adaptado en España; tiende a exagerar |
 | [WHO-5](/pruebas/bienestar) | Bienestar general | Validado, de la OMS |
 | [Mini-IPIP](/pruebas/personalidad) | Los cinco grandes rasgos de personalidad | Validado; describe, no diagnostica |
 | [Rosenberg](/pruebas/autoestima) | Autoestima | Validado; sin punto de corte |

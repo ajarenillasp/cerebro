@@ -271,3 +271,40 @@
 265. Kroenke K, Spitzer RL, Williams JBW. The PHQ-15: validity of a new measure for evaluating the severity of somatic symptoms. *Psychosom Med* 2002;64:258-266.
 266. Ros Montalbán S, et al. Validación de la versión española del cuestionario PHQ-15. *Actas Esp Psiquiatr* 2010;38:345-357.
 267. Organización Mundial de la Salud. The World Health Organization-Five Well-Being Index (WHO-5). Ginebra: OMS, 2024.
+268. Louis ED, Ferreira JJ. How common is the most common adult movement disorder? Update on the worldwide prevalence of essential tremor. *Mov Disord* 2010;25:534-541.
+269. GBD 2016 Parkinson's Disease Collaborators. Global, regional, and national burden of Parkinson's disease, 1990-2016. *Lancet Neurol* 2018;17:939-953.
+270. Postuma RB, et al. Risk and predictors of dementia and parkinsonism in idiopathic REM sleep behaviour disorder: a multicentre study. *Brain* 2019;142:744-759.
+271. Ernst M, et al. Physical exercise for people with Parkinson's disease: a systematic review and network meta-analysis. *Cochrane Database Syst Rev* 2024;4:CD013856.
+272. Walton C, et al. Rising prevalence of multiple sclerosis worldwide: insights from the Atlas of MS, third edition. *Mult Scler* 2020;26:1816-1821.
+273. Bjornevik K, et al. Longitudinal analysis reveals high prevalence of Epstein-Barr virus associated with multiple sclerosis. *Science* 2022;375:296-301.
+274. Miller TM, et al. Trial of antisense oligonucleotide tofersen for SOD1 ALS. *N Engl J Med* 2022;387:1099-1110.
+275. Hardiman O, et al. Amyotrophic lateral sclerosis. *Nat Rev Dis Primers* 2017;3:17071.
+276. Gilhus NE, et al. Myasthenia gravis. *Nat Rev Dis Primers* 2019;5:30.
+277. Real Decreto-ley 11/2025, de 21 de octubre, sobre el Sistema para la Autonomía y Atención a la Dependencia. *BOE* de 22 de octubre de 2025.
+278. Callaghan BC, Price RS, Feldman EL. Distal symmetric polyneuropathy: a review. *JAMA* 2015;314:2172-2181.
+279. Vakharia K, Vakharia K. Bell's palsy. *Facial Plast Surg Clin North Am* 2016;24:1-10.
+280. Sullivan FM, et al. Early treatment with prednisolone or acyclovir in Bell's palsy. *N Engl J Med* 2007;357:1598-1607.
+281. Leonhard SE, et al. Diagnosis and management of Guillain-Barré syndrome in ten steps. *Nat Rev Neurol* 2019;15:671-683.
+282. van de Beek D, et al. Clinical features and prognostic factors in adults with bacterial meningitis. *N Engl J Med* 2004;351:1849-1859.
+283. de Gans J, van de Beek D. Dexamethasone in adults with bacterial meningitis. *N Engl J Med* 2002;347:1549-1556.
+284. Eyting M, et al. A natural experiment on the effect of herpes zoster vaccination on dementia. *Nature* 2025;641:438-446.
+285. Stupp R, et al. Radiotherapy plus concomitant and adjuvant temozolomide for glioblastoma. *N Engl J Med* 2005;352:987-996.
+286. Mellinghoff IK, et al. Vorasidenib in IDH1- or IDH2-mutant low-grade glioma. *N Engl J Med* 2023;389:589-601.
+287. Hilton MP, Pinder DK. The Epley (canalith repositioning) manoeuvre for benign paroxysmal positional vertigo. *Cochrane Database Syst Rev* 2014;12:CD003162.
+288. van Dijk N, et al. Effectiveness of physical counterpressure maneuvers in preventing vasovagal syncope: the PC-Trial. *J Am Coll Cardiol* 2006;48:1652-1657.
+289. Riemann D, et al. The European Insomnia Guideline: an update on the diagnosis and treatment of insomnia 2023. *J Sleep Res* 2023;32:e14035.
+290. Trauer JM, et al. Cognitive behavioral therapy for chronic insomnia: a systematic review and meta-analysis. *Ann Intern Med* 2015;163:191-204.
+291. Dauvilliers Y, et al. Oveporexton, an oral orexin receptor 2-selective agonist, in narcolepsy type 1. *N Engl J Med* 2025;392:1905-1916.
+292. Lundorff M, et al. Prevalence of prolonged grief disorder in adult bereavement: a systematic review and meta-analysis. *J Affect Disord* 2017;212:138-149.
+293. Holt-Lunstad J, et al. Loneliness and social isolation as risk factors for mortality: a meta-analytic review. *Perspect Psychol Sci* 2015;10:227-237.
+294. Molinero Ruiz E, Basart Gómez-Quintero H, Moncada Lluis S. Fiabilidad y validez del Copenhagen Burnout Inventory para su uso en España. *Rev Esp Salud Publica* 2013;87:165-179.
+295. Cuijpers P, et al. Psychotherapies for depression: a network meta-analysis covering efficacy, acceptability and long-term outcomes of all main treatment types. *World Psychiatry* 2021;20:283-293.
+296. Cipriani A, et al. Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder. *Lancet* 2018;391:1357-1366.
+297. Henssler J, et al. Incidence of antidepressant discontinuation symptoms: a systematic review and meta-analysis. *Lancet Psychiatry* 2024;11:526-535.
+298. Lopez-Gonzalez H, Estévez A, Griffiths MD. Spanish validation of the Problem Gambling Severity Index. *J Behav Addict* 2018;7:814-820.
+299. Heatherton TF, et al. The Fagerström Test for Nicotine Dependence: a revision of the Fagerström Tolerance Questionnaire. *Br J Addict* 1991;86:1119-1127.
+300. Lopez-Fernandez O. Short version of the Smartphone Addiction Scale adapted to Spanish and French. *Addict Behav* 2017;64:275-280.
+301. García-Manglano J, et al. Difficulties in establishing «truth» conditions in the assessment of addictive smartphone use in young adults. *Int J Environ Res Public Health* 2022;19:358.
+302. Woods DL, et al. Factors influencing the latency of simple reaction time. *Front Hum Neurosci* 2015;9:131.
+303. Cowan N. The magical number 4 in short-term memory. *Behav Brain Sci* 2001;24:87-114.
+304. MacLeod CM. Half a century of research on the Stroop effect: an integrative review. *Psychol Bull* 1991;109:163-203.

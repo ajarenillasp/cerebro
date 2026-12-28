@@ -1,6 +1,12 @@
-<!-- revisado: 2026-12-22 -->
+<!-- revisado: 2026-12-28 -->
 
 # Anexo C. Historial de cambios {.unnumbered}
+
+## 28 de diciembre de 2026, segunda ampliación {.unnumbered}
+
+- Nueva **Parte IX, Otras enfermedades y cómo pedir ayuda**, con diez capítulos (63 a 72): Parkinson y temblores, esclerosis múltiple, ELA y miastenia, nervios, infecciones, tumores, vértigos y desmayos, sueño, duelo y desgaste, y tratamientos. El epílogo pasa a ser el capítulo 73.
+- Cuatro pruebas nuevas: PGSI (juego), Fagerström (tabaco), SAS-SV (móvil) y Copenhagen Burnout Inventory (desgaste laboral).
+- Nuevo **laboratorio** con seis experimentos sobre atención, memoria, reflejos y visión, y una **hoja para preparar la consulta**. Nada se guarda ni se envía.
 
 ## 28 de diciembre de 2026 {.unnumbered}
 

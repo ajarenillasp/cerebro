@@ -45,7 +45,7 @@ const PRUEBAS = [
             ['ambitos', '¿Dónde se nota?', ['En ningún sitio en especial', 'En un solo ámbito (por ejemplo, el trabajo)', 'En dos o más ámbitos (casa, trabajo, relaciones…)']],
             ['otras', '¿Hay ahora algo que pueda explicarlo: un duelo, mucho estrés, una enfermedad, un cambio de medicación, alcohol u otras drogas?', ['No', 'Sí']],
         ],
-        'cita' => 'Elaborado por la guía a partir de las áreas descritas en los capítulos 40 a 62. No tiene baremos ni estudios de precisión: solo ayuda a ordenar lo que notas.',
+        'cita' => 'Elaborado por la guía a partir de las áreas descritas en los capítulos 40 a 71. No tiene baremos ni estudios de precisión: solo ayuda a ordenar lo que notas.',
     ],
     'tdah' => [
         'grupo' => 'trastornos', 'titulo' => 'TDAH en adultos (ASRS v1.1)', 'icono' => 'clock', 'color' => '#C98A1E', 'min' => 2, 'caps' => [43, 41],
@@ -267,13 +267,78 @@ const PRUEBAS = [
         'items' => ['Me he sentido alegre y de buen humor', 'Me he sentido tranquilo y relajado', 'Me he sentido activo y enérgico', 'Me he despertado fresco y descansado', 'Mi vida cotidiana ha estado llena de cosas que me interesan'],
         'cita' => 'World Health Organization-Five Well-Being Index (WHO-5). Ginebra: OMS, 2024. Licencia CC BY-NC-SA 3.0 IGO. Traducción al español del Psychiatric Centre North Zealand, con erratas corregidas; la OMS no es responsable de su contenido ni de su exactitud. La versión inglesa es la auténtica.',
     ],
+    'juego' => [
+        'grupo' => 'trastornos', 'titulo' => 'Juego de apuestas (PGSI)', 'icono' => 'compass', 'color' => '#A0522D', 'min' => 2, 'caps' => [60],
+        'desc' => 'Mide si apostar te está causando problemas: apuestas deportivas, tragaperras, casino, loterías o juego en línea. Nueve preguntas.',
+        'tipo' => 'Publicado y validado en España con 659 personas que apuestan en deportes.',
+        'intro' => 'Piensa en los últimos 12 meses…',
+        'op' => ['Nunca', 'Algunas veces', 'La mayoría de las veces', 'Casi siempre'],
+        'items' => [
+            '¿Has apostado más de lo que realmente podías permitirte perder?',
+            'Teniendo en cuenta los últimos 12 meses, ¿has necesitado jugar cantidades de dinero cada vez mayores para conseguir la misma sensación de excitación?',
+            'Cuando juegas dinero, ¿vuelves otro día para intentar recuperar el dinero perdido?',
+            '¿Has pedido dinero o vendido algo para conseguir dinero para jugar?',
+            '¿Crees que tienes o has tenido alguna vez problemas con el juego?',
+            '¿El juego te ha ocasionado algún problema de salud, incluido estrés o ansiedad?',
+            '¿Te ha criticado la gente por jugar dinero o te ha dicho que tienes un problema con el juego, independientemente de que tú pensaras que era cierto o no?',
+            '¿El juego te ha ocasionado algún problema económico en ti o en tu casa?',
+            '¿Te has sentido alguna vez culpable por jugar o por lo que ocurre cuando juegas?',
+        ],
+        'cita' => 'Problem Gambling Severity Index (Ferris J, Wynne H, 2001). Validación española: Lopez-Gonzalez H, Estévez A, Griffiths MD. J Behav Addict 2018;7:814-820. doi:10.1556/2006.7.2018.84. Licencia Creative Commons Atribución-NoComercial 4.0 (CC BY-NC 4.0). Solo se ha corregido una errata («cuanta» por «cuenta»).',
+    ],
+    'tabaco' => [
+        'grupo' => 'trastornos', 'titulo' => 'Dependencia del tabaco (Fagerström)', 'icono' => 'wind', 'color' => '#5F6B7A', 'min' => 1, 'caps' => [60],
+        'desc' => 'Mide cuánto depende tu cuerpo de la nicotina. Seis preguntas, para quien fuma cigarrillos a diario.',
+        'tipo' => 'Publicado y validado. Es el que se usa en las consultas de tabaquismo.',
+        'intro' => 'Responde según lo que fumas ahora.',
+        'op' => ['No', 'Sí'],
+        'opsi' => [0 => [3 => '5 minutos o menos', 2 => 'De 6 a 30 minutos', 1 => 'De 31 a 60 minutos', 0 => 'Más de 60 minutos'], 2 => [1 => 'El primero de la mañana', 0 => 'Cualquier otro'], 3 => [0 => '10 o menos', 1 => 'De 11 a 20', 2 => 'De 21 a 30', 3 => '31 o más']],
+        'items' => [
+            '¿Cuánto tiempo tarda en fumar su primer cigarrillo después de despertarse?',
+            '¿Encuentra dificultad para no fumar en los sitios en que está prohibido (cine…)?',
+            '¿A qué cigarrillo le costaría más renunciar?',
+            '¿Cuántos cigarrillos fuma cada día?',
+            '¿Fuma más durante las primeras horas tras levantarse que durante el resto del día?',
+            '¿Fuma aunque esté tan enfermo que tenga que guardar cama la mayor parte del día?',
+        ],
+        'cita' => 'Test de Fagerström de dependencia de la nicotina (FTND). Heatherton TF, Kozlowski LT, Frecker RC, Fagerström KO. Br J Addict 1991;86:1119-1127. Texto en español según las versiones que difunden la Universidad Complutense de Madrid y la Junta de Castilla y León.',
+    ],
+    'movil' => [
+        'grupo' => 'bienestar', 'titulo' => 'Uso del móvil (SAS-SV)', 'icono' => 'chat', 'color' => '#7B5EA7', 'min' => 2, 'caps' => [60, 49],
+        'desc' => 'Diez frases para ver si el teléfono te está quitando tiempo, descanso o concentración.',
+        'tipo' => 'Publicado y adaptado en España con 281 adultos. La «adicción al móvil» no es un diagnóstico oficial.',
+        'intro' => 'Marca de 1 a 6 tu acuerdo con cada frase: 1 es «totalmente en desacuerdo» y 6, «totalmente de acuerdo».',
+        'op' => ['1', '2', '3', '4', '5', '6'],
+        'items' => [
+            'Debido al uso del smartphone he perdido tareas/actividades/trabajos/etc. previamente planificados',
+            'Debido al uso del smartphone he tenido problemas de concentración (en clase, en el trabajo, etc.), mientras hacía mis tareas (deberes, etc.) o mientras trabajaba',
+            'Debido al uso del smartphone he sentido dolor en alguna de mis muñecas o detrás del cuello (por ejemplo, en la nuca), etc.',
+            'No puedo estar sin mi smartphone', 'Me siento impaciente e inquieto cuando no tengo mi smartphone', 'Tengo mi smartphone en mente incluso cuando no lo uso',
+            'No dejaré de usar mi smartphone incluso si mi vida cotidiana está realmente afectada por éste',
+            'Estoy comprobando constantemente mi smartphone para no perderme conversaciones con otras personas en las redes sociales (como Twitter, Facebook, etc.)',
+            'Uso mi smartphone más de lo que había previsto inicialmente', 'La gente de mi alrededor me dice que uso demasiado mi smartphone',
+        ],
+        'cita' => 'Smartphone Addiction Scale, versión corta (SAS-SV). Adaptación española: Lopez-Fernandez O. Addict Behav 2017;64:275-280. Ítems tomados de García-Manglano J, et al. Int J Environ Res Public Health 2022;19:358. doi:10.3390/ijerph19010358. Licencia Creative Commons Atribución 4.0 (CC BY 4.0).',
+    ],
+    'desgaste' => [
+        'grupo' => 'bienestar', 'titulo' => 'Desgaste laboral (CBI)', 'icono' => 'clock', 'color' => '#C4553D', 'min' => 3, 'caps' => [71],
+        'desc' => 'Mide el agotamiento, en general y por el trabajo. Trece preguntas, para quien trabaja.',
+        'tipo' => 'Publicado y validado en España con trabajadores de enseñanza, sanidad, servicios sociales e industria.',
+        'intro' => 'Señala con qué frecuencia te ocurre.',
+        'op' => ['Nunca', 'Solo alguna vez', 'Algunas veces', 'Muchas veces', 'Siempre'],
+        'items' => [
+            '¿Con qué frecuencia te sientes cansado?', '¿Con qué frecuencia estás físicamente agotado?', '¿Con qué frecuencia estás psicológicamente agotado?', '¿Con qué frecuencia piensas «no puedo más»?', '¿Con qué frecuencia te sientes agotado?', '¿Con qué frecuencia te sientes débil y susceptible de enfermar?',
+            '¿Tu trabajo es emocionalmente agotador?', '¿Te sientes quemado por tu trabajo?', '¿Te sientes frustrado por tu trabajo?', '¿Te sientes agotado al final de tu jornada laboral?', '¿Por la mañana te agota pensar en otro día de trabajo?', '¿Sientes que cada hora de trabajo es agotadora?', '¿Tienes suficiente energía para la familia y los amigos durante el tiempo libre?',
+        ],
+        'cita' => 'Copenhagen Burnout Inventory (CBI), escalas personal y de trabajo. Kristensen TS, et al. (2005); de dominio público. Versión española: Molinero Ruiz E, Basart Gómez-Quintero H, Moncada Lluis S. Rev Esp Salud Publica 2013;87:165-179. No se incluye la tercera escala, sobre el trato con clientes.',
+    ],
 ];
 
 const PR_GRUPOS = [
     'inicio' => ['Empieza por aquí', ''],
     'rasgos' => ['Personalidad y rasgos', 'Describen una forma de ser. Ninguno es una enfermedad.'],
     'trastornos' => ['Cribado de trastornos', 'Indican si conviene consultar. No diagnostican.'],
-    'bienestar' => ['Bienestar', 'Para ver cómo evolucionas con el tiempo.'],
+    'bienestar' => ['Bienestar y vida diaria', 'Para ver cómo estás y cómo evolucionas.'],
 ];
 
 function pr_aviso(): string {
@@ -284,7 +349,7 @@ function pr_crisis(): string {
 }
 
 function page_pruebas_index(): void {
-    layout_start('Pruebas de orientación', 'Test general de orientación y cuestionarios de personalidad, autoestima, TDAH, autismo, ansiedad, depresión, trauma y alcohol, con sus límites explicados.');
+    layout_start('Pruebas de orientación', 'Test general de orientación y cuestionarios de personalidad, autoestima, TDAH, autismo, ansiedad, depresión, trauma, alcohol, juego, tabaco, móvil y desgaste laboral, con sus límites explicados.');
     echo '<div class="page wide"><h1>Pruebas de orientación</h1><p class="lead">¿Es una forma de ser o algo que conviene consultar? Empieza por el test general: te dirá qué áreas destacan y qué prueba hacer después.</p>' . pr_aviso();
     foreach (PR_GRUPOS as $g => [$gt, $gd]) {
         echo '<h2 class="vx-h2">' . h($gt) . '</h2>' . ($gd ? '<p class="muted">' . h($gd) . '</p>' : '') . '<div class="vx-grid">';
@@ -292,6 +357,7 @@ function page_pruebas_index(): void {
             echo '<a class="vx-card' . ($slug === 'general' ? ' pr-first' : '') . '" href="' . h(url('pruebas/' . $slug)) . '" style="--pc:' . $p['color'] . '"><span class="vx-ico">' . icon($p['icono'], 28) . '</span><strong>' . h($p['titulo']) . '</strong><span>' . h($p['desc']) . ' ' . $p['min'] . ' min.</span></a>';
         echo '</div>';
     }
+    echo '<h2 class="vx-h2">Y además</h2><div class="vx-grid"><a class="vx-card" href="' . h(url('laboratorio')) . '" style="--pc:#2F7F86"><span class="vx-ico">' . icon('flask', 28) . '</span><strong>Laboratorio</strong><span>Seis experimentos clásicos para probar tu atención, tu memoria y tus reflejos.</span></a><a class="vx-card" href="' . h(url('consulta')) . '" style="--pc:#3E6FA8"><span class="vx-ico">' . icon('stethoscope', 28) . '</span><strong>Hoja para la consulta</strong><span>Ordena lo que te pasa e imprímelo para tu médico o psicólogo.</span></a></div>';
     echo '<h2 class="vx-h2">Trastornos sin prueba en esta guía</h2><p>Del trastorno obsesivo-compulsivo, el bipolar, los de la personalidad, los de la conducta alimentaria y la psicosis no hay cuestionario aquí: o tienen derechos reservados, o fallan mucho, o pueden hacer daño a quien los rellena a solas. Sus señales y qué hacer están en los capítulos <a href="' . h(url('capitulo/55')) . '">55</a>, <a href="' . h(url('capitulo/56')) . '">56</a>, <a href="' . h(url('capitulo/57')) . '">57</a>, <a href="' . h(url('capitulo/59')) . '">59</a> y <a href="' . h(url('capitulo/61')) . '">61</a>.</p>';
     echo '<h2 class="vx-h2">¿Y los niños?</h2><p>Estas pruebas son para adultos. En los niños cuentan lo que observan la familia y el colegio y la comparación con otros de su edad: mira las señales en los capítulos <a href="' . h(url('capitulo/43')) . '">43 (TDAH)</a> y <a href="' . h(url('capitulo/44')) . '">44 (autismo)</a>, y consulta con el pediatra.</p>' . pr_crisis() . '</div>';
     layout_end();
@@ -311,7 +377,7 @@ function page_prueba(string $slug): void {
     echo '<div class="page" style="--pc:' . $p['color'] . '"><nav class="crumbs">' . icon('list', 18) . '<a href="' . h(url('pruebas')) . '">Pruebas de orientación</a></nav><h1>' . h($p['titulo']) . '</h1>';
     echo '<p class="lead">' . h($p['desc']) . '</p><p class="pr-tipo"><strong>Qué tipo de prueba es:</strong> ' . h($p['tipo']) . '</p>' . pr_aviso();
     echo '<noscript><p><strong>Esta prueba necesita JavaScript</strong> para calcular el resultado en tu dispositivo.</p></noscript>';
-    echo '<form id="prueba" data-prueba="' . $slug . '" data-base="' . h(url('')) . '" data-acuerdo="' . implode(',', $p['acuerdo'] ?? []) . '" data-sombra="' . implode(',', $p['sombra'] ?? []) . '"' . (count($p['op']) === 7 ? ' class="siete"' : '') . ' autocomplete="off" novalidate><p class="pr-intro">' . h($p['intro']) . '</p>';
+    echo '<form id="prueba" data-prueba="' . $slug . '" data-base="' . h(url('')) . '" data-acuerdo="' . implode(',', $p['acuerdo'] ?? []) . '" data-sombra="' . implode(',', $p['sombra'] ?? []) . '"' . (count($p['op']) >= 6 && $p['op'][0] === '1' ? ' class="siete"' : '') . ' autocomplete="off" novalidate><p class="pr-intro">' . h($p['intro']) . '</p>';
     foreach ($p['items'] as $i => $t) pr_pregunta('q' . $i, $i + 1, $t, $p['opsi'][$i] ?? $p['op'], $p['sombra'][$i] ?? null);
     foreach ($p['extra'] ?? [] as $k => [$id, $t, $ops]) pr_pregunta($id, count($p['items']) + $k + 1, $t, $ops);
     if ($slug === 'animo') echo '<div id="pr-riesgo" role="alert" hidden><div class="box box-alerta"><p><strong>Lo que has marcado en la última pregunta es importante.</strong> No tienes que pasar por esto a solas. Llama ahora al <a href="tel:024">024</a>, gratuito y disponible las 24 horas, y díselo a alguien de confianza. Si estás en peligro, llama al <a href="tel:112">112</a>.</p></div></div>';

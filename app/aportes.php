@@ -55,8 +55,9 @@ function ap_all(): array {
     $all = $raw ? (json_decode($raw, true) ?: []) : [];
     // El 22-12-2026 se insertaron cuatro capítulos: las aportaciones anteriores a los capítulos 42-49 pasan a 46-53.
     foreach ($all as &$a) if (($a['fecha'] ?? '') < '2026-12-22' && preg_match('/^c(4[2-9])$/', (string)($a['page'] ?? ''), $m)) $a['page'] = 'c' . ((int)$m[1] + 4);
-    // El 28-12-2026 el epílogo pasó del capítulo 53 al 63.
-    foreach ($all as &$b) if (($b['fecha'] ?? '') < '2026-12-28' && ($b['page'] ?? '') === 'c53') $b['page'] = 'c63';
+    // El 28-12-2026 el epílogo pasó del capítulo 53 al 63 y, el mismo día, al 73.
+    foreach ($all as &$b) if (($b['fecha'] ?? '') < '2026-12-28' && ($b['page'] ?? '') === 'c53') $b['page'] = 'c73';
+    foreach ($all as &$c) if (str_starts_with($c['fecha'] ?? '', '2026-12-28') && ($c['page'] ?? '') === 'c63' && $c['fecha'] < '2026-12-28T10:13') $c['page'] = 'c73';
     return $all;
 }
 function ap_published(string $page): array {

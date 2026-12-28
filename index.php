@@ -6,6 +6,7 @@ require __DIR__ . '/app/layout.php';
 require __DIR__ . '/app/visual.php';
 require __DIR__ . '/app/aportes.php';
 require __DIR__ . '/app/pruebas.php';
+require __DIR__ . '/app/laboratorio.php';
 
 header('X-Content-Type-Options: nosniff');
 header('Referrer-Policy: strict-origin-when-cross-origin');
@@ -17,6 +18,9 @@ if ($route === '') { page_home(); exit; }
 if (preg_match('#^capitulo/(\d+)$#', $route, $m)) { ($it = find_cap((int)$m[1])) ? page_item($it) : page_404(); exit; }
 if ($route === 'visual') { page_visual_index(); exit; }
 if (preg_match('#^visual/([a-z]+)$#', $route, $m)) { page_visual($m[1]); exit; }
+if ($route === 'laboratorio') { page_lab_index(); exit; }
+if (preg_match('#^laboratorio/([a-z]+)$#', $route, $m)) { page_lab($m[1]); exit; }
+if ($route === 'consulta') { page_consulta(); exit; }
 if ($route === 'pruebas') { page_pruebas_index(); exit; }
 if (preg_match('#^pruebas/([a-z]+)$#', $route, $m)) { page_prueba($m[1]); exit; }
 if (preg_match('#^pagina/([a-z0-9-]+)$#', $route, $m)) { ($it = find_slug($m[1])) ? page_item($it) : page_404(); exit; }
@@ -97,8 +101,8 @@ function page_home(): void {
     <section class="sister" style="border-left-color:#2F7F86">
       <span class="vx-ico" style="--pc:#2F7F86"><?= icon('compass', 30) ?></span>
       <div><h2>¿Es normal o conviene consultarlo?</h2>
-      <p>Un test general y doce cuestionarios sobre personalidad, autoestima, alta sensibilidad, TDAH, autismo, ansiedad, ánimo, trauma, alcohol y más, con sus límites bien explicados. Orientan, no diagnostican, y tus respuestas no salen de tu dispositivo.</p>
-      <a class="btn" href="<?= h(url('pruebas')) ?>"><?= icon('list', 18) ?> Ver las pruebas</a></div>
+      <p>Un test general y dieciséis cuestionarios sobre personalidad, autoestima, alta sensibilidad, TDAH, autismo, ansiedad, ánimo, trauma, alcohol, juego, tabaco, desgaste laboral y más, con sus límites bien explicados. Orientan, no diagnostican, y tus respuestas no salen de tu dispositivo.</p>
+      <a class="btn" href="<?= h(url('pruebas')) ?>"><?= icon('list', 18) ?> Ver las pruebas</a> <a class="btn" href="<?= h(url('laboratorio')) ?>"><?= icon('flask', 18) ?> Entrar al laboratorio</a></div>
     </section>
 
     <section class="band">
@@ -122,10 +126,10 @@ function page_home(): void {
 
     <section class="band">
       <h2>El libro, de principio a fin</h2>
-      <p class="intro">Ocho partes y 63 capítulos, del funcionamiento de una neurona a cómo estudiar, pensar mejor y cuidar el cerebro.</p>
+      <p class="intro">Nueve partes y 73 capítulos, del funcionamiento de una neurona a cómo estudiar, pensar mejor y cuidar el cerebro.</p>
       <div class="journey">
         <?php
-        $plan = [['i', 'El órgano y sus piezas'], ['ii', 'Percibir el mundo'], ['iii', 'Mover y sentir'], ['iv', 'Pensar'], ['v', 'El cerebro a lo largo de la vida'], ['vi', 'Cuando algo falla'], ['vii', 'Cuidar el cerebro'], ['viii', 'Personalidad y salud mental']];
+        $plan = [['i', 'El órgano y sus piezas'], ['ii', 'Percibir el mundo'], ['iii', 'Mover y sentir'], ['iv', 'Pensar'], ['v', 'El cerebro a lo largo de la vida'], ['vi', 'Cuando algo falla'], ['vii', 'Cuidar el cerebro'], ['viii', 'Personalidad y salud mental'], ['ix', 'Otras enfermedades y cómo pedir ayuda']];
         $parts = [];
         foreach (items() as $it) if ($it['kind'] === 'parte' && preg_match('/^parte-([ivx]+)-/', $it['slug'], $mm)) $parts[$mm[1]] = $it;
         foreach ($plan as [$r, $label]):
@@ -196,6 +200,9 @@ function page_item(array $it): void {
           <?php endif; ?>
           <?php if ($it['kind'] === 'cap' && ($prs = array_filter(PRUEBAS, fn($p) => in_array((int)$it['num'], $p['caps'], true)))): ?>
             <div class="vx-links"><?php foreach ($prs as $slug => $p): ?><a href="<?= h(url('pruebas/' . $slug)) ?>" style="--pc:<?= $p['color'] ?>"><span class="vx-ico"><?= icon($p['icono'], 22) ?></span><span><small>Prueba de orientación</small><strong><?= h($p['titulo']) ?></strong></span></a><?php endforeach; ?></div>
+          <?php endif; ?>
+          <?php if ($it['kind'] === 'cap' && ($labs = array_filter(LABS, fn($l) => in_array((int)$it['num'], $l['caps'], true)))): ?>
+            <div class="vx-links"><?php foreach ($labs as $slug => $l): ?><a href="<?= h(url('laboratorio/' . $slug)) ?>" style="--pc:<?= $l['color'] ?>"><span class="vx-ico"><?= icon($l['icono'], 22) ?></span><span><small>Experimento</small><strong><?= h($l['titulo']) ?></strong></span></a><?php endforeach; ?></div>
           <?php endif; ?>
           <div class="prose"><?= $r['html'] ?></div>
           <?php if ($it['kind'] !== 'parte'): $cita = 'SMASP. El cerebro: guía de referencia 2026. ' . ($it['kind'] === 'cap' ? 'Capítulo ' . $it['num'] . '. ' : '') . $it['title'] . '.' . ($it['rev'] ? ' Revisado el ' . fecha_es($it['rev']) . '.' : '') . ' https://cerebro.smasp.org' . item_url($it); ?>
@@ -331,7 +338,7 @@ function page_sitemap(): void {
     header('Content-Type: application/xml; charset=utf-8');
     $host = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' ? 'https' : 'http') . '://' . ($_SERVER['HTTP_HOST'] ?? 'localhost');
     echo '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';
-    foreach (array_merge(['', 'indice', 'visual', 'pruebas'], array_map(fn($k) => 'pruebas/' . $k, array_keys(PRUEBAS)), array_map(fn($k) => 'visual/' . $k, array_keys(VISUALS))) as $p) echo '<url><loc>' . h($host . url($p)) . '</loc></url>';
+    foreach (array_merge(['', 'indice', 'visual', 'pruebas', 'laboratorio', 'consulta'], array_map(fn($k) => 'pruebas/' . $k, array_keys(PRUEBAS)), array_map(fn($k) => 'laboratorio/' . $k, array_keys(LABS)), array_map(fn($k) => 'visual/' . $k, array_keys(VISUALS))) as $p) echo '<url><loc>' . h($host . url($p)) . '</loc></url>';
     foreach (items() as $it) echo '<url><loc>' . h($host . item_url($it)) . '</loc>' . ($it['rev'] ? '<lastmod>' . h($it['rev']) . '</lastmod>' : '') . '</url>';
     echo '</urlset>';
 }

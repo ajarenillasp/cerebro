@@ -34,6 +34,8 @@ La demencia no es una enfermedad, sino un **síndrome**: un deterioro de la memo
 
 ## La enfermedad de Parkinson
 
+Aquí va lo esencial; el capítulo 63 la explica con más detalle.
+
 Es la segunda enfermedad neurodegenerativa más frecuente. Se pierden las neuronas de dopamina de la sustancia negra (capítulo 11) y se acumula alfa-sinucleína en los cuerpos de Lewy.
 
 - **Síntomas motores:** temblor en reposo (no siempre), lentitud de movimientos, rigidez, alteración de la marcha y, con el tiempo, inestabilidad.
@@ -41,6 +43,8 @@ Es la segunda enfermedad neurodegenerativa más frecuente. Se pierden las neuron
 - **Tratamiento:** la levodopa sigue siendo el fármaco más eficaz; hay otros agonistas e inhibidores. La **estimulación cerebral profunda** y las bombas de infusión continua ayudan en fases avanzadas. El **ejercicio** regular (caminar, bicicleta, baile, tai chi) mejora la movilidad. Evidencia: **A-B**.
 
 ## Otras enfermedades neurológicas importantes
+
+La esclerosis múltiple se desarrolla en el capítulo 64, y la ELA, en el capítulo 65.
 
 - **Esclerosis lateral amiotrófica (ELA):** degeneración de las neuronas motoras, con debilidad progresiva. En España, la Ley 3/2024 («ley ELA») reconoce cuidados y apoyos específicos.
 - **Esclerosis múltiple:** no es degenerativa en origen, sino una enfermedad autoinmune que daña la mielina (capítulo 2). Suele empezar entre los 20 y los 40 años, más en mujeres, con brotes de síntomas neurológicos. Los tratamientos modificadores han transformado su pronóstico en las últimas décadas.

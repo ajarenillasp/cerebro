@@ -27,7 +27,7 @@ El **AUDIT** de la Organización Mundial de la Salud es el cribado más utilizad
 
 ## Otras sustancias
 
-- **Tabaco:** de las adicciones más fuertes. El apoyo profesional y los tratamientos (sustitutos de nicotina, vareniclina, citisina) multiplican las posibilidades de dejarlo.
+- **Tabaco:** de las adicciones más fuertes. El apoyo profesional y los tratamientos (sustitutos de nicotina, vareniclina, citisina) aumentan mucho las posibilidades de dejarlo. Mide tu dependencia con el [test de Fagerström](/pruebas/tabaco).
 - **Cannabis:** crea dependencia en una parte de los consumidores y, en consumos altos, se asocia a psicosis (capítulo 61).
 - **Tranquilizantes y opioides con receta:** la dependencia puede aparecer siguiendo el tratamiento. No es culpa de la persona; hay que revisarlo con el médico.
 - **Cocaína y estimulantes:** riesgo de infarto e ictus, incluso en jóvenes.
@@ -38,13 +38,13 @@ El **AUDIT** de la Organización Mundial de la Salud es el cribado más utilizad
 
 ## Juego de apuestas
 
-Es la adicción sin sustancia mejor establecida. Afecta en todo el mundo al **1,4 %** de los adultos, y a cerca del **16 %** de quienes juegan a casinos o tragaperras en línea (Tran y cols., 2024). Señales: apostar para recuperar lo perdido, mentir sobre el dinero, pedir préstamos.
+Es la adicción sin sustancia mejor establecida. Afecta en todo el mundo al **1,4 %** de los adultos, y a cerca del **16 %** de quienes juegan a casinos o tragaperras en línea (Tran y cols., 2024). Señales: apostar para recuperar lo perdido, mentir sobre el dinero, pedir préstamos. Puedes valorarlo con el [PGSI](/pruebas/juego), validado en España.
 
 En España puedes **prohibirte el acceso** inscribiéndote en el Registro General de Interdicciones de Acceso al Juego, un trámite gratuito.
 
 ## Videojuegos, móvil y compras
 
-La CIE-11 reconoce el **trastorno por uso de videojuegos**, que exige pérdida de control y perjuicio grave, por lo general durante un año. Jugar muchas horas no basta. La «adicción» al móvil o a las redes no es un diagnóstico oficial; la pregunta útil es qué está desplazando: sueño, estudios, amigos.
+La CIE-11 reconoce el **trastorno por uso de videojuegos**, que exige pérdida de control y perjuicio grave, por lo general durante un año. Jugar muchas horas no basta. La «adicción» al móvil o a las redes no es un diagnóstico oficial; la pregunta útil es qué está desplazando: sueño, estudios, amigos. Si quieres medir tu uso del móvil, prueba la [SAS-SV](/pruebas/movil).
 
 ## Lo que funciona
 
