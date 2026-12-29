@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-28 -->
+<!-- revisado: 2026-12-29 -->
 
 # Los trastornos de la conducta alimentaria
 
@@ -29,6 +29,23 @@ Dejar de comer con los demás, irse al baño siempre después de las comidas, el
 ## Tratamiento
 
 Lo lleva un equipo de medicina, psicología y nutrición. En adolescentes con anorexia, el tratamiento **basado en la familia** es de primera elección; en bulimia y atracón, la **terapia cognitivo-conductual** específica. La recuperación es posible aunque lleve tiempo, y las recaídas forman parte del camino.
+
+### Qué dice la investigación
+
+En adolescentes con anorexia, la terapia centrada en la familia es la opción ambulatoria con mejor respaldo cuando urge la recuperación física (Austin y cols., 2025). Una revisión Cochrane advierte de que los estudios son pocos y de calidad limitada (Fisher y cols., 2019). Dicho de otro modo: funciona para muchas familias, y no hay que sentirse fracasado si hace falta otra cosa.
+
+En esa terapia los padres **no son culpables, son parte del equipo**. Al principio se hacen cargo de las comidas y, a medida que mejora, devuelven la autonomía.
+
+### Mitos que hacen daño
+
+- **«Es por las redes sociales.»** Influyen, pero no bastan: hay genética, ansiedad, perfeccionismo, acoso, dietas.
+- **«Es cosa de chicas jóvenes.»** También hay hombres, personas mayores y personas de cualquier peso. En los hombres se detecta tarde porque a veces se presenta como obsesión por el músculo.
+- **«Si come, ya está curada.»** Lo físico mejora antes que los pensamientos. Dejar el tratamiento en ese momento favorece la recaída.
+- **«No hables del tema, que le das ideas.»** Hablar con cariño ayuda. Lo que no ayuda es comentar cuerpos, dietas o platos, los suyos o los nuestros.
+
+### Dónde pedir ayuda
+
+Tu médico de familia o pediatra es la puerta de entrada, y puede derivar a las unidades especializadas de tu comunidad. Las asociaciones de familiares orientan también cuando la persona aún no quiere ir.
 
 ::: {custom-style="Recuadro Alerta"}
 **Son enfermedades con riesgo vital.** La mortalidad en la anorexia es casi seis veces la de la población de la misma edad (Arcelus y cols., 2011). Desmayos, palpitaciones, vómitos repetidos, debilidad intensa, dejar de beber o ideas de suicidio son motivo de **urgencias**: **112** o **024**.

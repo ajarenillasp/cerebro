@@ -40,3 +40,22 @@ Soledad;Aumento de la probabilidad de muerte asociado a la soledad;26;%;Metanál
 Empleo y salud mental;Más empleo con programas de apoyo individual;63;%;Metanálisis de ensayos;Frederick, PLoS One 2019;10.1371/journal.pone.0212208
 Método científico;Estudios de psicología que se confirmaron al repetirlos;36;%;100 estudios;Open Science Collaboration, Science 2015;10.1126/science.aac4716
 Método científico;Equipos que analizaron los mismos datos de resonancia;70;equipos;9 hipótesis;Botvinik-Nezer, Nature 2020;10.1038/s41586-020-2314-9
+Depresión;Recaída en un año al dejar el antidepresivo;56;%;478 personas en atención primaria;Lewis, N Engl J Med 2021;10.1056/NEJMoa2106356
+Depresión;Recaída en un año al mantener el antidepresivo;39;%;478 personas en atención primaria;Lewis, N Engl J Med 2021;10.1056/NEJMoa2106356
+Esquizofrenia;Recaída a los 7-12 meses con antipsicótico;24;%;30 ensayos;Ceraso, Cochrane Database Syst Rev 2020;10.1002/14651858.CD008016.pub3
+Esquizofrenia;Recaída a los 7-12 meses con placebo;61;%;30 ensayos;Ceraso, Cochrane Database Syst Rev 2020;10.1002/14651858.CD008016.pub3
+Alcohol;Personas a tratar con acamprosato para evitar que una vuelva a beber;11;personas;118 ensayos;McPheeters, JAMA 2023;10.1001/jama.2023.19761
+Ictus;Depresión tras un ictus;27;%;77 estudios;Liu, PLoS Med 2023;10.1371/journal.pmed.1004200
+Afecciones infantiles;Trastornos mentales en niños y adolescentes;13,4;%;Mundo, 41 estudios;Polanczyk, J Child Psychol Psychiatry 2015;10.1111/jcpp.12381
+Afecciones infantiles;Parálisis cerebral en países de renta alta;1,6;por 1.000 nacidos;Metanálisis;McIntyre, Dev Med Child Neurol 2022;10.1111/dmcn.15346
+Salud mental;Trastornos mentales que empiezan antes de los 14 años;34,6;%;192 estudios;Solmi, Mol Psychiatry 2022;10.1038/s41380-021-01161-7
+Salud mental;Trastornos mentales que empiezan antes de los 25 años;62,5;%;192 estudios;Solmi, Mol Psychiatry 2022;10.1038/s41380-021-01161-7
+Autolesiones;Repetición con terapia dialéctico-conductual en adolescentes;30;%;4 ensayos, 270 adolescentes;Witt, Cochrane Database Syst Rev 2021;10.1002/14651858.CD013667.pub2
+Autolesiones;Repetición con otros tratamientos en adolescentes;43;%;4 ensayos, 270 adolescentes;Witt, Cochrane Database Syst Rev 2021;10.1002/14651858.CD013667.pub2
+Dolor;Fibromialgia en la población general;1,78;%;Metanálisis;Heidari, Rheumatol Int 2017;10.1007/s00296-017-3725-2
+Fatiga;Encefalomielitis miálgica o fatiga crónica;0,68;%;Metanálisis;Lim, J Transl Med 2020;10.1186/s12967-020-02269-0
+Enfermedades raras;Población con alguna enfermedad rara;3,5;% como mínimo;Base de datos Orphanet;Nguengang Wakap, Eur J Hum Genet 2020;10.1038/s41431-019-0508-0
+Pruebas;Dolor de cabeza tras punción lumbar con aguja atraumática;4,2;%;110 ensayos;Nath, Lancet 2018;10.1016/S0140-6736(17)32451-0
+Pruebas;Dolor de cabeza tras punción lumbar con aguja convencional;11,0;%;110 ensayos;Nath, Lancet 2018;10.1016/S0140-6736(17)32451-0
+Pruebas;Hallazgo casual potencialmente serio en resonancia cerebral;1,4;%;Adultos sin síntomas;Gibson, BMJ 2018;10.1136/bmj.k4577
+Ciática;Recuperación percibida al año, con o sin cirugía temprana;95;%;283 personas;Peul, N Engl J Med 2007;10.1056/NEJMoa064039

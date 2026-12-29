@@ -50,6 +50,22 @@ Las motas que flotan suelen ser del ojo y benignas. Si aparecen **muchas de golp
 
 La mayoría no. Ve a **urgencias** si hubo pérdida de conocimiento, vómitos repetidos, somnolencia, confusión, convulsión, dolor que aumenta o tomas anticoagulantes (capítulos 39 y 74).
 
+### ¿Duele una punción lumbar? ¿Puede dejarme paralítico? {.normal}
+
+Molesta poco con anestesia y se pincha por debajo de donde termina la médula, así que no puede paralizarte por tocarla. Lo más común después es un dolor de cabeza al ponerse de pie (capítulo 84).
+
+### El informe de mi resonancia dice «lesiones inespecíficas» {.normal}
+
+Es muy común y casi siempre carece de importancia. Un informe describe imágenes; quien te explora decide si significan algo (capítulo 84).
+
+### ¿El dolor que dura meses significa que algo se está dañando? {.consulta}
+
+No siempre. En el dolor crónico, la alarma se queda sensibilizada y suena sin daño nuevo. Tiene tratamiento, y moverse con dosis suele ayudar (capítulo 87).
+
+### Llevo meses agotado desde una infección {.consulta}
+
+Pide una revisión. Si empeoras uno o dos días **después** de esforzarte, no te fuerces: hay que dosificar la energía (capítulo 87).
+
 ## Memoria y concentración
 
 ### Olvido nombres y palabras, ¿es alzhéimer? {.normal}
@@ -76,6 +92,18 @@ Ya existe, y es bastante preciso en personas **con síntomas**. No se recomienda
 
 Casi nunca de forma directa. Tener un padre afectado sube el riesgo, pero no lo decide. Las formas hereditarias puras son muy raras y empiezan pronto, a menudo antes de los 60 (capítulo 38).
 
+### Mi madre con demencia me acusa de robarle {.normal}
+
+Es frecuente y no es personal: olvida dónde guardó algo y su cerebro rellena el hueco. «Vamos a buscarlo» funciona mejor que defenderse (capítulo 86).
+
+### Está mucho más confusa desde ayer {.urgente}
+
+Un empeoramiento en horas o días no es la demencia: suele ser una infección, un medicamento u otra enfermedad. Acude a **urgencias** (capítulo 86).
+
+### Anda arrastrando los pies, se le escapa la orina y piensa lento {.consulta}
+
+Puede ser una **hidrocefalia de presión normal**, una de las pocas causas de deterioro que a veces mejora con una operación (capítulo 91).
+
 ## Ansiedad y ánimo
 
 ### ¿Cómo paro un ataque de ansiedad? {.normal}
@@ -97,6 +125,14 @@ De dos a seis semanas. Los efectos molestos suelen llegar antes y pasar en días
 ### ¿Los antidepresivos enganchan? {.normal}
 
 No crean adicción: no hay ansia ni necesidad de subir la dosis. Pero el cuerpo se acostumbra y hay que **retirarlos poco a poco** (capítulo 72).
+
+### ¿Puedo dejar el antidepresivo si ya estoy bien? {.consulta}
+
+Puedes plantearlo tras unos meses de estar bien, con tu médico y bajando despacio. Algunas personas recaen y otras no (capítulos 57 y 90).
+
+### El antidepresivo me ha quitado el deseo sexual {.consulta}
+
+Es un efecto común y tiene solución: ajustar la dosis, cambiar o añadir algo. No lo dejes por tu cuenta y no te calles (capítulo 90).
 
 ### ¿Es malo tomar ansiolíticos cada noche? {.consulta}
 
@@ -169,6 +205,18 @@ Querer intimidad es normal. Consulta si deja a **todos** sus amigos, bajan mucho
 ### ¿Qué hago si tiene una convulsión por fiebre? {.urgente}
 
 Túmbalo de lado, no le sujetes ni le metas nada en la boca, y mira el reloj. **112** si pasa de cinco minutos, si es la primera o si no se recupera bien. Asustan mucho y casi siempre son benignas.
+
+### Mi hijo de siete años aún moja la cama {.normal}
+
+Es frecuente y no lo hace adrede: no le castigues. A partir de los seis o siete se puede tratar, por ejemplo con una alarma nocturna. Consulta si moja también de día o tiene mucha sed (capítulo 88).
+
+### He descubierto que mi hija se hace daño {.consulta}
+
+Mantén la calma, dile que te importa y pide cita **esta semana**. Pregúntale también si piensa en suicidarse; si la respuesta es sí, llama hoy al **024** o al **112** (capítulo 89).
+
+### Mi bebé hace sacudidas en serie al despertar {.urgente}
+
+Grábalo y acude **hoy** a urgencias. Pueden ser espasmos infantiles, y tratarlos pronto importa mucho (capítulo 88).
 
 ## Vida diaria
 

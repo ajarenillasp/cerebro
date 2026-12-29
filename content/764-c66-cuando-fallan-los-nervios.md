@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-28 -->
+<!-- revisado: 2026-12-29 -->
 
 # Cuando fallan los nervios: neuropatías, parálisis facial y Guillain-Barré
 
@@ -32,6 +32,22 @@ Causas principales: **diabetes**, alcohol, falta de **vitamina B12**, quimiotera
 ::: {custom-style="Recuadro Alerta"}
 **Ciática y urgencias.** Acude enseguida si además no puedes orinar o se te escapa la orina o las heces, se te duerme la zona de la silla de montar o pierdes fuerza en las dos piernas. Puede ser una compresión que hay que operar en horas.
 :::
+
+## La ciática, con números
+
+En un ensayo, 283 personas con ciática intensa de 6 a 12 semanas se operaron pronto o esperaron con tratamiento. Operarse alivió **antes** el dolor de la pierna. Pero al año el resultado era el mismo: el **95 %** se consideraba recuperado en ambos grupos, y seis de cada diez del segundo nunca pasaron por el quirófano (Peul y cols., 2007). Si no hay urgencia ni pérdida de fuerza, esperar es una opción razonable; operarse para ganar tiempo, también.
+
+**Reposo en cama, el mínimo.** Moverse dentro de lo tolerable acelera la recuperación. La resonancia solo hace falta si hay señales de alarma o se piensa en intervenir: muchas personas **sin dolor** tienen hernias.
+
+## Qué pregunta el médico ante una neuropatía
+
+- ¿Empezó en los pies y en ambos lados, o en un solo nervio?
+- ¿Ha ido en días, meses o años?
+- ¿Hay debilidad, mareo al levantarse o problemas de sudor?
+- ¿Diabetes, alcohol, quimioterapia, dieta vegana sin suplementos, metformina durante años?
+- ¿Alguien en la familia con pies muy arqueados o dificultad para caminar?
+
+**El electromiograma** mide cómo conducen los nervios. Puede ser normal si se dañan solo las **fibras finas**, las del dolor y la temperatura: que salga bien no significa que no pase nada.
 
 ## La parálisis facial de Bell
 

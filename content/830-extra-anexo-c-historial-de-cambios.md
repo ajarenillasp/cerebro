@@ -2,6 +2,13 @@
 
 # Anexo C. Historial de cambios {.unnumbered}
 
+## 29 de diciembre de 2026, segunda revisión {.unnumbered}
+
+- Nueva **Parte XII, Temas a fondo** (capítulos 84 a 91): pruebas médicas, vida tras un daño cerebral, cuidar a una persona con demencia, dolor crónico y fatiga, infancia, adolescencia, medicamentos y enfermedades raras.
+- Ampliados catorce capítulos: 53, 55 a 64, 66 y 69, con preguntas frecuentes, tratamientos paso a paso y resultados de ensayos; y remisiones nuevas en 36, 38 y 39.
+- Corregido el capítulo 62: el mayor ensayo de fisioterapia especializada en el trastorno neurológico funcional no mejoró la función física al año, y ahora se dice.
+- Doce preguntas nuevas en el capítulo 73.
+
 ## 29 de diciembre de 2026 {.unnumbered}
 
 - Nueva **Parte X, Guía práctica para el día a día** (capítulos 73 a 78): preguntas frecuentes, primeros auxilios, cómo aconsejar, vivir con un diagnóstico, el cerebro de la mujer y suplementos.

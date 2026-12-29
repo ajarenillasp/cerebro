@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-28 -->
+<!-- revisado: 2026-12-29 -->
 
 # Cuando el cuerpo habla: síntomas físicos sin lesión
 
@@ -23,12 +23,24 @@ El **trastorno neurológico funcional** es más común de lo que se cree: al men
 
 - **Una explicación clara y creíble.** Entender el mecanismo ya mejora a algunas personas.
 - **Un médico de referencia** con visitas programadas, en lugar de ir de prueba en prueba.
-- **Terapia cognitivo-conductual** y, en los síntomas motores, **fisioterapia especializada**.
+- **Terapia cognitivo-conductual** y, en los síntomas motores, **fisioterapia** que redirige la atención y reentrena el movimiento.
 - **Actividad gradual,** sueño y tratamiento de la ansiedad o la depresión, si las hay.
 
 ::: {custom-style="Recuadro Alerta"}
 **Primero, una valoración médica completa.** Y aunque haya un diagnóstico funcional, un síntoma nuevo o distinto merece otra. Son urgencias: dolor intenso en el pecho, dificultad brusca para respirar, debilidad repentina de un lado, desmayo o el peor dolor de cabeza de tu vida.
 :::
+
+## El trastorno neurológico funcional, de cerca
+
+El cerebro prepara cada movimiento antes de ejecutarlo. En este trastorno, la atención, la expectativa o la alarma se cuelan en ese proceso y el gesto automático se bloquea. Por eso la pierna que no responde puede moverse bien al **caminar hacia atrás** o al distraerse. No es un truco para desenmascarar a nadie: es la prueba de que la vía está intacta, y la base de la rehabilitación.
+
+**Crisis funcionales.** Parecen epilépticas y no lo son: el electroencefalograma es normal durante el episodio. Muchas personas toman durante años antiepilépticos que no necesitan. Se distinguen con un **vídeo** y, si hace falta, con un registro en el hospital.
+
+**¿Qué dice el mayor ensayo de fisioterapia?** Con 355 participantes, la fisioterapia especializada **no mejoró la función física** al año más que la habitual, aunque más personas notaron mejor sus síntomas motores (Nielsen y cols., 2024). Es una opción razonable y segura, no una solución garantizada.
+
+**Cómo pedir ayuda sin que te despachen:** «Entiendo que las pruebas son normales. ¿Qué signos le hacen pensar en un trastorno funcional? ¿Quién lo trata aquí?».
+
+El dolor crónico, la fibromialgia y el cansancio que no cede tras una infección tienen su propio capítulo: el 87.
 
 ## La prueba
 

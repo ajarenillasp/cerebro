@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-28 -->
+<!-- revisado: 2026-12-29 -->
 
 # Los trastornos de la personalidad
 
@@ -32,6 +32,22 @@ Es el más estudiado y uno de los que más sufrimiento causa. Sus señales: mied
 **El pronóstico es mejor de lo que se cree.** En un seguimiento de 16 años a 290 personas que habían estado ingresadas, entre el **78 % y el 99 %** alcanzó una remisión de los síntomas, según la duración exigida. Recuperar además una vida social y laboral plena costó más: del 40 % al 60 % (Zanarini y cols., 2012).
 
 **Tratamiento.** La base es la psicoterapia especializada, como la **terapia dialéctico-conductual** o la basada en la mentalización. Una revisión Cochrane de 75 ensayos encontró una mejoría relevante de la gravedad (Storebø y cols., 2020). Evidencia: **B**. Ningún fármaco trata el trastorno en sí; se usan para problemas asociados.
+
+**Las cuatro habilidades de la terapia dialéctico-conductual,** útiles para cualquiera:
+
+1. **Atención plena:** notar la emoción sin actuar enseguida.
+2. **Tolerar el malestar:** pasar la ola sin empeorar las cosas. Las emociones intensas suben, llegan a un máximo y bajan.
+3. **Regular emociones:** ponerles nombre, comprobar si encajan con los hechos y cuidar sueño y comida.
+4. **Relaciones:** pedir, decir que no y mantener el respeto por uno mismo.
+
+## Los demás, algo más de cerca
+
+- **Narcisista.** Detrás de la grandiosidad suele haber una autoestima frágil que depende de la admiración. Consultan sobre todo por depresión, tras un fracaso o una ruptura. El tratamiento es largo y posible.
+- **Antisocial.** Exige problemas de conducta desde antes de los 15 años. No equivale a delincuente ni a psicópata, aunque se solapan. Trabajar pronto con las familias de niños con problemas graves de conducta es lo que mejor funciona.
+- **Evitativo.** Se parece a una ansiedad social muy extendida y responde a tratamientos similares.
+- **Dependiente.** Cuesta decidir sin otra persona. Aumenta el riesgo de quedarse en relaciones dañinas.
+- **Obsesivo.** El perfeccionismo impide terminar y delegar. La persona suele venir porque su entorno no puede más.
+- **Paranoide, esquizoide y esquizotípico.** Rara vez piden ayuda. El tercero comparte genética con la esquizofrenia.
 
 ## Con qué se confunde
 

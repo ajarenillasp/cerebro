@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-28 -->
+<!-- revisado: 2026-12-29 -->
 
 # La esclerosis múltiple
 
@@ -42,6 +42,20 @@ Se diagnostica con la historia, la exploración, la **resonancia** y a menudo el
 - **Siempre:** ejercicio adaptado, rehabilitación, tratamiento del cansancio, el dolor y el ánimo, y **no fumar**.
 
 No tiene cura, pero su pronóstico ha cambiado mucho: hoy muchas personas trabajan, tienen hijos y hacen deporte. El **embarazo** es posible; hay que planificarlo, porque algunos fármacos deben cambiarse antes.
+
+## Preguntas frecuentes
+
+**¿Acabaré en silla de ruedas?** Es el primer miedo, y para la mayoría de quienes se diagnostican hoy la respuesta es no. Nadie puede dar una garantía individual, pero un tratamiento temprano cambia el curso.
+
+**¿Cómo se elige el fármaco?** Los hay de eficacia moderada y alta, en pastillas, inyecciones o infusiones. Se decide según la actividad de la enfermedad, el deseo de embarazo, otras enfermedades y los riesgos de cada uno, sobre todo **infecciones**. Hay que poner al día las vacunas antes de empezar algunos.
+
+**¿Se puede dejar algún día?** Se investiga en personas mayores con años sin actividad. En un ensayo con mayores de 55 años y enfermedad estable, reapareció actividad en dos años en el 12 % de quienes lo dejaron y en el 5 % de quienes siguieron (Corboy y cols., 2023). No es una decisión para tomar por libre.
+
+**¿Qué hago con el cansancio?** Descartar anemia, tiroides, mal sueño y depresión; repartir la energía en el día; tareas exigentes por la mañana; ambiente fresco, y **ejercicio** regular, que cansa menos de lo que se teme.
+
+**¿Sirve alguna dieta?** Ninguna ha demostrado frenar la enfermedad. Comer bien, no fumar y corregir la vitamina D si es baja sí tiene sentido.
+
+**¿Lo cuento en el trabajo?** No estás obligado. Hacerlo permite pedir adaptaciones (capítulo 76).
 
 ::: {custom-style="Recuadro Alerta"}
 **Consulta en el día o acude a urgencias** si pierdes visión en un ojo, ves doble, no controlas una pierna o no puedes orinar. Si el síntoma aparece **de golpe, en segundos**, llama al **112**: puede ser un ictus.

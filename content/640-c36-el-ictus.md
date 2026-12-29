@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-10 -->
+<!-- revisado: 2026-12-29 -->
 
 # El ictus
 
@@ -38,6 +38,8 @@ El 112 activa el **Código Ictus**: el aviso al hospital adecuado para que un eq
 - **Rehabilitación** precoz e intensiva: fisioterapia, terapia ocupacional, logopedia, aprovechando la plasticidad del cerebro (capítulo 26).
 - **Prevención de un segundo ictus:** antiagregantes o anticoagulantes según la causa, control de la tensión y del colesterol, dejar de fumar.
 - **Secuelas invisibles:** cansancio, depresión (en alrededor de un tercio de los pacientes), dificultades de atención y memoria. Merecen tratamiento.
+
+La recuperación, el lenguaje, el ánimo y la vuelta a casa se explican a fondo en el capítulo 85.
 
 ## Prevenir
 

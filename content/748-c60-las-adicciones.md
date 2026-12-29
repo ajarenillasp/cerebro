@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-28 -->
+<!-- revisado: 2026-12-29 -->
 
 # Las adicciones: alcohol, drogas, juego y pantallas
 
@@ -53,6 +53,21 @@ La CIE-11 reconoce el **trastorno por uso de videojuegos**, que exige pérdida d
 - **Fármacos:** los hay para el alcohol, el tabaco y los opioides. Se usan poco para lo que ayudan.
 - **Grupos de ayuda mutua,** como complemento.
 - **Tratar a la vez** la depresión, la ansiedad o el TDAH, si los hay.
+
+### Cuánto ayudan los fármacos
+
+- **Alcohol.** En 118 ensayos con 20.976 personas, hubo que tratar a **11** con acamprosato para evitar que una volviera a beber, y a 11 con naltrexona para evitar una recaída en el consumo intenso (McPheeters y cols., 2023). Es un beneficio parecido al de muchos fármacos de uso diario, y aun así se recetan poco.
+- **Opioides.** Con metadona o buprenorfina, la mortalidad fue **menos de la mitad** que sin tratamiento. El riesgo se dispara en las semanas siguientes a dejarlo (Santo y cols., 2021). No es «cambiar una droga por otra»: es un tratamiento que salva vidas.
+- **Tabaco.** Vareniclina, citisina o la combinación de parche con chicle o comprimidos de nicotina son las opciones más eficaces.
+- **Cocaína y cannabis.** No hay un fármaco aprobado; la psicoterapia es la base.
+
+### El plan para las ganas
+
+El deseo sube como una ola y baja, casi siempre en menos de media hora. Cuatro pasos: **aplazar** diez minutos, **alejarse** del sitio, **avisar** a alguien, **ocupar** las manos o el cuerpo. Y tener pensadas las situaciones difíciles: hambre, enfado, soledad y cansancio.
+
+### Para la familia
+
+No eres la causa ni puedes controlarlo. Sí puedes: hablar cuando esté sobrio, contar hechos y no etiquetas, no dar dinero ni tapar ausencias, reconocer cada paso, proteger a los niños y pedir ayuda para ti.
 
 Recaer no es fracasar: es frecuente en una enfermedad crónica e indica que hay que ajustar el plan.
 

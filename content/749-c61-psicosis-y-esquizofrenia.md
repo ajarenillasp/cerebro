@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-28 -->
+<!-- revisado: 2026-12-29 -->
 
 # Psicosis y esquizofrenia
 
@@ -39,6 +39,24 @@ Antes del primer episodio suele haber meses de cambios: aislarse, bajar el rendi
 - **Salud física:** el corazón, el tabaco y el peso explican buena parte de los años de vida que se pierden.
 
 Muchas personas se recuperan o llevan una vida satisfactoria con apoyo.
+
+### ¿Hay que tomar la medicación siempre?
+
+Es la pregunta más importante. En 30 ensayos con 4.249 personas, recayó entre los 7 y los 12 meses el **24 %** de quienes siguieron con el antipsicótico y el **61 %** de quienes pasaron a placebo (Ceraso y cols., 2020). Por eso, tras un primer episodio se aconseja mantenerlo como mínimo uno o dos años. Después, algunas personas pueden bajar o dejar la dosis, **muy despacio y vigiladas**. Si los efectos adversos pesan, casi siempre hay otra opción: decirlo es mejor que dejarlo a escondidas.
+
+Los antipsicóticos **inyectables** de efecto prolongado, una vez al mes o cada varios meses, evitan el olvido diario.
+
+**¿Acortan la vida?** Un seguimiento de hasta 20 años a 62.250 personas en Finlandia no encontró más ingresos por enfermedad física durante los periodos con antipsicótico (Taipale y cols., 2020). No es un ensayo, pero cuestiona una idea extendida. Vigilar el peso, el azúcar y el corazón sigue siendo obligado.
+
+### Recuperarse no es solo no oír voces
+
+- **Trabajar o estudiar con apoyo** desde el principio.
+- **Vivienda y dinero** estables.
+- **Hablar con iguales:** grupos de personas que han pasado por lo mismo, incluidos los de escuchadores de voces.
+- **Dejar el cannabis:** reduce las recaídas.
+- **Plan escrito para una crisis:** a quién llamar, qué medicación sienta bien y qué no se quiere.
+
+El estigma hace a veces más daño que los síntomas. Llamar a alguien por su nombre y no por su diagnóstico es un buen comienzo.
 
 ## Cómo ayudar
 

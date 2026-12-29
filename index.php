@@ -144,10 +144,10 @@ function page_home(): void {
 
     <section class="band">
       <h2>El libro, de principio a fin</h2>
-      <p class="intro">Once partes y 83 capítulos, del funcionamiento de una neurona a cómo estudiar, pensar mejor y cuidar el cerebro.</p>
+      <p class="intro">Doce partes y 91 capítulos, del funcionamiento de una neurona a cómo estudiar, pensar mejor y cuidar el cerebro.</p>
       <div class="journey">
         <?php
-        $plan = [['i', 'El órgano y sus piezas'], ['ii', 'Percibir el mundo'], ['iii', 'Mover y sentir'], ['iv', 'Pensar'], ['v', 'El cerebro a lo largo de la vida'], ['vi', 'Cuando algo falla'], ['vii', 'Cuidar el cerebro'], ['viii', 'Personalidad y salud mental'], ['ix', 'Otras enfermedades y cómo pedir ayuda'], ['x', 'Guía práctica para el día a día'], ['xi', 'Para profesionales e investigadores']];
+        $plan = [['i', 'El órgano y sus piezas'], ['ii', 'Percibir el mundo'], ['iii', 'Mover y sentir'], ['iv', 'Pensar'], ['v', 'El cerebro a lo largo de la vida'], ['vi', 'Cuando algo falla'], ['vii', 'Cuidar el cerebro'], ['viii', 'Personalidad y salud mental'], ['ix', 'Otras enfermedades y cómo pedir ayuda'], ['x', 'Guía práctica para el día a día'], ['xi', 'Para profesionales e investigadores'], ['xii', 'Temas a fondo']];
         $parts = [];
         foreach (items() as $it) if ($it['kind'] === 'parte' && preg_match('/^parte-([ivx]+)-/', $it['slug'], $mm)) $parts[$mm[1]] = $it;
         foreach ($plan as [$r, $label]):

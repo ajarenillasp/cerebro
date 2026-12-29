@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-10 -->
+<!-- revisado: 2026-12-29 -->
 
 # Traumatismos craneales y conmoción cerebral
 
@@ -42,6 +42,8 @@ La mayoría se recupera en **2-4 semanas**; los niños y adolescentes pueden tar
 ## Cefalea postraumática
 
 Es una de las consecuencias más frecuentes: una cefalea que aparece en los 7 días siguientes al traumatismo. A menudo tiene rasgos de **migraña** o de cefalea tensional y se trata de forma parecida. Hay que vigilar el uso excesivo de analgésicos, que la cronifica.
+
+Para los traumatismos moderados y graves, y la rehabilitación, sigue en el capítulo 85.
 
 ## Golpes repetidos
 

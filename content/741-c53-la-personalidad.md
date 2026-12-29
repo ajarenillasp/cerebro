@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-28 -->
+<!-- revisado: 2026-12-29 -->
 
 # La personalidad: por qué somos como somos
 
@@ -38,8 +38,19 @@ El [test de los cinco grandes](/pruebas/personalidad) de esta guía es el **Mini
 **Los 16 tipos (INFJ, ENTP…), los colores y el eneagrama. Chisme, si se usan como ciencia.** Dividen en tipos lo que en realidad es un continuo, y es frecuente que la misma persona obtenga otro tipo al repetir la prueba. Pueden servir para conversar, no para elegir pareja, carrera o personal. El horóscopo ni eso.
 :::
 
-::: {custom-style="Recuadro Practico"}
-**Para sacarle partido:**
+## Preguntas frecuentes
+
+**¿Se hereda la personalidad de los padres?** Se hereda una tendencia, no un carácter. Dos hermanos comparten cerca de la mitad de las variantes genéticas y pueden ser muy distintos. Curiosamente, el ambiente que más pesa no es el que comparten en casa, sino el propio de cada uno: amigos, experiencias, azar.
+
+**¿Se puede saber cómo será un niño?** Desde los primeros meses hay un **temperamento**: unos bebés reaccionan mucho, otros son tranquilos. Es una pista, no una sentencia. Un niño inhibido con padres que le animan sin forzarle puede ser un adulto seguro.
+
+**¿Cambia tras un hecho importante?** Algo, y menos de lo que se cree. Un primer trabajo estable suele aumentar la responsabilidad. Un cambio **brusco** de personalidad en un adulto, sin un motivo claro, no es normal: puede deberse a una depresión, a una sustancia o a una enfermedad del cerebro. Consúltalo.
+
+**¿Hacen falta caracteres parecidos para que una pareja funcione?** Parecerse ayuda poco. Cuentan más la estabilidad emocional de cada uno, el trato diario y cómo se discute.
+
+**¿Sirve en una selección de personal?** Los cinco grandes, sobre todo la responsabilidad, predicen algo del rendimiento. No bastan para decidir, y las respuestas se pueden maquillar.
+
+
 
 - Elige entornos que encajen contigo: quien se agota con la gente rinde más con ratos a solas.
 - No uses el rasgo como excusa («yo soy así»): se puede ser desordenado y usar una agenda.

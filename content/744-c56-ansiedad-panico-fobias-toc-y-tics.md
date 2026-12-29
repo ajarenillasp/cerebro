@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-28 -->
+<!-- revisado: 2026-12-29 -->
 
 # Ansiedad, pánico, fobias, TOC y tics
 
@@ -32,6 +32,27 @@ Evitar alivia al momento y agrava a la larga, porque el cerebro nunca comprueba 
 **Lo que funciona.** La **terapia cognitivo-conductual** es la psicoterapia con más pruebas. Los fármacos de primera línea son los antidepresivos ISRS e IRSN. Las benzodiacepinas (los «tranquilizantes») **no se recomiendan de forma habitual**, por la dependencia que crean, y no deben dejarse de golpe sin supervisión (Bandelow y cols., 2017). Evidencia: **A**.
 
 Puedes medir la ansiedad de las dos últimas semanas con el [GAD-7](/pruebas/ansiedad).
+
+### Cómo es una exposición, paso a paso
+
+1. **Haz una lista** de situaciones temidas y puntúalas de 0 a 100.
+2. **Empieza por una de 30 o 40**, no por la peor.
+3. **Quédate** hasta comprobar que lo temido no ocurre o que puedes con ello. No hace falta que la ansiedad llegue a cero.
+4. **Sin muletas:** ni el móvil para distraerte, ni la pastilla en el bolsillo, ni la botella de agua «por si acaso».
+5. **Repite** varios días y en sitios distintos.
+6. **Sube un peldaño.**
+
+Ejemplo, miedo al metro: mirar vídeos, bajar al andén, una parada acompañado, una parada solo, cinco paradas, hora punta. En la fobia a la **sangre** hay una particularidad: baja la tensión y se produce desmayo, así que se aprende además a **tensar los músculos**.
+
+En fobias, pánico o TOC graves, hazlo con un profesional.
+
+### Cuando el miedo es a los propios síntomas
+
+En el pánico, la persona interpreta un latido rápido como un infarto; eso da más miedo y acelera más el corazón. Romper ese círculo es el centro de la terapia: provocar las sensaciones a propósito, por ejemplo subiendo escaleras o girando en una silla, hasta que dejan de asustar.
+
+### Cuánto dura el tratamiento
+
+La terapia suele ocupar de 8 a 20 sesiones. Si se usa un antidepresivo, se mantiene al menos de 6 a 12 meses después de mejorar y se retira poco a poco.
 
 ## El trastorno obsesivo-compulsivo
 

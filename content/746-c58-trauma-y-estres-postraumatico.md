@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-28 -->
+<!-- revisado: 2026-12-29 -->
 
 # Trauma y estrés postraumático
 
@@ -30,6 +30,22 @@ Ante un miedo extremo, la mente puede desconectar: sentirse fuera del cuerpo (**
 - **Terapia cognitivo-conductual centrada en el trauma** y **EMDR** son las opciones con más respaldo en las guías clínicas. Evidencia: **A**.
 - Algunos **antidepresivos** ayudan cuando la psicoterapia no basta o no es posible.
 - **No se recomiendan** las benzodiacepinas ni obligar a relatar lo sucedido en una sesión única justo después del hecho.
+
+### Cómo son esas terapias
+
+- **Exposición prolongada:** contar lo ocurrido varias veces, en un lugar seguro, y volver poco a poco a lo que se evita. El recuerdo no se borra: pierde su carga.
+- **Terapia de procesamiento cognitivo:** revisar ideas que se quedaron atascadas, como «fue culpa mía» o «no se puede confiar en nadie».
+- **EMDR:** evocar el recuerdo mientras se siguen con la vista movimientos laterales. Funciona; se discute si los movimientos añaden algo o si lo que cura es la exposición.
+
+En un análisis de 90 ensayos con 6.560 personas, la EMDR y la terapia cognitivo-conductual centrada en el trauma fueron las que más redujeron los síntomas, con efectos que duraban meses (Mavranezouli y cols., 2020). Suelen bastar de 8 a 16 sesiones. Es habitual **sentirse algo peor al principio**: conviene saberlo para no abandonar.
+
+### En los niños
+
+Pueden repetir lo ocurrido en el juego, volver a mojar la cama, pegarse a los padres o enfadarse sin motivo. Ayudan las rutinas, las explicaciones sencillas y verdaderas («ya pasó; ahora estás a salvo») y que los adultos cercanos estén bien. Si dura más de un mes, consulta.
+
+### Quienes trabajan con el dolor ajeno
+
+Sanitarios, bomberos, policías, periodistas o moderadores de contenidos pueden desarrollar síntomas por exposición repetida. Protegen los turnos razonables, el apoyo entre compañeros y pedir ayuda sin que cueste el puesto.
 
 Puedes hacer el [PC-PTSD-5](/pruebas/trauma), un cribado de cinco preguntas del Centro Nacional de TEPT de Estados Unidos. Si recordar te remueve, déjalo para hacerlo acompañado.
 

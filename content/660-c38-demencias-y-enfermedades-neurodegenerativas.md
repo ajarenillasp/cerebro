@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-10 -->
+<!-- revisado: 2026-12-29 -->
 
 # Demencias y enfermedades neurodegenerativas
 
@@ -51,6 +51,8 @@ La esclerosis múltiple se desarrolla en el capítulo 64, y la ELA, en el capít
 - **Enfermedad de Huntington:** hereditaria, con movimientos involuntarios, cambios psiquiátricos y deterioro cognitivo.
 
 ## Cuidar al cuidador
+
+Cómo comunicarse, qué hacer ante la agitación y cómo organizar el día a día se explica en el capítulo 86.
 
 La mayoría de las personas con demencia son cuidadas por familiares, con frecuencia mujeres, que tienen más riesgo de depresión, aislamiento y problemas de salud. La información, la formación, los grupos de apoyo, el respiro y la valoración de la dependencia (Ley de Dependencia) son parte del tratamiento. Las asociaciones de familiares de pacientes son un recurso valioso.
 

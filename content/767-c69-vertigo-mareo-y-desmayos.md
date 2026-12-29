@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-28 -->
+<!-- revisado: 2026-12-29 -->
 
 # Vértigo, mareo y desmayos
 
@@ -24,6 +24,22 @@
 
 ::: {custom-style="Recuadro Alerta"}
 **Vértigo que es un posible ictus: 112.** Si empieza de golpe y no para, y además **no puedes caminar**, ves doble, hablas mal, se te duerme la cara, pierdes fuerza o tienes un dolor de cabeza o de cuello intenso y nuevo.
+:::
+
+### Vértigo posicional: qué esperar
+
+Se confirma con la **prueba de Dix-Hallpike**: se tumba a la persona deprisa con la cabeza girada y se observan los ojos. No hace falta resonancia. Tras la maniobra es normal sentirse inestable uno o dos días. Si vuelve, el fisioterapeuta o el otorrino pueden enseñarte a hacerla en casa. Se repite más con la edad y la falta de vitamina D.
+
+### Mareo que no se va
+
+Después de un vértigo o de una crisis de pánico, algunas personas siguen meses con sensación de flotar. El cerebro se ha quedado en **modo vigilancia**: se tensa, camina rígido y se apoya demasiado en la vista. Empeora en supermercados y ante pantallas. No es imaginario y tiene tratamiento: explicación, rehabilitación vestibular, terapia cognitivo-conductual y a veces un antidepresivo. Lo que lo mantiene es dejar de moverse.
+
+### Mareo en personas mayores
+
+Casi siempre hay **varias causas a la vez**: tensión que baja al levantarse, demasiados medicamentos, mala vista, neuropatía, miedo a caer. Revisar la medicación suele ser lo más útil.
+
+::: {custom-style="Recuadro Practico"}
+**Para no caer:** luz nocturna, fuera alfombras sueltas, barras en el baño, calzado cerrado, levantarse en tres tiempos (sentarse, esperar, ponerse de pie) y ejercicios de fuerza y equilibrio dos o tres veces por semana.
 :::
 
 ## Los desmayos

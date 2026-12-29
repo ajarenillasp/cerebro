@@ -343,3 +343,37 @@
 337. Reglamento (UE) 2017/745, sobre los productos sanitarios.
 338. Reglamento (UE) 2024/1689, de inteligencia artificial, modificado por el Reglamento (UE) 2026/1744.
 339. Reglamento (UE) 2025/327, relativo al Espacio Europeo de Datos de Salud.
+340. Lewis G, et al. Maintenance or discontinuation of antidepressants in primary care. *N Engl J Med* 2021;385:1257-1267.
+341. Reif A, et al. Esketamine nasal spray versus quetiapine for treatment-resistant depression. *N Engl J Med* 2023;389:1298-1309.
+342. Cipriani A, et al. Lithium in the prevention of suicide in mood disorders: updated systematic review and meta-analysis. *BMJ* 2013;346:f3646.
+343. Mavranezouli I, et al. Psychological treatments for post-traumatic stress disorder in adults: a network meta-analysis. *Psychol Med* 2020;50:542-555.
+344. Austin A, et al. Efficacy of eating disorder focused family therapy for adolescents with anorexia nervosa: a systematic review and meta-analysis. *Int J Eat Disord* 2025;58:3-36.
+345. Fisher CA, et al. Family therapy approaches for anorexia nervosa. *Cochrane Database Syst Rev* 2019;5:CD004780.
+346. McPheeters M, et al. Pharmacotherapy for alcohol use disorder: a systematic review and meta-analysis. *JAMA* 2023;330:1653-1665.
+347. Santo T Jr, et al. Association of opioid agonist treatment with all-cause mortality and specific causes of death among people with opioid dependence. *JAMA Psychiatry* 2021;78:979-993.
+348. Ceraso A, et al. Maintenance treatment with antipsychotic drugs for schizophrenia. *Cochrane Database Syst Rev* 2020;8:CD008016.
+349. Taipale H, et al. 20-year follow-up study of physical morbidity and mortality in relationship to antipsychotic treatment in a nationwide cohort of 62,250 patients with schizophrenia. *World Psychiatry* 2020;19:61-68.
+350. Nielsen G, et al. Specialist physiotherapy for functional motor disorder in England and Scotland (Physio4FMD): a pragmatic, multicentre, phase 3 randomised controlled trial. *Lancet Neurol* 2024;23:675-686.
+351. Corboy JR, et al. Risk of new disease activity in patients with multiple sclerosis who continue or discontinue disease-modifying therapies (DISCOMS). *Lancet Neurol* 2023;22:568-577.
+352. Peul WC, et al. Surgery versus prolonged conservative treatment for sciatica. *N Engl J Med* 2007;356:2245-2256.
+353. Gibson LM, et al. Potentially serious incidental findings on brain and body magnetic resonance imaging of apparently asymptomatic adults. *BMJ* 2018;363:k4577.
+354. Nath S, et al. Atraumatic versus conventional lumbar puncture needles: a systematic review and meta-analysis. *Lancet* 2018;391:1197-1204.
+355. AVERT Trial Collaboration group. Efficacy and safety of very early mobilisation within 24 h of stroke onset (AVERT): a randomised controlled trial. *Lancet* 2015;386:46-55.
+356. Brady MC, et al. Speech and language therapy for aphasia following stroke. *Cochrane Database Syst Rev* 2016;2016:CD000425.
+357. Liu L, et al. Prevalence and natural history of depression after stroke: a systematic review and meta-analysis of observational studies. *PLoS Med* 2023;20:e1004200.
+358. Hshieh TT, et al. Effectiveness of multicomponent nonpharmacological delirium interventions: a meta-analysis. *JAMA Intern Med* 2015;175:512-520.
+359. Livingston G, et al. Clinical effectiveness of the START (STrAtegies for RelaTives) psychological intervention for family carers. *Br J Psychiatry* 2020;216:35-42.
+360. Treede RD, et al. Chronic pain as a symptom or a disease: the IASP classification of chronic pain for the ICD-11. *Pain* 2019;160:19-27.
+361. Williams ACC, et al. Psychological therapies for the management of chronic pain (excluding headache) in adults. *Cochrane Database Syst Rev* 2020;8:CD007407.
+362. Heidari F, et al. Prevalence of fibromyalgia in general population and patients, a systematic review and meta-analysis. *Rheumatol Int* 2017;37:1527-1539.
+363. Bidonde J, et al. Aerobic exercise training for adults with fibromyalgia. *Cochrane Database Syst Rev* 2017;6:CD012700.
+364. Lim EJ, et al. Systematic review and meta-analysis of the prevalence of chronic fatigue syndrome/myalgic encephalomyelitis (CFS/ME). *J Transl Med* 2020;18:100.
+365. Zeraatkar D, et al. Interventions for the management of long covid (post-covid condition): living systematic review. *BMJ* 2024;387:e081318.
+366. Polanczyk GV, et al. Annual research review: a meta-analysis of the worldwide prevalence of mental disorders in children and adolescents. *J Child Psychol Psychiatry* 2015;56:345-365.
+367. McIntyre S, et al. Global prevalence of cerebral palsy: a systematic analysis. *Dev Med Child Neurol* 2022;64:1494-1506.
+368. Novak I, et al. State of the evidence traffic lights 2019: systematic review of interventions for preventing and treating children with cerebral palsy. *Curr Neurol Neurosci Rep* 2020;20:3.
+369. Caldwell PHY, et al. Alarm interventions for nocturnal enuresis in children. *Cochrane Database Syst Rev* 2020;5:CD002911.
+370. Solmi M, et al. Age at onset of mental disorders worldwide: large-scale meta-analysis of 192 epidemiological studies. *Mol Psychiatry* 2022;27:281-295.
+371. Witt KG, et al. Interventions for self-harm in children and adolescents. *Cochrane Database Syst Rev* 2021;3:CD013667.
+372. Nguengang Wakap S, et al. Estimating cumulative point prevalence of rare diseases: analysis of the Orphanet database. *Eur J Hum Genet* 2020;28:165-173.
+373. Altaha M, et al. Cerebrospinal fluid shunting for idiopathic normal pressure hydrocephalus: a comprehensive meta-analysis with trial sequential analysis of randomized trials. *Neurol Sci* 2026;47.

@@ -26,6 +26,7 @@ Es el libro hermano de la guía *Migraña: del gen a la sinapsis, del síntoma a
 - **Parte IX. Otras enfermedades y cómo pedir ayuda:** Parkinson y temblores, esclerosis múltiple, ELA y miastenia, nervios, infecciones, tumores, vértigos y desmayos, sueño, duelo y desgaste, y cómo elegir tratamiento.
 - **Parte X. Guía práctica para el día a día:** preguntas frecuentes, primeros auxilios, cómo aconsejar, trabajo, conducción y ayudas, el cerebro de la mujer y suplementos.
 - **Parte XI. Para profesionales e investigadores:** derivación, interpretación de pruebas, biomarcadores, lectura crítica, datos abiertos y normativa.
+- **Parte XII. Temas a fondo:** las pruebas médicas, la vida tras un daño cerebral, cuidar a una persona con demencia, dolor crónico y fatiga, infancia, adolescencia, medicamentos y enfermedades raras.
 
 ## Cómo se marca la evidencia {.unnumbered}
 
@@ -41,7 +42,7 @@ Como en la guía de migraña, las afirmaciones sobre qué funciona para cuidar e
 
 ## Un libro vivo {.unnumbered}
 
-El libro se escribió por etapas y se seguirá actualizando. Esta edición incluye las once partes completas, con 83 capítulos, un epílogo y anexos. Los cambios quedan registrados en el historial (Anexo C), y cada capítulo indica la fecha de su última revisión.
+El libro se escribió por etapas y se seguirá actualizando. Esta edición incluye las doce partes completas, con 91 capítulos, un epílogo y anexos. Los cambios quedan registrados en el historial (Anexo C), y cada capítulo indica la fecha de su última revisión.
 
 ::: {custom-style="Recuadro Alerta"}
 Este libro es divulgativo y de consulta: **no sustituye la valoración de un profesional sanitario**. Ante síntomas neurológicos nuevos o bruscos (debilidad, dificultad para hablar, pérdida de visión, el peor dolor de cabeza de tu vida), llama al 112.

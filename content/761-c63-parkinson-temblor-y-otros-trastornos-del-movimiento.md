@@ -1,4 +1,4 @@
-<!-- revisado: 2026-12-28 -->
+<!-- revisado: 2026-12-29 -->
 
 # Parkinson, temblor y otros trastornos del movimiento
 
@@ -35,6 +35,26 @@ Todavía no hay un tratamiento que haya demostrado frenar la enfermedad.
 
 ::: {custom-style="Recuadro Alerta"}
 **No suspendas la medicación del Parkinson de golpe,** tampoco si ingresas en un hospital: puede causar rigidez extrema, fiebre y confusión. Lleva siempre escrita tu pauta con las horas. Y avisa de que la tomas: algunos medicamentos contra los vómitos, como la metoclopramida, empeoran la enfermedad.
+:::
+
+## Preguntas frecuentes sobre el Parkinson
+
+**¿Es hereditario?** En la gran mayoría, no. Entre un 5 y un 10 % tiene una causa genética clara, más a menudo si empieza joven.
+
+**¿Cómo se confirma?** Con la exploración de un neurólogo y la respuesta a la levodopa. Un **DaTSCAN** distingue el Parkinson del temblor esencial cuando hay dudas. La resonancia suele ser normal y sirve para descartar otras cosas.
+
+**¿Cuándo empezar la levodopa?** Cuando los síntomas molestan. Retrasarla no protege el cerebro y quita años de buena movilidad.
+
+**¿Qué son los «off»?** Con el tiempo, el efecto dura menos y los síntomas vuelven antes de la siguiente toma. También pueden aparecer movimientos involuntarios (**discinesias**). Apunta las horas buenas y malas: con ese diario se ajusta el tratamiento.
+
+**¿Influye la comida?** Las proteínas compiten con la levodopa. Suele ir mejor tomarla de media a una hora antes de comer.
+
+**¿Y los impulsos?** Los **agonistas dopaminérgicos** pueden desatar juego, compras o hipersexualidad en personas que nunca lo hicieron. La familia debe saberlo. Desaparece al reducir el fármaco.
+
+**Lo que más pesa a veces no es el temblor:** depresión, ansiedad, dolor, estreñimiento, tensión baja al levantarse, sueño y, en fases avanzadas, alucinaciones o deterioro cognitivo. Todo tiene tratamiento si se cuenta.
+
+::: {custom-style="Recuadro Practico"}
+**Trucos para el bloqueo al andar:** párate, respira, balancea el peso y da un paso largo. Ayuda contar en voz alta, pisar una línea del suelo o seguir un ritmo. No tires de la persona: descoloca su equilibrio.
 :::
 
 ## Cuando la causa es un medicamento
