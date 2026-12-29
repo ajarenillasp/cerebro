@@ -308,3 +308,38 @@
 302. Woods DL, et al. Factors influencing the latency of simple reaction time. *Front Hum Neurosci* 2015;9:131.
 303. Cowan N. The magical number 4 in short-term memory. *Behav Brain Sci* 2001;24:87-114.
 304. MacLeod CM. Half a century of research on the Stroop effect: an integrative review. *Psychol Bull* 1991;109:163-203.
+305. Levis B, Benedetti A, Thombs BD. Accuracy of Patient Health Questionnaire-9 (PHQ-9) for screening to detect major depression: individual participant data meta-analysis. *BMJ* 2019;365:l1476.
+306. Djärv T, et al. European Resuscitation Council Guidelines 2025 First Aid. *Resuscitation* 2025;215(Suppl 1):110752.
+307. Patricios JS, et al. Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport-Amsterdam, October 2022. *Br J Sports Med* 2023;57:695-711.
+308. Davis GA, et al. Pediatric sport-related concussion: recommendations from the Amsterdam consensus statement 2023. *Pediatrics* 2024;153:e2023063489.
+309. Dazzi T, et al. Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence? *Psychol Med* 2014;44:3361-3363.
+310. Lundahl B, et al. Motivational interviewing in medical care settings: a systematic review and meta-analysis of randomized controlled trials. *Patient Educ Couns* 2013;93:157-168.
+311. Frederick DE, VanderWeele TJ. Supported employment: meta-analysis and review of randomized controlled trials of individual placement and support. *PLoS One* 2019;14:e0212208.
+312. Ley 2/2025, de 29 de abril, sobre extinción del contrato de trabajo por incapacidad permanente. *BOE* de 30 de abril de 2025.
+313. Real Decreto 888/2022, de 18 de octubre, sobre el reconocimiento del grado de discapacidad. *BOE* de 20 de octubre de 2022.
+314. Real Decreto 818/2009, de 8 de mayo, Reglamento General de Conductores, anexo IV (texto vigente).
+315. Hoekzema E, et al. Pregnancy leads to long-lasting changes in human brain structure. *Nat Neurosci* 2017;20:287-296.
+316. Pritschet L, et al. Neuroanatomical changes observed over the course of a human pregnancy. *Nat Neurosci* 2024;27:2253-2260.
+317. Wang Z, et al. Mapping global prevalence of depression among postpartum women. *Transl Psychiatry* 2021;11:543.
+318. Sacco S, et al. Hormonal contraceptives and risk of ischemic stroke in women with migraine: a consensus statement from the EHF and the ESC. *J Headache Pain* 2017;18:108.
+319. Maki PM, Weber MT. A research primer for studies of cognitive changes across the menopause transition. *Climacteric* 2021;24:382-388.
+320. Melville M, et al. Menopause hormone therapy and risk of mild cognitive impairment or dementia: a systematic review and meta-analysis. *Lancet Healthy Longev* 2025;6:100803.
+321. Xu C, et al. The effects of creatine supplementation on cognitive function in adults: a systematic review and meta-analysis. *Front Nutr* 2024;11:1424972.
+322. Vyas CM, et al. Effect of multivitamin-mineral supplementation versus placebo on cognitive function: COSMOS-Clinic and meta-analysis of 3 cognitive studies within COSMOS. *Am J Clin Nutr* 2024;119:692-701.
+323. Akhgarjand C, et al. Does Ashwagandha supplementation have a beneficial effect on the management of anxiety and stress? *Phytother Res* 2022;36:4115-4124.
+324. Palmqvist S, et al. Blood biomarkers to detect Alzheimer disease in primary care and secondary care. *JAMA* 2024;332:1245-1257.
+325. Jack CR Jr, et al. Revised criteria for diagnosis and staging of Alzheimer's disease: Alzheimer's Association Workgroup. *Alzheimers Dement* 2024;20:5143-5169.
+326. Siderowf A, et al. Assessment of heterogeneity among participants in the Parkinson's Progression Markers Initiative cohort using α-synuclein seed amplification. *Lancet Neurol* 2023;22:407-417.
+327. Welch RD, et al. A high-performance core laboratory GFAP/UCH-L1 test for the prediction of intracranial injury after mild traumatic brain injury. *Am J Emerg Med* 2025;89:129-134.
+328. Button KS, et al. Power failure: why small sample size undermines the reliability of neuroscience. *Nat Rev Neurosci* 2013;14:365-376.
+329. Open Science Collaboration. Estimating the reproducibility of psychological science. *Science* 2015;349:aac4716.
+330. Botvinik-Nezer R, et al. Variability in the analysis of a single neuroimaging dataset by many teams. *Nature* 2020;582:84-88.
+331. Leucht S, et al. Putting the efficacy of psychiatric and general medicine medication into perspective: review of meta-analyses. *Br J Psychiatry* 2012;200:97-106.
+332. Heinz MV, et al. Randomized trial of a generative AI chatbot for mental health treatment. *NEJM AI* 2025;2:AIoa2400802.
+333. Wilkinson MD, et al. The FAIR Guiding Principles for scientific data management and stewardship. *Sci Data* 2016;3:160018.
+334. Gorgolewski KJ, et al. The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments. *Sci Data* 2016;3:160044.
+335. Markiewicz CJ, et al. The OpenNeuro resource for sharing of neuroscience data. *eLife* 2021;10:e71774.
+336. Collins GS, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. *BMJ* 2024;385:e078378.
+337. Reglamento (UE) 2017/745, sobre los productos sanitarios.
+338. Reglamento (UE) 2024/1689, de inteligencia artificial, modificado por el Reglamento (UE) 2026/1744.
+339. Reglamento (UE) 2025/327, relativo al Espacio Europeo de Datos de Salud.

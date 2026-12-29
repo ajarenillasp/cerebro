@@ -58,6 +58,8 @@ function ap_all(): array {
     // El 28-12-2026 el epílogo pasó del capítulo 53 al 63 y, el mismo día, al 73.
     foreach ($all as &$b) if (($b['fecha'] ?? '') < '2026-12-28' && ($b['page'] ?? '') === 'c53') $b['page'] = 'c73';
     foreach ($all as &$c) if (str_starts_with($c['fecha'] ?? '', '2026-12-28') && ($c['page'] ?? '') === 'c63' && $c['fecha'] < '2026-12-28T10:13') $c['page'] = 'c73';
+    // El 29-12-2026 el epílogo dejó de tener número: así añadir capítulos ya no lo mueve.
+    foreach ($all as &$d) if (($d['fecha'] ?? '') < '2026-12-29T09:31' && ($d['page'] ?? '') === 'c73') $d['page'] = 'p-doce-ideas-para-recordar';
     return $all;
 }
 function ap_published(string $page): array {

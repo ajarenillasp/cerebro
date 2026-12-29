@@ -1,0 +1,42 @@
+﻿tema;indicador;valor;unidad;poblacion;fuente;doi
+Enfermedades neurológicas;Personas con algún trastorno del sistema nervioso;3400;millones;Mundo, 2021;GBD 2021 Nervous System Disorders Collaborators, Lancet Neurol 2024;10.1016/S1474-4422(24)00038-3
+Enfermedades neurológicas;Población con algún trastorno del sistema nervioso;43,1;%;Mundo, 2021;GBD 2021 Nervous System Disorders Collaborators, Lancet Neurol 2024;10.1016/S1474-4422(24)00038-3
+Parkinson;Personas con enfermedad de Parkinson;6,1;millones;Mundo, 2016;GBD 2016 Parkinson's Disease Collaborators, Lancet Neurol 2018;10.1016/S1474-4422(18)30295-3
+Parkinson;Conversión anual a parkinsonismo o demencia con trastorno de conducta del sueño REM;6,3;% al año;1.280 personas, 24 centros;Postuma, Brain 2019;10.1093/brain/awz030
+Parkinson;Sensibilidad de la prueba de alfa-sinucleína;87,7;%;545 personas con Parkinson;Siderowf, Lancet Neurol 2023;10.1016/S1474-4422(23)00109-6
+Parkinson;Especificidad de la prueba de alfa-sinucleína;96,3;%;163 controles sanos;Siderowf, Lancet Neurol 2023;10.1016/S1474-4422(23)00109-6
+Temblor esencial;Prevalencia a partir de 65 años;4,6;%;Mundo;Louis, Mov Disord 2010;10.1002/mds.22838
+Esclerosis múltiple;Personas afectadas;2,8;millones;Mundo, 2020;Walton, Mult Scler 2020;10.1177/1352458520970841
+Esclerosis múltiple;Edad media al diagnóstico;32;años;Mundo, 2020;Walton, Mult Scler 2020;10.1177/1352458520970841
+Esclerosis múltiple;Aumento del riesgo tras infección por virus de Epstein-Barr;32;veces;Militares de EE. UU.;Bjornevik, Science 2022;10.1126/science.abj8222
+Alzhéimer;Precisión diagnóstica de la prueba en sangre con p-tau217;91;%;Atención primaria, Suecia;Palmqvist, JAMA 2024;10.1001/jama.2024.13855
+Alzhéimer;Precisión diagnóstica del médico de primaria sin la prueba;61;%;Atención primaria, Suecia;Palmqvist, JAMA 2024;10.1001/jama.2024.13855
+Demencia;Reducción relativa con la vacuna del zóster;20,0;%;Gales, 7 años;Eyting, Nature 2025;10.1038/s41586-025-08800-x
+Demencia;Reducción absoluta con la vacuna del zóster;3,5;puntos porcentuales;Gales, 7 años;Eyting, Nature 2025;10.1038/s41586-025-08800-x
+Traumatismo craneal;Sensibilidad de GFAP y UCH-L1;96,7;%;1.899 traumatismos leves;Welch, Am J Emerg Med 2025;10.1016/j.ajem.2024.12.005
+Traumatismo craneal;Especificidad de GFAP y UCH-L1;40,1;%;1.899 traumatismos leves;Welch, Am J Emerg Med 2025;10.1016/j.ajem.2024.12.005
+Parálisis de Bell;Riesgo a lo largo de la vida;1 de cada 65;personas;Revisión;Vakharia, Facial Plast Surg Clin North Am 2016;10.1016/j.fsc.2015.08.001
+Parálisis de Bell;Recuperación a los 9 meses con prednisolona;94,4;%;Ensayo, Escocia;Sullivan, N Engl J Med 2007;10.1056/NEJMoa072006
+Parálisis de Bell;Recuperación a los 9 meses sin prednisolona;81,6;%;Ensayo, Escocia;Sullivan, N Engl J Med 2007;10.1056/NEJMoa072006
+Neuropatía;Prevalencia de neuropatía periférica;2 a 7;%;Población general;Callaghan, JAMA 2015;10.1001/jama.2015.13611
+Meningitis bacteriana;Mortalidad en adultos;21;%;696 episodios, Países Bajos;van de Beek, N Engl J Med 2004;10.1056/NEJMoa040845
+Meningitis bacteriana;Al menos dos de cuatro síntomas clave;95;%;696 episodios, Países Bajos;van de Beek, N Engl J Med 2004;10.1056/NEJMoa040845
+Glioblastoma;Supervivencia mediana con radioterapia y temozolomida;14,6;meses;Ensayo, 573 personas;Stupp, N Engl J Med 2005;10.1056/NEJMoa043330
+Glioma con mutación IDH;Supervivencia sin progresión con vorasidenib;27,7;meses;Ensayo, 331 personas;Mellinghoff, N Engl J Med 2023;10.1056/NEJMoa2304194
+Glioma con mutación IDH;Supervivencia sin progresión con placebo;11,1;meses;Ensayo, 331 personas;Mellinghoff, N Engl J Med 2023;10.1056/NEJMoa2304194
+Vértigo posicional;Resolución con maniobra de Epley;56;%;Revisión Cochrane;Hilton, Cochrane Database Syst Rev 2014;10.1002/14651858.CD003162.pub3
+Vértigo posicional;Resolución con maniobra falsa o control;21;%;Revisión Cochrane;Hilton, Cochrane Database Syst Rev 2014;10.1002/14651858.CD003162.pub3
+Síncope vasovagal;Recaída con maniobras de contrapresión;31,6;%;Ensayo, 223 personas;van Dijk, J Am Coll Cardiol 2006;10.1016/j.jacc.2006.06.059
+Síncope vasovagal;Recaída con tratamiento convencional;50,9;%;Ensayo, 223 personas;van Dijk, J Am Coll Cardiol 2006;10.1016/j.jacc.2006.06.059
+Sueño;Adultos con apnea del sueño;936;millones;Mundo, 30-69 años;Benjafield, Lancet Respir Med 2019;10.1016/S2213-2600(19)30198-5
+Sueño;Adultos con apnea moderada o grave;425;millones;Mundo, 30-69 años;Benjafield, Lancet Respir Med 2019;10.1016/S2213-2600(19)30198-5
+Sueño;Reducción del tiempo en dormirse con terapia cognitivo-conductual;19;minutos;20 ensayos;Trauer, Ann Intern Med 2015;10.7326/M14-2841
+Depresión;Sensibilidad del PHQ-9 (corte 10);88;%;29 estudios, entrevista semiestructurada;Levis, BMJ 2019;10.1136/bmj.l1476
+Depresión;Especificidad del PHQ-9 (corte 10);85;%;29 estudios, entrevista semiestructurada;Levis, BMJ 2019;10.1136/bmj.l1476
+Depresión;Síntomas al retirar antidepresivos, descontado el placebo;15;% aprox.;79 estudios;Henssler, Lancet Psychiatry 2024;10.1016/S2215-0366(24)00133-0
+Depresión posparto;Prevalencia;17,2;%;Mundo, 565 estudios;Wang, Transl Psychiatry 2021;10.1038/s41398-021-01663-6
+Duelo;Duelo prolongado tras muerte no violenta;9,8;%;Adultos;Lundorff, J Affect Disord 2017;10.1016/j.jad.2017.01.030
+Soledad;Aumento de la probabilidad de muerte asociado a la soledad;26;%;Metanálisis;Holt-Lunstad, Perspect Psychol Sci 2015;10.1177/1745691614568352
+Empleo y salud mental;Más empleo con programas de apoyo individual;63;%;Metanálisis de ensayos;Frederick, PLoS One 2019;10.1371/journal.pone.0212208
+Método científico;Estudios de psicología que se confirmaron al repetirlos;36;%;100 estudios;Open Science Collaboration, Science 2015;10.1126/science.aac4716
+Método científico;Equipos que analizaron los mismos datos de resonancia;70;equipos;9 hipótesis;Botvinik-Nezer, Nature 2020;10.1038/s41586-020-2314-9

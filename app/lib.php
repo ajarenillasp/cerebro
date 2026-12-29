@@ -128,6 +128,8 @@ function md_preprocess(string $md): string {
             $out[] = ''; $out[] = figure_html($m[2], $m[1]); $out[] = '';
             continue;
         }
+        // Nivel de cada pregunta del capítulo 73
+        if (preg_match('/^(### .+?) \{\.(normal|consulta|urgente)\}\s*$/', $line, $m)) $line = $m[1] . ' <em class="pq-t ' . $m[2] . '">' . ucfirst($m[2]) . '</em>';
         $line = preg_replace('/^(#{1,4} .+?)\s*\{[^}]*\}\s*$/', '$1', $line);   // atributos de títulos
         $out[] = $line;
     }

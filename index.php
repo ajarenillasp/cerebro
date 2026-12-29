@@ -7,6 +7,7 @@ require __DIR__ . '/app/visual.php';
 require __DIR__ . '/app/aportes.php';
 require __DIR__ . '/app/pruebas.php';
 require __DIR__ . '/app/laboratorio.php';
+require __DIR__ . '/app/recursos.php';
 
 header('X-Content-Type-Options: nosniff');
 header('Referrer-Policy: strict-origin-when-cross-origin');
@@ -20,6 +21,9 @@ if ($route === 'visual') { page_visual_index(); exit; }
 if (preg_match('#^visual/([a-z]+)$#', $route, $m)) { page_visual($m[1]); exit; }
 if ($route === 'laboratorio') { page_lab_index(); exit; }
 if (preg_match('#^laboratorio/([a-z]+)$#', $route, $m)) { page_lab($m[1]); exit; }
+if ($route === 'preguntas') { page_preguntas(); exit; }
+if ($route === 'calculadora') { page_calculadora(); exit; }
+if ($route === 'datos') { page_datos(); exit; }
 if ($route === 'consulta') { page_consulta(); exit; }
 if ($route === 'pruebas') { page_pruebas_index(); exit; }
 if (preg_match('#^pruebas/([a-z]+)$#', $route, $m)) { page_prueba($m[1]); exit; }
@@ -125,11 +129,25 @@ function page_home(): void {
     </section>
 
     <section class="band">
+      <h2>¿Qué necesitas?</h2>
+      <div class="vx-grid tres">
+        <?php foreach ([['Tengo una duda', 'Respuestas cortas a lo que más se pregunta, con cuándo consultar.', 'preguntas', 'chat', '#B3541E'],
+            ['Es una emergencia', 'Qué hacer y qué no ante un ictus, una convulsión o una crisis.', 'capitulo/74', 'alert', '#B03A2E'],
+            ['Quiero ayudar a alguien', 'Qué decir en casa, en clase o en el trabajo.', 'capitulo/75', 'users', '#5B6FB5'],
+            ['Tengo un diagnóstico', 'Trabajo, permiso de conducir, estudios, ayudas y derechos.', 'capitulo/76', 'kit', '#2F7F86'],
+            ['Soy profesional', 'Derivación, interpretación de pruebas y tratamientos nuevos.', 'capitulo/79', 'stethoscope', '#4A5A8C'],
+            ['Investigo o desarrollo', 'Datos abiertos, estándares, normativa y cifras con su fuente.', 'capitulo/83', 'flask', '#7B5EA7']] as [$t, $d, $u, $i, $c]): ?>
+          <a class="vx-card" href="<?= h(url($u)) ?>" style="--pc:<?= $c ?>"><span class="vx-ico"><?= icon($i, 28) ?></span><strong><?= $t ?></strong><span><?= $d ?></span></a>
+        <?php endforeach; ?>
+      </div>
+    </section>
+
+    <section class="band">
       <h2>El libro, de principio a fin</h2>
-      <p class="intro">Nueve partes y 73 capítulos, del funcionamiento de una neurona a cómo estudiar, pensar mejor y cuidar el cerebro.</p>
+      <p class="intro">Once partes y 83 capítulos, del funcionamiento de una neurona a cómo estudiar, pensar mejor y cuidar el cerebro.</p>
       <div class="journey">
         <?php
-        $plan = [['i', 'El órgano y sus piezas'], ['ii', 'Percibir el mundo'], ['iii', 'Mover y sentir'], ['iv', 'Pensar'], ['v', 'El cerebro a lo largo de la vida'], ['vi', 'Cuando algo falla'], ['vii', 'Cuidar el cerebro'], ['viii', 'Personalidad y salud mental'], ['ix', 'Otras enfermedades y cómo pedir ayuda']];
+        $plan = [['i', 'El órgano y sus piezas'], ['ii', 'Percibir el mundo'], ['iii', 'Mover y sentir'], ['iv', 'Pensar'], ['v', 'El cerebro a lo largo de la vida'], ['vi', 'Cuando algo falla'], ['vii', 'Cuidar el cerebro'], ['viii', 'Personalidad y salud mental'], ['ix', 'Otras enfermedades y cómo pedir ayuda'], ['x', 'Guía práctica para el día a día'], ['xi', 'Para profesionales e investigadores']];
         $parts = [];
         foreach (items() as $it) if ($it['kind'] === 'parte' && preg_match('/^parte-([ivx]+)-/', $it['slug'], $mm)) $parts[$mm[1]] = $it;
         foreach ($plan as [$r, $label]):
@@ -338,7 +356,7 @@ function page_sitemap(): void {
     header('Content-Type: application/xml; charset=utf-8');
     $host = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' ? 'https' : 'http') . '://' . ($_SERVER['HTTP_HOST'] ?? 'localhost');
     echo '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';
-    foreach (array_merge(['', 'indice', 'visual', 'pruebas', 'laboratorio', 'consulta'], array_map(fn($k) => 'pruebas/' . $k, array_keys(PRUEBAS)), array_map(fn($k) => 'laboratorio/' . $k, array_keys(LABS)), array_map(fn($k) => 'visual/' . $k, array_keys(VISUALS))) as $p) echo '<url><loc>' . h($host . url($p)) . '</loc></url>';
+    foreach (array_merge(['', 'indice', 'visual', 'pruebas', 'laboratorio', 'consulta', 'preguntas', 'calculadora', 'datos'], array_map(fn($k) => 'pruebas/' . $k, array_keys(PRUEBAS)), array_map(fn($k) => 'laboratorio/' . $k, array_keys(LABS)), array_map(fn($k) => 'visual/' . $k, array_keys(VISUALS))) as $p) echo '<url><loc>' . h($host . url($p)) . '</loc></url>';
     foreach (items() as $it) echo '<url><loc>' . h($host . item_url($it)) . '</loc>' . ($it['rev'] ? '<lastmod>' . h($it['rev']) . '</lastmod>' : '') . '</url>';
     echo '</urlset>';
 }

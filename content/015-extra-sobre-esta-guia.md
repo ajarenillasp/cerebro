@@ -35,7 +35,7 @@ La marca resume la fuerza de la evidencia científica disponible.
 - Cada capítulo indica la **fecha de su última revisión**.
 - En cada actualización se contrastan con su fuente original las cifras, dosis, fechas de aprobación y afirmaciones nuevas. Lo que no se puede verificar se elimina o se marca como incierto.
 - Los cambios importantes quedan registrados en el **Anexo D. Historial de cambios**.
-- Para redactar y contrastar la información se usan también herramientas de inteligencia artificial; ninguna afirmación se publica sin comprobarla en una fuente identificable.
+- Para redactar y contrastar la información se usan también herramientas de inteligencia artificial; las cifras atribuidas a un estudio se contrastan con su resumen o con una fuente oficial. Las descripciones generales de síntomas y tratamientos recogen el conocimiento médico habitual y **no se han verificado frase por frase**.
 - La guía **no ha pasado por un comité científico independiente**. Si eres profesional sanitario y detectas un error, te agradecemos que lo comuniques con el formulario de aportaciones de la web.
 
 ## Aportaciones de los lectores {.unnumbered}

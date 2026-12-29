@@ -1,6 +1,6 @@
 <!-- revisado: 2026-12-10 -->
 
-# Doce ideas para recordar
+# Doce ideas para recordar {.unnumbered}
 
 1. **El cerebro es un órgano caro y protegido.** Pesa el 2 % del cuerpo y gasta el 20 % de la energía; depende de un aporte continuo de sangre, glucosa y oxígeno.
 2. **Funciona en redes.** Las capacidades no viven en una zona, sino en circuitos que conectan muchas regiones.

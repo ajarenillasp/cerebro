@@ -1,6 +1,14 @@
-<!-- revisado: 2026-12-28 -->
+<!-- revisado: 2026-12-29 -->
 
 # Anexo C. Historial de cambios {.unnumbered}
+
+## 29 de diciembre de 2026 {.unnumbered}
+
+- Nueva **Parte X, Guía práctica para el día a día** (capítulos 73 a 78): preguntas frecuentes, primeros auxilios, cómo aconsejar, vivir con un diagnóstico, el cerebro de la mujer y suplementos.
+- Nueva **Parte XI, Para profesionales e investigadores** (79 a 83): derivación, interpretación de pruebas, biomarcadores y tratamientos nuevos, lectura crítica, y datos, estándares y normativa.
+- Nuevas páginas: buscador de **preguntas**, **calculadora** de valor predictivo y **cifras con su fuente**, descargables en CSV.
+- El epílogo deja de llevar número de capítulo.
+- «Sobre esta guía» aclara qué se ha verificado y qué no.
 
 ## 28 de diciembre de 2026, segunda ampliación {.unnumbered}
 
